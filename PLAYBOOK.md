@@ -18,11 +18,9 @@ Images are hosted in this repo (public). Zernio pulls them from `https://raw.git
 4. If no day is missing, stop. Say "Queue full" in one line.
 5. **Build at most 3 posts per run**, earliest missing day first. Later runs fill the rest.
 
-## 2. Check the Mac / browser is reachable
+## 2. Image source (cloud, no Mac needed)
 
-Searching works through the Unsplash connector, but the photo file itself can usually only be captured through the **built-in browser** (the `Claude_Browser` tools that run in the Claude desktop app on Gavin's Mac). Load them with ToolSearch (`mcp__remote-devices__Claude_Browser__`).
-
-If those tools are missing or the browser can't be reached, **stop quietly**: end the run with "Mac offline — will retry next run". Don't notify, don't use any other image source, and don't reuse old photos.
+Photos come from the **Unsplash connector** (`mcp__Unsplash__*`). The workspace downloads the files directly from images.unsplash.com, which is allowed in the network settings. Gavin's Mac and the built-in browser are **not needed**. Use the browser capture in step 4.6 only as a fallback, if a direct download ever fails and the `Claude_Browser` tools happen to be available. If neither works, stop and report it in one line.
 
 ## 3. Pick the topic for each missing day
 
@@ -39,13 +37,13 @@ Weekly rhythm (by weekday of the target date):
 ## 4. Find and capture the photo
 
 1. **Search with the Unsplash connector first.** Use `mcp__Unsplash__search_photos` with a short query, `orientation: "portrait"` and `plus: "none"` (free photos only, never Unsplash+). If the connector errors (for example an unconfirmed email, or it isn't connected), fall back to the browser search: `https://unsplash.com/s/photos/<query>?license=free&orientation=portrait`.
-2. To compare candidates, open a page in the built-in browser and replace `document.body` with a numbered grid of the candidates' `https://images.unsplash.com/photo-<ID>?w=300&h=375&fit=crop` thumbnails. Take one screenshot.
+2. To compare candidates, download each one's `urls.small` (400 px) with curl, make a numbered contact sheet with PIL, and Read it.
    On the browser search page you can collect candidates with:
    `[...document.querySelectorAll('figure img[srcset]')].filter(i=>i.src.includes('images.unsplash.com/photo-')).slice(0,12).map(i=>i.src.split('?')[0])`.
 3. Pick one with a clear subject, strong color, and some calm area at the bottom for the title. Avoid photos with people's faces or logos/brands as the focus.
 4. Once picked, call `mcp__Unsplash__download_asset` with its id. This records the download, as Unsplash's guidelines require, and gives the download URL plus the photographer's name for the credit.
-5. **Shortcut:** if `curl -sfo /tmp/p.jpg "<download url>"` works from the workspace (images.unsplash.com allowed), use that file as `raw.jpg` and skip step 6. Normally it's blocked, so the capture happens in the built-in browser.
-6. Capture at full resolution:
+5. **Download it directly** (the normal path): `curl -sfo raw_full.jpg "<download url>&w=2400"` and check that it's a real JPEG of at least 1600 px wide. Use it as `raw.jpg`; prep_photo.py crops it to 4:5. To check the photo visually, Read a downscaled copy.
+6. *(Fallback only, if step 5 fails)* Capture at full resolution in the built-in browser:
    1. Navigate to `https://images.unsplash.com/photo-<ID>?w=1600&h=2000&fit=crop&q=90`.
    2. Take a `scale: 0.1` screenshot only to read the **coordinate frame** size (sw × sh, e.g. 800×1440).
    3. Run this JS (fill in sw, sh). It replaces Chrome's image viewer with its own element, so pane resizes don't reset it:
