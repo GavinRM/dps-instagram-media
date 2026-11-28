@@ -8,7 +8,7 @@ Images and kits live in this repo (public): `https://github.com/GavinRM/dps-inst
 
 ## Morning heads-up (runs between 6:00 and 8:00 AM ET only)
 
-If today's date has a kit in `posts/log.json`, send Gavin a push notification. The first line is "Today's post is ready: <accent> <color combos|font pairings>, post at 8:30". Then give the kit link and the first song idea. Send it even if nothing else needs doing this run.
+If today's date has a kit in `posts/log.json`, text Gavin with the Inkbox connector (`inkbox_imessage_send`) at the phone number given in the scheduled task's prompt. Never write that number into this repo. The text says "Today's post is ready: <accent> <color combos|font pairings>, post at 8:30 AM". It includes the kit link and the first song idea. Send it even if nothing else needs doing this run. If Inkbox is unavailable or the send fails, send a push notification with the same text instead, and mention the failure in the summary.
 
 ## 0. Setup (every run starts fresh)
 
