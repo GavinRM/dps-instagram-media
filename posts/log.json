@@ -148,7 +148,14 @@
         "Marcellus",
         "Quicksand"
       ],
-      "zernio_post_id": "6b0ac68c75491b7a322634df"
+      "zernio_post_id": null,
+      "mode": "kit",
+      "note": "Zernio post deleted 2026-11-28: switched to manual posting with music",
+      "songs": [
+        "November – Past Day",
+        "Christmas Market – Eoneun",
+        "My Moon My Man – FINNEAS"
+      ]
     },
     {
       "date": "2026-11-30",
@@ -161,7 +168,14 @@
       "unsplash_id": "7r1HxvVC7AY",
       "unsplash_url": "https://unsplash.com/photos/flat-lay-photography-of-sliced-pomegranate-lime-and-lemon-7r1HxvVC7AY",
       "photographer": "Bruna Branco",
-      "zernio_post_id": "6b0ac68df59fb279958a47d9"
+      "zernio_post_id": null,
+      "mode": "kit",
+      "note": "Zernio post deleted 2026-11-28: switched to manual posting with music",
+      "songs": [
+        "Upside Down – Diana Ross",
+        "Housewife – Tate McRae",
+        "Coming Up Roses – Harry Styles"
+      ]
     },
     {
       "date": "2026-12-01",
@@ -184,7 +198,14 @@
         "Bellefair",
         "Noto Serif Display"
       ],
-      "zernio_post_id": "6b0ac68ef59fb279958a47e6"
+      "zernio_post_id": null,
+      "mode": "kit",
+      "note": "Zernio post deleted 2026-11-28: switched to manual posting with music",
+      "songs": [
+        "Angel Of My Dreams – JADE",
+        "Patient Zero – Taylor Swift",
+        "Time – Pink Floyd"
+      ]
     }
   ]
 }

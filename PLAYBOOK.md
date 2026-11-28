@@ -1,8 +1,14 @@
 # Diamond Pro Studio — weekly Instagram autopilot
 
-Each run of the scheduled task follows this file from top to bottom. The goal is to keep **one carousel scheduled for 8:30 AM America/New_York on each of the next 7 days** on Instagram **@_diamondprostudio** (Zernio account id `6b0a3c2e3bbd737cc7183d49`).
+Each run of the scheduled task follows this file from top to bottom. The goal is to keep **one ready-to-post carousel kit for each of the next 7 days** for Instagram **@_diamondprostudio**. Gavin posts each one himself at 8:30 AM America/New_York in the Instagram app, so he can add music. Instagram's API, and so Zernio, can't put music on carousels or send Instagram drafts.
 
-Images are hosted in this repo (public). Zernio pulls them from `https://raw.githubusercontent.com/GavinRM/dps-instagram-media/main/<path>`.
+**Never schedule or publish anything through Zernio.** Since 2026-11-28 the autopilot only builds kits. Zernio (account id `6b0a3c2e3bbd737cc7183d49`) is used read-only, to make sure nothing is also queued there.
+
+Images and kits live in this repo (public): `https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`.
+
+## Morning heads-up (runs between 6:00 and 8:00 AM ET only)
+
+If today's date has a kit in `posts/log.json`, send Gavin a push notification. The first line is "Today's post is ready: <accent> <color combos|font pairings>, post at 8:30". Then give the kit link and the first song idea. Send it even if nothing else needs doing this run.
 
 ## 0. Setup (every run starts fresh)
 
@@ -14,8 +20,8 @@ Images are hosted in this repo (public). Zernio pulls them from `https://raw.git
 
 1. Get the current time in America/New_York.
 2. The target days are the next 7 calendar days whose 8:30 AM slot is **more than 90 minutes away**.
-3. A day is already covered if `posts/log.json` has an entry for that date with a Zernio post id. Cross-check with Zernio `posts_list` (status `scheduled`, limit 50). If Zernio shows a post as failed, treat that day as missing.
-4. If no day is missing, stop. Say "Queue full" in one line.
+3. A day is already covered if `posts/log.json` has an entry for that date and `posts/<date>-<slug>/KIT.md` exists. Also check Zernio `posts_list` (status `scheduled`). If anything is queued there, don't touch it, and mention it in the summary.
+4. If no day is missing, stop (after the morning heads-up, if one is due). Say "Queue full" in one line.
 5. **Build at most 3 posts per run**, earliest missing day first. Later runs fill the rest.
 
 ## 2. Image source (cloud, no Mac needed)
@@ -87,10 +93,9 @@ Weekly rhythm (by weekday of the target date):
 3. It must print `OK: ...`. If it reports overflow or a missing font, change the spec (shorter name, different font) and rebuild.
 4. **Look at the result.** Make a 5×2 contact sheet and Read it. Check readability: is the cover title legible, and does the accent word stand out? Fix and rebuild if not.
 
-## 6. Publish the images and schedule
+## 6. Write the kit and publish it
 
-1. Commit `posts/<date>-<slug>/01..10.jpg` plus the spec, and push to `main` (end the commit message with the session's attribution lines). Wait ~10 s, then confirm `curl -sI` on `01.jpg`'s raw URL returns 200.
-2. Caption template (keep it under ~600 characters):
+1. Caption template (keep it under ~600 characters):
    ```
    <Accent> <color combos|font pairings>, pulled from <one short phrase about the photo> <one fitting emoji>
 
@@ -102,11 +107,12 @@ Weekly rhythm (by weekday of the target date):
 
    <8 relevant hashtags: always #webdesign #uidesign, then #colorpalette #colorcombos or #fontpairing #typography, plus 4 topic tags>
    ```
-3. `validate_post` with `platforms=[{platform:"instagram", accountId:"6b0a3c2e3bbd737cc7183d49", customMedia:[]}]` and the 10 image URLs as `media_items`.
-4. `posts_create`: `platform="instagram"`, `account_id="6b0a3c2e3bbd737cc7183d49"`, `media_urls` = the 10 raw URLs in order, comma-separated, and `schedule_minutes` = whole minutes from now until 8:30 AM America/New_York on the target date. Compute it with Python `zoneinfo`; don't guess DST.
-5. Never use `publish_now`. Never touch posts you didn't create.
-6. Append to `posts/log.json`: date, slug, kind, accent, theme, cover_style, series_num, unsplash id/url, photographer, zernio_post_id. Bump the counter. Commit and push the log.
+2. **Song ideas.** Once per run, use WebSearch to find what's trending on Instagram Reels this week. Read one or two current roundup pages (for example dashsocial.com, inmagic.ai or creatordb.app trending-audio lists) through a web-fetch agent. For each kit pick **3 songs** whose mood fits the photo and accent (calm and wintry for ice, bright for citrus, moody for dark fabric). Give each as title, artist and a two-to-three-word mood. Skip holiday songs before December 1 and after December 26. Never download or attach audio. Gavin picks the track in the Instagram app.
+3. Write `posts/<date>-<slug>/KIT.md`, copying the layout of an existing kit (for example `posts/2026-11-30-citrus-colors/KIT.md`). It has a title with the posting day, "How to post" steps, the 3 song ideas plus the note that business accounts may not have every song, the caption in a code block, and the 10 slides as `![NN](NN.jpg)`.
+4. Commit `01..10.jpg`, `spec.json` and `KIT.md`, and push to `main` (end the commit message with the session's attribution lines). Confirm `curl -s -o /dev/null -w "%{http_code}"` on `01.jpg`'s raw URL returns 200.
+5. Never create, schedule or publish posts in Zernio, and never use `publish_now`. Never touch posts you didn't create.
+6. Append to `posts/log.json`: date, slug, kind, accent, theme, cover_style, series_num, unsplash id/url, photographer, `"mode": "kit"`, songs, and headings for font posts. Bump the counter and `last_cover_style`. Commit and push the log.
 
 ## 7. Finish
 
-End with a short summary: which days were filled (date, topic, accent), which are still missing, and anything that went wrong.
+End with a short summary: which days got kits (date, topic, accent), which are still missing, and anything that went wrong.
