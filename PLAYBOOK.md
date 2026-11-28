@@ -48,6 +48,20 @@ Weekly rhythm (by weekday of the target date):
 |---|---|---|---|---|---|---|
 | color | font | color | color | font | color | font |
 
+**Mix it up: color and font aren't the only post types.** The table above is the default. Up to **2 days a week** (3 in holiday weeks) can swap in a different kind of post when trends, the calendar or `posts/insights.md` point to it. Never post the same special kind two days in a row, and keep at least one color and one font post every week. Good kinds for a web design studio:
+- **Seasonal and holiday:** palettes and font pairings for a moment (Christmas, Hanukkah, New Year, Valentine's Day, spring, summer, back-to-school, Halloween, Black Friday and so on). Built with the normal color/font kinds, with a seasonal photo and accent and hashtags. Post them in the run-up, not after. Keep them inclusive and brand-safe.
+- **Color of the year:** when Pantone or others announce one, turn it into palettes built around it.
+- **Gradients:** 8 gradient pairs sampled from a photo, with hex stops.
+- **UI details:** button styles, card styles, nav bars or hero layouts, shown as 8 small mockups with a one-line tip each.
+- **Web design tips:** "8 things that make a site feel premium", hero section do's and don'ts, website launch checklist, small-business site mistakes, speed and SEO basics, accessibility contrast tips.
+- **Studio posts (at most 1 a week):** a soft "need a website? DM us" carousel or a "what goes into a $499 site" breakdown. Never pushy, and prices only if they're already shown on diamondprostudio.com (check the site first).
+
+Use `kind` values like `color`, `font`, `gradient`, `ui`, `tips`, `studio` in the log, and set `occasion` for seasonal posts. Seasonal posts keep `kind` `color` or `font`.
+
+**Building a new kind.** Color and font (and so seasonal) work with `tool/make_post.py` as it is. The first time a new kind is needed, add it to the tool: a `<kind>_slide` function in `tool/gen_v2.py`, built from the existing `header`, `footer`, `dark` and `photo` helpers, and a branch in `make_post.py` that reuses the same covers (`styleA` / `styleB`, with new top/bottom words such as "Web" / "Tips"), the same outro, the same brand fonts (Inter, Instrument Serif, Geist Mono) and the 1080×1350 size. Add the spec format to the docstring. Content slides: one idea each, a short headline and at most about 25 words. Facts in tips must be correct and current; no made-up statistics. Check the contact sheet against an existing color post: it must look like the same brand. If a new kind isn't ready and clean within the run, build a normal color or font post for that day and try again next run. Commit tool changes with a clear message. Add at most one new kind per run.
+
+**Captions for other kinds** keep the same template shape: a hook line, one line on what's inside, the save + follow line, the photo credit (if there's a photo) and 8 hashtags that fit the kind.
+
 - **Cover style** alternates A/B, continuing from the last post in the log. A uses a tilted serif accent word; B uses the serif-italic second word plus a sticker.
 - **Photo themes rotate.** Never repeat a theme or an Unsplash photo used in the last 8 weeks (check the log). Theme pool: architecture/facades, desert, ocean/beach aerials, forest, mountains/lakes, flowers, neon city night, food/fruit/citrus, interiors, fashion/fabric texture, cars/retro, abstract gradients/glass, snow/ice, autumn, tropical, street markets, sky/clouds, minimal concrete. Pick themes that suit the season.
 - **The accent word** is one evocative word that matches the photo's mood: Soft, Dusk, Coastal, Electric, Citrus, Frost, Retro, Bold, Calm, Velvet, Sunset, Tropic, Moody and so on. It must not repeat any accent in the log.
