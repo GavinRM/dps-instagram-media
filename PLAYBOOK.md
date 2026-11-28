@@ -20,7 +20,7 @@ Images are hosted in this repo (public). Zernio pulls them from `https://raw.git
 
 ## 2. Check the Mac / browser is reachable
 
-Unsplash is only reachable through the **built-in browser** (the `Claude_Browser` tools that run in the Claude desktop app on Gavin's Mac). Load them with ToolSearch (`mcp__remote-devices__Claude_Browser__`).
+Searching works through the Unsplash connector, but the photo file itself can usually only be captured through the **built-in browser** (the `Claude_Browser` tools that run in the Claude desktop app on Gavin's Mac). Load them with ToolSearch (`mcp__remote-devices__Claude_Browser__`).
 
 If those tools are missing or the browser can't be reached, **stop quietly**: end the run with "Mac offline — will retry next run". Don't notify, don't use any other image source, and don't reuse old photos.
 
@@ -36,14 +36,16 @@ Weekly rhythm (by weekday of the target date):
 - **Photo themes rotate.** Never repeat a theme or an Unsplash photo used in the last 8 weeks (check the log). Theme pool: architecture/facades, desert, ocean/beach aerials, forest, mountains/lakes, flowers, neon city night, food/fruit/citrus, interiors, fashion/fabric texture, cars/retro, abstract gradients/glass, snow/ice, autumn, tropical, street markets, sky/clouds, minimal concrete. Pick themes that suit the season.
 - **The accent word** is one evocative word that matches the photo's mood: Soft, Dusk, Coastal, Electric, Citrus, Frost, Retro, Bold, Calm, Velvet, Sunset, Tropic, Moody and so on. It must not repeat any accent in the log.
 
-## 4. Find and capture the photo (built-in browser)
+## 4. Find and capture the photo
 
-1. Search Unsplash, **free photos only**: `https://unsplash.com/s/photos/<query>?license=free&orientation=portrait`. Never use Unsplash+ (paid/watermarked) photos.
-2. Collect candidates with JS on the search page:
+1. **Search with the Unsplash connector first.** Use `mcp__Unsplash__search_photos` with a short query, `orientation: "portrait"` and `plus: "none"` (free photos only, never Unsplash+). If the connector errors (for example an unconfirmed email, or it isn't connected), fall back to the browser search: `https://unsplash.com/s/photos/<query>?license=free&orientation=portrait`.
+2. To compare candidates, open a page in the built-in browser and replace `document.body` with a numbered grid of the candidates' `https://images.unsplash.com/photo-<ID>?w=300&h=375&fit=crop` thumbnails. Take one screenshot.
+   On the browser search page you can collect candidates with:
    `[...document.querySelectorAll('figure img[srcset]')].filter(i=>i.src.includes('images.unsplash.com/photo-')).slice(0,12).map(i=>i.src.split('?')[0])`.
-   To compare them, replace `document.body` with a numbered grid of `?w=300&h=375&fit=crop` thumbnails and take one screenshot.
 3. Pick one with a clear subject, strong color, and some calm area at the bottom for the title. Avoid photos with people's faces or logos/brands as the focus.
-4. Capture at full resolution:
+4. Once picked, call `mcp__Unsplash__download_asset` with its id. This records the download, as Unsplash's guidelines require, and gives the download URL plus the photographer's name for the credit.
+5. **Shortcut:** if `curl -sfo /tmp/p.jpg "<download url>"` works from the workspace (images.unsplash.com allowed), use that file as `raw.jpg` and skip step 6. Normally it's blocked, so the capture happens in the built-in browser.
+6. Capture at full resolution:
    1. Navigate to `https://images.unsplash.com/photo-<ID>?w=1600&h=2000&fit=crop&q=90`.
    2. Take a `scale: 0.1` screenshot only to read the **coordinate frame** size (sw × sh, e.g. 800×1440).
    3. Run this JS (fill in sw, sh). It replaces Chrome's image viewer with its own element, so pane resizes don't reset it:
@@ -60,8 +62,8 @@ Weekly rhythm (by weekday of the target date):
    5. Each screenshot result prints `Image source: /tmp/.../xxx.jpg`. Check that every tile is sw×sh. If the frame size changed mid-way (the pane was resized), redo all tiles.
    6. Stitch the tiles: `python3 tool/stitch.py raw.jpg '<TL json>' tile0.jpg tile1.jpg ...`.
    7. Look at the stitched image (Read it, downscaled) to confirm there are no seams or duplicate tiles.
-5. Prepare the photo: `python3 tool/prep_photo.py raw.jpg photo.jpg`. Add `--strong` if the bottom 40% of the photo is light or busy.
-6. Save the photo for the log: Unsplash photo ID, photographer name (shown on the photo page), and the photo URL.
+7. Prepare the photo: `python3 tool/prep_photo.py raw.jpg photo.jpg`. Add `--strong` if the bottom 40% of the photo is light or busy.
+8. Save the photo for the log: Unsplash photo ID, photographer name (shown on the photo page), and the photo URL.
 
 ## 5. Build the carousel
 
