@@ -1,0 +1,114 @@
+{
+  "next_series": {
+    "color": 11,
+    "font": 5
+  },
+  "last_cover_style": "B",
+  "manual_sets_before_autopilot": [
+    {
+      "kind": "color",
+      "accent": "Vivid",
+      "theme": "colorful hillside village"
+    },
+    {
+      "kind": "color",
+      "accent": "Warm",
+      "theme": "hillside town"
+    },
+    {
+      "kind": "color",
+      "accent": "Neon",
+      "theme": "stained glass"
+    },
+    {
+      "kind": "color",
+      "accent": "Bloom",
+      "theme": "flowers"
+    },
+    {
+      "kind": "color",
+      "accent": "Earthy",
+      "theme": "lake and mountains"
+    },
+    {
+      "kind": "color",
+      "accent": "Calm",
+      "theme": "tropical island"
+    },
+    {
+      "kind": "color",
+      "accent": "Natural",
+      "theme": "park render"
+    },
+    {
+      "kind": "color",
+      "accent": "Soft",
+      "theme": "pink facade"
+    },
+    {
+      "kind": "color",
+      "accent": "Dusk",
+      "theme": "desert dunes"
+    },
+    {
+      "kind": "color",
+      "accent": "Coastal",
+      "theme": "beach aerial"
+    },
+    {
+      "kind": "font",
+      "accent": "Classic",
+      "theme": "turquoise water"
+    },
+    {
+      "kind": "font",
+      "accent": "Bold",
+      "theme": "autumn reflection"
+    },
+    {
+      "kind": "font",
+      "accent": "Sharp",
+      "theme": "chrome hand"
+    },
+    {
+      "kind": "font",
+      "accent": "Electric",
+      "theme": "neon city night"
+    }
+  ],
+  "font_headings_used": [
+    "Playfair Display",
+    "Fraunces",
+    "DM Serif Display",
+    "Cormorant",
+    "Instrument Serif",
+    "Libre Baskerville",
+    "Lora",
+    "EB Garamond",
+    "Anton",
+    "Bebas Neue",
+    "Space Grotesk",
+    "Syne",
+    "Archivo Black",
+    "Oswald",
+    "Unbounded",
+    "Sora",
+    "Familjen Grotesk",
+    "Bricolage",
+    "Plus Jakarta Sans",
+    "Big Shoulders",
+    "Young Serif",
+    "Darker Grotesque",
+    "Red Hat Display",
+    "Schibsted Grotesk",
+    "Chakra Petch",
+    "Rajdhani",
+    "Tomorrow",
+    "Saira",
+    "Outfit",
+    "Lexend",
+    "Teko",
+    "Russo One"
+  ],
+  "posts": []
+}
