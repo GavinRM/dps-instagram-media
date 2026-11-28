@@ -6,9 +6,16 @@ Each run of the scheduled task follows this file from top to bottom. The goal is
 
 Images and kits live in this repo (public): `https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`.
 
-## Morning heads-up (runs between 6:00 and 8:00 AM ET only)
+## Morning post text (runs between 6:00 and 8:00 AM ET only; do this first, right after setup)
 
-If today's date has a kit in `posts/log.json`, text Gavin with the Inkbox connector (`inkbox_imessage_send`) at the phone number given in the scheduled task's prompt. Never write that number into this repo. The text says "Today's post is ready: <accent> <color combos|font pairings>, post at 8:30 AM". It includes the kit link and the first song idea. Send it even if nothing else needs doing this run. If Inkbox is unavailable or the send fails, send a push notification with the same text instead, and mention the failure in the summary.
+If today's date has a kit in `posts/log.json`, text Gavin the whole post over iMessage with the Inkbox connector, at the phone number given in the scheduled task's prompt. Never write that number into this repo. Reuse the existing conversation with that number (find it with `inkbox_conversations_list`, channel `imessage`). Send these messages one at a time, in this order:
+
+1. Intro text: "Today's post (<Day M/D>): <Accent> <color combos|font pairings>. The 10 slides are coming next, in order. Save them, then post at 8:30 AM with music. Caption is at the end."
+2. The 10 slides, **one image per message, 01 to 10 in order**. For each slide, `inkbox_media_stage` (source_type `url`, purpose `imessage`, url = the slide's raw.githubusercontent.com URL), then `inkbox_imessage_send` with that one media binding. Send each only after the previous send has returned. Staged handles expire after about 30 minutes, so stage just before sending.
+3. "Song ideas: <the 3 songs from the log>. Caption (copy everything below):"
+4. The caption by itself (from `KIT.md`), so it can be copied in one tap.
+
+Afterwards, read the conversation (`inkbox_conversation_get`) and check that every message shows `delivered`. If Inkbox is unavailable or any send fails, send a push notification with the intro line and the kit link (`https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`), and mention the failure in the summary. Don't resend messages that were already delivered.
 
 ## 0. Setup (every run starts fresh)
 
