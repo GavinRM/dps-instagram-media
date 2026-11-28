@@ -1,9 +1,9 @@
 {
   "next_series": {
-    "color": 11,
-    "font": 5
+    "color": 12,
+    "font": 7
   },
-  "last_cover_style": "B",
+  "last_cover_style": "A",
   "manual_sets_before_autopilot": [
     {
       "kind": "color",
@@ -108,7 +108,83 @@
     "Outfit",
     "Lexend",
     "Teko",
-    "Russo One"
+    "Russo One",
+    "Bodoni Moda",
+    "Josefin Sans",
+    "Italiana",
+    "Spectral",
+    "Raleway",
+    "Gilda Display",
+    "Marcellus",
+    "Quicksand",
+    "Abril Fatface",
+    "Prata",
+    "Rozha One",
+    "Yeseva One",
+    "Libre Caslon Display",
+    "Gloock",
+    "Bellefair",
+    "Noto Serif Display"
   ],
-  "posts": []
+  "posts": [
+    {
+      "date": "2026-11-29",
+      "slug": "2026-11-29-frost-fonts",
+      "kind": "font",
+      "accent": "Frost",
+      "theme": "snow/ice (frost crystals on window)",
+      "cover_style": "A",
+      "series_num": "05",
+      "unsplash_id": "HRP_hTutMB0",
+      "unsplash_url": "https://unsplash.com/photos/a-close-up-of-ice-crystals-on-a-window-HRP_hTutMB0",
+      "photographer": "Eugene Golovesov",
+      "headings": [
+        "Bodoni Moda",
+        "Josefin Sans",
+        "Italiana",
+        "Spectral",
+        "Raleway",
+        "Gilda Display",
+        "Marcellus",
+        "Quicksand"
+      ],
+      "zernio_post_id": "6b0ac68c75491b7a322634df"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "2026-11-30-citrus-colors",
+      "kind": "color",
+      "accent": "Citrus",
+      "theme": "food/fruit/citrus (sliced citrus flat lay)",
+      "cover_style": "B",
+      "series_num": "11",
+      "unsplash_id": "7r1HxvVC7AY",
+      "unsplash_url": "https://unsplash.com/photos/flat-lay-photography-of-sliced-pomegranate-lime-and-lemon-7r1HxvVC7AY",
+      "photographer": "Bruna Branco",
+      "zernio_post_id": "6b0ac68df59fb279958a47d9"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "2026-12-01-velvet-fonts",
+      "kind": "font",
+      "accent": "Velvet",
+      "theme": "fashion/fabric texture (red velvet curtain)",
+      "cover_style": "A",
+      "series_num": "06",
+      "unsplash_id": "cf-fRsj_HLs",
+      "unsplash_url": "https://unsplash.com/photos/red-textile-in-close-up-photography-cf-fRsj_HLs",
+      "photographer": "Matteo Badini",
+      "headings": [
+        "Abril Fatface",
+        "Prata",
+        "Rozha One",
+        "Yeseva One",
+        "Libre Caslon Display",
+        "Gloock",
+        "Bellefair",
+        "Noto Serif Display"
+      ],
+      "zernio_post_id": "6b0ac68ef59fb279958a47e6"
+    }
+  ]
 }
