@@ -1,21 +1,12 @@
-# Diamond Pro Studio — weekly Instagram autopilot
+# Diamond Pro Studio — Instagram autopilot
 
-Each run of the scheduled task follows this file from top to bottom. The goal is to keep **one ready-to-post carousel kit for each of the next 7 days** for Instagram **@_diamondprostudio**. Gavin posts each one himself at 8:30 AM America/New_York in the Instagram app, so he can add music. Instagram's API, and so Zernio, can't put music on carousels or send Instagram drafts.
+The scheduled task runs **every Sunday and Wednesday evening** and follows this file from top to bottom. Each run first learns from how recent posts did, then builds new carousels and schedules them. The goal is to keep **one finished carousel for each of the next 7 days** for Instagram **@_diamondprostudio**, each **scheduled in Zernio for 8:30 AM America/New_York**. Since 2026-11-28 posting is fully automatic: nothing is texted to Gavin and he doesn't post by hand. Instagram's API can't add music to carousels, so carousels go out without music.
 
-**Never schedule or publish anything through Zernio.** Since 2026-11-28 the autopilot only builds kits. Zernio (account id `6b0a3c2e3bbd737cc7183d49`) is used read-only, to make sure nothing is also queued there.
+Zernio account id: `6b0a3c2e3bbd737cc7183d49` (Instagram). Only ever create, edit or delete Zernio posts that this autopilot created (their ids are in `posts/log.json`). Never use `publish_now`; always schedule.
 
-Images and kits live in this repo (public): `https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`.
+Images and kits live in this repo (public): `https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`. Raw image URLs (for Zernio): `https://raw.githubusercontent.com/GavinRM/dps-instagram-media/main/posts/<date>-<slug>/NN.jpg`.
 
-## Morning post text (runs between 6:00 and 8:00 AM ET only; do this first, right after setup)
-
-If today's date has a kit in `posts/log.json`, text Gavin the whole post over iMessage with the Inkbox connector, at the phone number given in the scheduled task's prompt. Never write that number into this repo. Reuse the existing conversation with that number (find it with `inkbox_conversations_list`, channel `imessage`). Send these messages one at a time, in this order:
-
-1. Intro text: "Today's post (<Day M/D>): <Accent> <color combos|font pairings>. The 10 slides are coming next, in order. Save them, then post at 8:30 AM with music. Caption is at the end."
-2. The 10 slides, **one image per message, 01 to 10 in order**. For each slide, `inkbox_media_stage` (source_type `url`, purpose `imessage`, url = the slide's raw.githubusercontent.com URL), then `inkbox_imessage_send` with that one media binding. Send each only after the previous send has returned. Staged handles expire after about 30 minutes, so stage just before sending.
-3. "Song ideas: <the 3 songs from the log>. Caption (copy everything below):"
-4. The caption by itself (from `KIT.md`), so it can be copied in one tap.
-
-Afterwards, read the conversation (`inkbox_conversation_get`) and check that every message shows `delivered`. If Inkbox is unavailable or any send fails, send a push notification with the intro line and the kit link (`https://github.com/GavinRM/dps-instagram-media/blob/main/posts/<date>-<slug>/KIT.md`), and mention the failure in the summary. Don't resend messages that were already delivered.
+Only text Gavin (Inkbox, number in the task prompt) when something is broken and needs him, for example a post failed in Zernio or the Instagram account disconnected. Never write that number into this repo.
 
 ## 0. Setup (every run starts fresh)
 
@@ -26,16 +17,30 @@ Afterwards, read the conversation (`inkbox_conversation_get`) and check that eve
 ## 1. Work out which days need a post
 
 1. Get the current time in America/New_York.
-2. The target days are the next 7 calendar days whose 8:30 AM slot is **more than 90 minutes away**.
-3. A day is already covered if `posts/log.json` has an entry for that date and `posts/<date>-<slug>/KIT.md` exists. Also check Zernio `posts_list` (status `scheduled`). If anything is queued there, don't touch it, and mention it in the summary.
-4. If no day is missing, stop (after the morning heads-up, if one is due). Say "Queue full" in one line.
-5. **Build at most 3 posts per run**, earliest missing day first. Later runs fill the rest.
+2. The target days are the next 7 calendar days whose 8:30 AM slot is **more than 90 minutes away**. (Runs are only on Sundays and Wednesdays, so every run must leave the whole next 7 days built and scheduled.)
+3. A day is **built** if `posts/log.json` has an entry for that date and `posts/<date>-<slug>/KIT.md` exists. It is **scheduled** if that entry has a `zernio_post_id` that Zernio `posts_list` (status `scheduled`) still shows.
+4. **Schedule check first (every run):** for every built day in the next 7 days whose 8:30 AM slot is more than 15 minutes away and that isn't scheduled, schedule it now (step 6.5). Also check Zernio `posts_list` with status `failed`: if one of our posts failed, retry it once (`posts_retry`); if it fails again, text Gavin one short line and mention it in the summary. Posts queued in Zernio that aren't ours: never touch them, just mention them.
+5. If no day is missing a build, stop. Say "Queue full" in one line.
+6. **Build at most 5 posts per run**, earliest missing day first. If more than 5 are missing, build the earliest 5 and say so in the summary.
+
+## 1b. Learn from recent posts (every run, before picking topics)
+
+1. Get analytics from Zernio for account `6b0a3c2e3bbd737cc7183d49` (`analytics_get_analytics`, source `all`) for the last 30 days, sorted by saves and then by reach; also follower stats if available. If the data is stale, wait briefly and try once more. If there are no posts with metrics yet, skip to step 2 of this file's "Pick the topic" section and keep the existing `posts/insights.md` (if any).
+2. Match each Instagram post to its entry in `posts/log.json` (date, kind, theme, accent, specific colors/fonts, cover style, trend, caption hook).
+3. Work out what's doing well: top 3 and bottom 3 posts by saves, saves per reach and reach; which kinds (color vs font), themes, accents, cover styles, trends used and hook styles did best; and the week-over-week change in followers, reach and saves. Base conclusions only on the numbers, and say when the sample is too small to tell.
+4. Rewrite `posts/insights.md` (under about 60 lines): date range, a short metrics table, "Do more of", "Do less of", "Experiments to try" (1 or 2 small tests, e.g. a different hook style, so the autopilot keeps learning), and a log of what each past experiment showed. Never write phone numbers or private details into this public repo. Commit and push it.
 
 ## 2. Image source (cloud, no Mac needed)
 
 Photos come from the **Unsplash connector** (`mcp__Unsplash__*`). The workspace downloads the files directly from images.unsplash.com, which is allowed in the network settings. Gavin's Mac and the built-in browser are **not needed**. Use the browser capture in step 4.6 only as a fallback, if a direct download ever fails and the `Claude_Browser` tools happen to be available. If neither works, stop and report it in one line.
 
 ## 3. Pick the topic for each missing day
+
+**Trend scan (once per run, before picking topics).** Spend a few WebSearch calls on what's trending in design right now and write 3 to 6 short bullets into the run's notes (not the repo). Look for: the current and newly announced colors of the year (Pantone and others), color and font trends designers are posting about this month, newly popular Google Fonts, seasonal moments in the next 7 days (holidays, events, seasons changing), and what kinds of design carousels are getting saved on Instagram. Prefer sources from the last 30 days.
+
+**Performance insights.** Read `posts/insights.md` (written in step 1b). Favor its "Do more of" list and suggestions and avoid its "Do less of" list.
+
+Put at most one experiment from "Experiments to try" into each run's batch and record it in the log entry as `experiment`, so the next run can see how it did. Use both to choose each day's theme, accent word, colors or fonts, and the caption's hook line. Trends and insights steer **what** the post is about; they never change the slide layouts, cover styles or brand look, and never override the rules below (weekly rhythm, no repeats, free photos only). When a trend is used, say so briefly in the caption's first line when it fits naturally (for example "Pantone's color of the year, as 8 palettes"). Skip trends that are tied to a brand you'd have to show, to politics or to tragedy.
 
 Weekly rhythm (by weekday of the target date):
 
@@ -114,12 +119,12 @@ Weekly rhythm (by weekday of the target date):
 
    <8 relevant hashtags: always #webdesign #uidesign, then #colorpalette #colorcombos or #fontpairing #typography, plus 4 topic tags>
    ```
-2. **Song ideas.** Once per run, use WebSearch to find what's trending on Instagram Reels this week. Read one or two current roundup pages (for example dashsocial.com, inmagic.ai or creatordb.app trending-audio lists) through a web-fetch agent. For each kit pick **3 songs** whose mood fits the photo and accent (calm and wintry for ice, bright for citrus, moody for dark fabric). Give each as title, artist and a two-to-three-word mood. Skip holiday songs before December 1 and after December 26. Never download or attach audio. Gavin picks the track in the Instagram app.
-3. Write `posts/<date>-<slug>/KIT.md`, copying the layout of an existing kit (for example `posts/2026-11-30-citrus-colors/KIT.md`). It has a title with the posting day, "How to post" steps, the 3 song ideas plus the note that business accounts may not have every song, the caption in a code block, and the 10 slides as `![NN](NN.jpg)`.
+2. *(Retired: song ideas aren't needed now that carousels post automatically without music. Skip this.)* Old step: once per run, use WebSearch to find what's trending on Instagram Reels this week. Read one or two current roundup pages (for example dashsocial.com, inmagic.ai or creatordb.app trending-audio lists) through a web-fetch agent. For each kit pick **3 songs** whose mood fits the photo and accent (calm and wintry for ice, bright for citrus, moody for dark fabric). Give each as title, artist and a two-to-three-word mood. Skip holiday songs before December 1 and after December 26. Never download or attach audio. Gavin picks the track in the Instagram app.
+3. Write `posts/<date>-<slug>/KIT.md`, copying the layout of an existing kit (for example `posts/2026-11-30-citrus-colors/KIT.md`). It has a title with the posting day, a "Status" line ("Scheduled automatically in Zernio for 8:30 AM ET"), one line on which trend or insight shaped it (if any), the caption in a code block, and the 10 slides as `![NN](NN.jpg)`. No "How to post" steps and no song ideas.
 4. Commit `01..10.jpg`, `spec.json` and `KIT.md`, and push to `main` (end the commit message with the session's attribution lines). Confirm `curl -s -o /dev/null -w "%{http_code}"` on `01.jpg`'s raw URL returns 200.
-5. Never create, schedule or publish posts in Zernio, and never use `publish_now`. Never touch posts you didn't create.
-6. Append to `posts/log.json`: date, slug, kind, accent, theme, cover_style, series_num, unsplash id/url, photographer, `"mode": "kit"`, songs, and headings for font posts. Bump the counter and `last_cover_style`. Commit and push the log.
+5. **Schedule it in Zernio.** First run `validate_post` (platform `instagram`, accountId above, the caption, and the 10 raw image URLs `01..10.jpg` in order as image media items) and fix anything it reports. Then `posts_create` with platform `instagram`, `account_id` above, `content` = the caption, `media_urls` = the 10 raw URLs comma-separated in order, and `schedule_minutes` = whole minutes from now until 8:30 AM America/New_York on the post's date (work it out from the current time; never 0 and never `publish_now`). Then `posts_get` the new post and check it shows status scheduled, 10 images and the right time. Save its id as `zernio_post_id`. Never touch posts you didn't create.
+6. Append to `posts/log.json`: date, slug, kind, accent, theme, cover_style, series_num, unsplash id/url, photographer, `"mode": "auto"`, `zernio_post_id`, `trend` (a few words, or null), `experiment` (or null), `hook` (the caption's first line), and headings for font posts. Bump the counter and `last_cover_style`. Commit and push the log.
 
 ## 7. Finish
 
-End with a short summary: which days got kits (date, topic, accent), which are still missing, and anything that went wrong.
+End with a short summary: which days were built and scheduled (date, topic, accent, trend used), which are still missing, and anything that went wrong.
