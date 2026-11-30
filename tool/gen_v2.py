@@ -238,3 +238,27 @@ if __name__ == '__main__':
         open(os.path.join(out, fn), 'w').write(html)
     json.dump({fn: t for fn, (t, _) in files.items()}, open(os.path.join(out, '_titles.json'), 'w'))
     print(len(files))
+
+def gradient_slide(count, a, b, angle=160):
+    """One gradient: a big swatch from stop A to stop B, then both stops and the CSS line."""
+    (n1, c1), (n2, c2) = a, b
+    def stop(role, name, col):
+        return f'''      <div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <span style="font-family: {M}; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; opacity: .7">{role}</span>
+        <div style="display: flex; align-items: center; gap: 18px">
+          <span style="flex: none; font-family: {B}; width: 58px; height: 58px; border-radius: 50%; background: {col}; border: 2px solid rgba(255,255,255,.18)"></span>
+          <span style="font-family: {B}; font-weight: 600; font-size: 52px; line-height: 1; letter-spacing: -.04em; white-space: nowrap">{name}</span>
+        </div>
+        <span style="align-self: flex-start; padding: 8px 14px; border-radius: 8px; border: 2px solid rgba(255,255,255,.55); font-family: {M}; font-size: 20px; letter-spacing: .04em">{col}</span>
+      </div>
+'''
+    pill = 'padding: 9px 14px; border-radius: 8px; background: rgba(10,11,12,.55); color: #EDEDED; font-family: ' + M + '; font-size: 18px; letter-spacing: .1em; text-transform: uppercase'
+    return dark(count, f'''  <div style="flex: 1 1 0; border-radius: 18px; background: linear-gradient({angle}deg, {c1}, {c2}); padding: 28px; display: flex; justify-content: space-between; align-items: flex-start">
+    <span style="{pill}">Gradient</span><span style="{pill}">{angle}°</span>
+  </div>
+  <div style="border-radius: 18px; border: 1px solid rgba(255,255,255,.1); background: #121314; padding: 34px 36px 30px; display: flex; flex-direction: column; gap: 30px">
+    <div style="display: flex; gap: 28px">
+{stop('From', n1, c1)}{stop('To', n2, c2)}    </div>
+    <span style="font-family: {M}; font-size: 21px; color: {CYAN}; letter-spacing: .01em">background: linear-gradient({angle}deg, {c1}, {c2});</span>
+  </div>
+''')

@@ -14,6 +14,12 @@ spec.json (font pairings):
   "cover_style": "A" | "B", "photo": "...", "light": "#F1E6F0", "dark": "#1A0622",
   "pairs": [["Heading Font", 700, false, "Body Font"], ... 8 pairs]   # weight, italic
 }
+spec.json (gradients):
+{
+  "kind": "gradient", "series_num": "01", "accent": "Aurora", "accent_color": "#8FF0C8",
+  "cover_style": "A" | "B", "photo": "...", "angle": 160,            # angle optional, default 160
+  "pairs": [[["From name", "#HEX"], ["To name", "#HEX"]], ... 8 gradients]
+}
 Fonts are rendered from local @fontsource packages; missing ones are npm-installed automatically.
 """
 import json, os, re, sys, glob, subprocess, asyncio
@@ -55,10 +61,13 @@ def build(spec):
     PH = 'PHOTO'
     G.IMG[PH] = PH
     acc, col, num = spec['accent'], spec['accent_color'], spec['series_num']
-    color = spec['kind'] == 'color'
-    series = 'Color Combos' if color else 'Font Pairings'
-    top, bot = ('Color', 'Combos') if color else ('Font', 'Pairings')
-    swipe = 'Swipe for the palette →' if color else 'Swipe for the pairs →'
+    kind = spec['kind']
+    color = kind == 'color'
+    series, top, bot, swipe, outro_line = {
+        'color': ('Color Combos', 'Color', 'Combos', 'Swipe for the palette →', 'Follow for the next set of color combos.'),
+        'font': ('Font Pairings', 'Font', 'Pairings', 'Swipe for the pairs →', 'Follow for more free font pairings.'),
+        'gradient': ('Gradients', 'Color', 'Gradients', 'Swipe for the gradients →', 'Follow for more gradients and palettes.'),
+    }[kind]
     ser = f'{series} — {num}'
     cover = styleA(ser, PH, acc, col, top, bot, swipe) if spec.get('cover_style', 'A') == 'A' else \
         styleB(ser, PH, acc, col, top, bot, swipe, f'Part {num} · {acc}')
@@ -66,14 +75,16 @@ def build(spec):
     fams = {'Inter', 'Geist Mono', 'Instrument Serif'}
     for i, p in enumerate(spec['pairs'][:8]):
         cnt = f'{series} {num} · {i + 2:02d}/10'
-        if color:
+        if kind == 'gradient':
+            slides.append(G.gradient_slide(cnt, p[0], p[1], spec.get('angle', 160)))
+        elif color:
             (n1, c1), (n2, c2) = p
             slides.append(G.color_slide(cnt, (n1, c1), (n2, c2)))
         else:
             hn, hw, it, bn = p
             fams |= {hn, bn}
             slides.append(G.font_slide(cnt, hn, css_family(hn), hw, it, bn, css_family(bn), spec['light'], spec['dark']))
-    slides.append(G.outro(ser, PH, 'Follow for the next set of color combos.' if color else 'Follow for more free font pairings.'))
+    slides.append(G.outro(ser, PH, outro_line))
     return slides, fams
 
 

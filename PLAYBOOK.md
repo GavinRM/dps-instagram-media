@@ -60,7 +60,7 @@ Use `kind` values like `color`, `font`, `gradient`, `ui`, `tips`, `studio` in th
 
 **Building a new kind.** Color and font (and so seasonal) work with `tool/make_post.py` as it is. The first time a new kind is needed, add it to the tool: a `<kind>_slide` function in `tool/gen_v2.py`, built from the existing `header`, `footer`, `dark` and `photo` helpers, and a branch in `make_post.py` that reuses the same covers (`styleA` / `styleB`, with new top/bottom words such as "Web" / "Tips"), the same outro, the same brand fonts (Inter, Instrument Serif, Geist Mono) and the 1080×1350 size. Add the spec format to the docstring. Content slides: one idea each, a short headline and at most about 25 words. Facts in tips must be correct and current; no made-up statistics. Check the contact sheet against an existing color post: it must look like the same brand. If a new kind isn't ready and clean within the run, build a normal color or font post for that day and try again next run. Commit tool changes with a clear message. Add at most one new kind per run.
 
-**Captions for other kinds** keep the same template shape: a hook line, one line on what's inside, the save + follow line, the photo credit (if there's a photo) and 8 hashtags that fit the kind.
+**Captions for other kinds** follow the same human-voice rules in step 6.1: a specific opening, one real opinion, a short call to action, the photo credit (if there's a photo) and 8 hashtags that fit the kind.
 
 - **Cover style** alternates A/B, continuing from the last post in the log. A uses a tilted serif accent word; B uses the serif-italic second word plus a sticker.
 - **Photo themes rotate.** Never repeat a theme or an Unsplash photo used in the last 8 weeks (check the log). Theme pool: architecture/facades, desert, ocean/beach aerials, forest, mountains/lakes, flowers, neon city night, food/fruit/citrus, interiors, fashion/fabric texture, cars/retro, abstract gradients/glass, snow/ice, autumn, tropical, street markets, sky/clouds, minimal concrete. Pick themes that suit the season.
@@ -97,6 +97,8 @@ Use `kind` values like `color`, `font`, `gradient`, `ui`, `tips`, `studio` in th
 
 ## 5. Build the carousel
 
+**Gradient posts** (`kind: "gradient"`, added 2026-11-30): 8 pairs of `[["From name", "#HEX"], ["To name", "#HEX"]]` sampled from the photo, optional `angle` (default 160). Each slide shows the gradient, both stops and the CSS line. Pick stops that blend nicely (no muddy gray midpoints).
+
 **Color posts:**
 1. Run `python3 tool/palette.py raw.jpg` for dominant colors and contrast hints.
 2. Choose **8 pairs**, each a Primary + Accent (light + dark). Rules:
@@ -121,18 +123,12 @@ Use `kind` values like `color`, `font`, `gradient`, `ui`, `tips`, `studio` in th
 
 ## 6. Write the kit and publish it
 
-1. Caption template (keep it under ~600 characters):
-   ```
-   <Accent> <color combos|font pairings>, pulled from <one short phrase about the photo> <one fitting emoji>
-
-   <8 palette pairs with hex codes | 8 heading + body pairings>, ready for your next website, brand or UI.
-
-   Save this for your next build ✦ Follow @_diamondprostudio for weekly color + font drops.
-
-   📷 Photo: <photographer> on Unsplash
-
-   <8 relevant hashtags: always #webdesign #uidesign, then #colorpalette #colorcombos or #fontpairing #typography, plus 4 topic tags>
-   ```
+1. **Captions must sound like Gavin wrote them, not like AI** (his feedback, 2026-11-30: the old template read as "way too AI generated"). Write each one fresh, under ~600 characters, like a designer talking to other designers:
+   - Open with something specific and human: a trend in plain words ("Benjamin Moore, Sherwin-Williams and Behr all picked greens for 2027"), the mood of the photo in a short scene ("Lamp on, curtains drawn, coffee going"), or what it's for ("Holiday cards, gift guides, a December sale banner").
+   - Give one real opinion: name a favorite pair and say where you'd use it (a cafe site, a hero section, big headlines only).
+   - Then a short, plain call to action ("Save it for later", "Which one would you use?"). Vary it; don't repeat the same line every day.
+   - Credit as `Photo by <photographer> on Unsplash`, then 8 hashtags (always #webdesign #uidesign, then #colorpalette #colorcombos or #fontpairing #typography, plus 4 topic tags).
+   - Avoid the AI tells: "pulled from", "ready for your next website, brand or UI", "elevate", "vibes", "drop", stacked emojis, ✦ or 📷 symbols, em dashes, and the same sentence shape every day. Zero or one emoji. Facts must be true (e.g. "all free on Google Fonts" only if they are).
 2. *(Retired: song ideas aren't needed now that carousels post automatically without music. Skip this.)* Old step: once per run, use WebSearch to find what's trending on Instagram Reels this week. Read one or two current roundup pages (for example dashsocial.com, inmagic.ai or creatordb.app trending-audio lists) through a web-fetch agent. For each kit pick **3 songs** whose mood fits the photo and accent (calm and wintry for ice, bright for citrus, moody for dark fabric). Give each as title, artist and a two-to-three-word mood. Skip holiday songs before December 1 and after December 26. Never download or attach audio. Gavin picks the track in the Instagram app.
 3. Write `posts/<date>-<slug>/KIT.md`, copying the layout of an existing kit (for example `posts/2026-11-30-citrus-colors/KIT.md`). It has a title with the posting day, a "Status" line ("Scheduled automatically in Zernio for 8:30 AM ET"), one line on which trend or insight shaped it (if any), the caption in a code block, and the 10 slides as `![NN](NN.jpg)`. No "How to post" steps and no song ideas.
 4. Commit `01..10.jpg`, `spec.json` and `KIT.md`, and push to `main` (end the commit message with the session's attribution lines). Confirm `curl -s -o /dev/null -w "%{http_code}"` on `01.jpg`'s raw URL returns 200.
