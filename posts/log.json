@@ -1,9 +1,10 @@
 {
  "next_series": {
-  "color": 12,
-  "font": 7
+  "color": 14,
+  "font": 9,
+  "gradient": 2
  },
- "last_cover_style": "A",
+ "last_cover_style": "B",
  "manual_sets_before_autopilot": [
   {
    "kind": "color",
@@ -124,7 +125,23 @@
   "Libre Caslon Display",
   "Gloock",
   "Bellefair",
-  "Noto Serif Display"
+  "Noto Serif Display",
+  "Cinzel",
+  "Rufina",
+  "Forum",
+  "Sorts Mill Goudy",
+  "Great Vibes",
+  "Petrona",
+  "Ibarra Real Nova",
+  "Old Standard TT",
+  "Manrope",
+  "Instrument Sans",
+  "Hanken Grotesk",
+  "Onest",
+  "Geist",
+  "Public Sans",
+  "Albert Sans",
+  "Urbanist"
  ],
  "posts": [
   {
@@ -204,14 +221,130 @@
    ],
    "zernio_post_id": "6b0af7c5ca5faaefb8381d14",
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-28 (silent carousel)",
+   "note": "Scheduled automatically in Zernio 2026-11-28 (silent carousel); caption rewritten 2026-11-30 in a human voice (Gavin feedback)",
    "songs": [
     "Angel Of My Dreams – JADE",
     "Patient Zero – Taylor Swift",
     "Time – Pink Floyd"
    ],
    "trend": null,
-   "experiment": null
+   "experiment": null,
+   "hook": "A red velvet curtain and 8 font pairings with a bit of drama to them."
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "2026-12-02-evergreen-colors",
+   "kind": "color",
+   "accent": "Evergreen",
+   "theme": "forest (green forest path)",
+   "cover_style": "B",
+   "series_num": "12",
+   "unsplash_id": "J-b3oYb2kHM",
+   "unsplash_url": "https://unsplash.com/photos/a-forest-path-winding-through-tall-green-trees-J-b3oYb2kHM",
+   "photographer": "Hanna Lazar",
+   "zernio_post_id": "6b0d7f674479bfcb0d2408ce",
+   "trend": "2027 paint colors of the year lean green",
+   "occasion": null,
+   "mode": "auto",
+   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
+   "hook": "Benjamin Moore, Sherwin-Williams and Behr all picked greens for 2027. So here's a whole forest of them to work with."
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "2026-12-03-aurora-gradients",
+   "kind": "gradient",
+   "accent": "Aurora",
+   "theme": "sky (aurora over snowy forest)",
+   "cover_style": "A",
+   "series_num": "01",
+   "unsplash_id": "5_lSZqM4nMM",
+   "unsplash_url": "https://unsplash.com/photos/aurora-borealis-over-a-snowy-forest-landscape-with-pine-trees-5_lSZqM4nMM",
+   "photographer": "David Becker",
+   "zernio_post_id": "6b0d7f684c571880e3933650",
+   "trend": null,
+   "occasion": null,
+   "mode": "auto",
+   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA); first gradient post",
+   "hook": "Trying something different today: gradients instead of flat pairs. All 8 are sampled from this northern lights shot, and the CSS is on every slide so you can copy it straight in."
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "2026-12-04-glow-fonts",
+   "kind": "font",
+   "accent": "Glow",
+   "theme": "holiday lights (golden bokeh)",
+   "cover_style": "B",
+   "series_num": "07",
+   "unsplash_id": "VOoo-QFL7Uo",
+   "unsplash_url": "https://unsplash.com/photos/golden-bokeh-lights-festive-VOoo-QFL7Uo",
+   "photographer": "Karine Germain",
+   "zernio_post_id": "6b0d7f692f2a6a9538230de5",
+   "trend": null,
+   "occasion": "holiday season",
+   "headings": [
+    "Cinzel",
+    "Rufina",
+    "Forum",
+    "Sorts Mill Goudy",
+    "Great Vibes",
+    "Petrona",
+    "Ibarra Real Nova",
+    "Old Standard TT"
+   ],
+   "mode": "auto",
+   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
+   "hook": "Holiday cards, gift guides, a December sale banner. These 8 font pairs are a little dressed up without getting hard to read."
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "2026-12-05-cozy-colors",
+   "kind": "color",
+   "accent": "Cozy",
+   "theme": "interiors (warm floor lamp)",
+   "cover_style": "A",
+   "series_num": "13",
+   "unsplash_id": "f9mpWX2a-QU",
+   "unsplash_url": "https://unsplash.com/photos/a-table-with-two-vases-and-a-lamp-on-it-f9mpWX2a-QU",
+   "photographer": "Mary Skrynnikova",
+   "zernio_post_id": "6b0d7f6a4c571880e3933673",
+   "trend": null,
+   "occasion": "early winter",
+   "mode": "auto",
+   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
+   "hook": "Lamp on, curtains drawn, coffee going. That's the whole mood of this one."
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "2026-12-06-brutalist-fonts",
+   "kind": "font",
+   "accent": "Brutalist",
+   "theme": "minimal concrete",
+   "cover_style": "B",
+   "series_num": "08",
+   "unsplash_id": "ItvVUpgac0o",
+   "unsplash_url": "https://unsplash.com/photos/gray-concrete-monolith-ItvVUpgac0o",
+   "photographer": "Simone Hutsch",
+   "zernio_post_id": "6b0d7f6b4c571880e3933681",
+   "trend": null,
+   "occasion": null,
+   "headings": [
+    "Manrope",
+    "Instrument Sans",
+    "Hanken Grotesk",
+    "Onest",
+    "Geist",
+    "Public Sans",
+    "Albert Sans",
+    "Urbanist"
+   ],
+   "mode": "auto",
+   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
+   "hook": "Concrete, sky and not much else. These are 8 no-nonsense font pairs for sites that want to look clean and sure of themselves."
   }
  ]
 }

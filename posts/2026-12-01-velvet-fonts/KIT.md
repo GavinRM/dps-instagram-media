@@ -4,13 +4,13 @@
 
 ## Caption
 ```
-Velvet font pairings, pulled from the deep red folds of a theatre curtain 🎭
+A red velvet curtain and 8 font pairings with a bit of drama to them.
 
-8 heading + body pairings, ready for your next website, brand or UI.
+These lean classic and high-contrast, which suits restaurants, wine bars, salons, anything a little upscale. Abril Fatface + Lato is the easiest one to get right.
 
-Save this for your next build ✦ Follow @_diamondprostudio for weekly color + font drops.
+All free on Google Fonts. Save it for your next project.
 
-📷 Photo: Matteo Badini on Unsplash
+Photo by Matteo Badini on Unsplash
 
 #webdesign #uidesign #fontpairing #typography #serif #brandidentity #googlefonts #luxurybranding
 ```
