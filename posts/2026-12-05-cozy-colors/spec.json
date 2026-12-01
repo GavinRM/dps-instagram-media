@@ -1,1 +1,130 @@
-{"kind": "color", "series_num": "13", "accent": "Cozy", "accent_color": "#FCDA96", "cover_style": "A", "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/cozy/photo.jpg", "pairs": [[["Lamp Glow", "#FCDA96"], ["Walnut", "#3D260D"]], [["Linen", "#D3CEC3"], ["Espresso", "#181003"]], [["Caramel", "#A77B4A"], ["Espresso", "#181003"]], [["Lamp Glow", "#FCDA96"], ["Rust", "#884917"]], [["Oat", "#C0B7A7"], ["Walnut", "#3D260D"]], [["Linen", "#D3CEC3"], ["Cocoa", "#5D3A18"]], [["Taupe", "#B0A08A"], ["Espresso", "#181003"]], [["Lamp Glow", "#FCDA96"], ["Cocoa", "#5D3A18"]]]}
+{
+ "topic": "Color Combos",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/cozy/raw.jpg",
+ "accent": "#FCDA96",
+ "slides": [
+  {
+   "type": "cover",
+   "script": "cozy",
+   "big": "COLORS",
+   "sub": "8 warm combos for caf\u00e9s & bakeries",
+   "script_size": 210,
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/cozy/raw.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "color",
+   "n": "01",
+   "a": [
+    "Lamp Glow",
+    "#FCDA96"
+   ],
+   "b": [
+    "Walnut",
+    "#3D260D"
+   ],
+   "note": "my favorite"
+  },
+  {
+   "type": "color",
+   "n": "02",
+   "a": [
+    "Linen",
+    "#D3CEC3"
+   ],
+   "b": [
+    "Espresso",
+    "#181003"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "03",
+   "a": [
+    "Caramel",
+    "#A77B4A"
+   ],
+   "b": [
+    "Espresso",
+    "#181003"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Lamp Glow",
+    "#FCDA96"
+   ],
+   "b": [
+    "Rust",
+    "#884917"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "05",
+   "a": [
+    "Oat",
+    "#C0B7A7"
+   ],
+   "b": [
+    "Walnut",
+    "#3D260D"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "06",
+   "a": [
+    "Linen",
+    "#D3CEC3"
+   ],
+   "b": [
+    "Cocoa",
+    "#5D3A18"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Taupe",
+    "#B0A08A"
+   ],
+   "b": [
+    "Espresso",
+    "#181003"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "08",
+   "a": [
+    "Lamp Glow",
+    "#FCDA96"
+   ],
+   "b": [
+    "Cocoa",
+    "#5D3A18"
+   ]
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next warm-toned site",
+   "bg": {
+    "crop": [
+     0.5,
+     0.3,
+     1.3
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

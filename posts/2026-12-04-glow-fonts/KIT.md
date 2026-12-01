@@ -1,6 +1,6 @@
 # Glow font pairings: post at 8:30 AM ET, Friday, December 4
 
-**Status:** Scheduled automatically in Zernio for 8:30 AM ET (no music).
+**Status:** Scheduled automatically in Zernio for 8:30 AM ET. Rebuilt in the v3 look on 2026-12-01.
 
 **Why this one:** Occasion: holiday season (cards, gift guides, December promos).
 

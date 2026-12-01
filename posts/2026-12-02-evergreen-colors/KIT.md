@@ -1,6 +1,6 @@
 # Evergreen color combos: post at 8:30 AM ET, Wednesday, December 2
 
-**Status:** Scheduled automatically in Zernio for 8:30 AM ET (no music).
+**Status:** Scheduled automatically in Zernio for 8:30 AM ET. Rebuilt in the v3 look on 2026-12-01.
 
 **Why this one:** Trend: the 2027 paint colors of the year are mostly greens (Benjamin Moore, Sherwin-Williams, Behr).
 

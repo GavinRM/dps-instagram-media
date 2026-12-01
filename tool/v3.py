@@ -125,7 +125,7 @@ class Deck:
         right = sl.get('foot_right') or ('Swipe →' if i == 0 else 'diamondprostudio.com' if i == n - 1 else 'Save for later')
         note = ''
         if sl.get('note'):
-            pos = sl.get('note_pos', 'right:80px;top:250px')
+            pos = sl.get('note_pos') or ('left:90px;bottom:150px' if sl['type'] in ('color', 'gradient') else 'right:80px;top:250px')
             note = f'<div class="hand" style="position:absolute;{pos};font-size:68px;transform:rotate(-6deg);color:{acc}">{esc(sl["note"])}</div>'
         top = (f'<div class="top" style="color:{fg}"><span>{esc(self.s.get("month", ""))}</span>'
                f'<span>@_diamondprostudio</span><span>{esc(self.s["topic"])}</span></div>')
@@ -135,7 +135,7 @@ class Deck:
 
     # ---------- slide types ----------
     def cover(self, sl):
-        size = sl.get('big_size') or max(150, min(330, int(1900 / max(4, len(sl['big'])))))
+        size = sl.get('big_size') or max(120, min(320, int(960 / (0.7 * max(3, len(sl['big']))))))
         def f(fg, acc, dark):
             return f'''<div style="position:absolute;top:{sl.get('top', 300)}px;left:40px;right:40px;text-align:center">
  <div class="ser" style="font-size:{sl.get('script_size', 210)}px;line-height:.8;color:{acc};text-shadow:0 6px 40px rgba(0,0,0,.5)">{esc(sl['script'])}</div>
@@ -183,8 +183,8 @@ class Deck:
         def f(fg, acc, dark):
             t = sl['title']
             ts = 96 if len(t) <= 26 else 76
-            return f'''<div style="position:absolute;top:150px;left:56px;right:56px">{self.head(sl, acc)}
- <div style="font-weight:800;font-size:{ts}px;line-height:.98;letter-spacing:-.045em;margin-top:6px">{esc(t)}</div>
+            return f'''<div style="position:absolute;top:150px;left:56px">{self.head(sl, acc)}</div><div style="position:absolute;bottom:140px;left:56px;right:56px">
+ <div style="font-weight:800;font-size:{ts}px;line-height:.98;letter-spacing:-.045em">{esc(t)}</div>
  <div class="body" style="margin-top:30px;font-size:36px">{esc(sl['body'])}</div>
  <pre class="mono" style="margin-top:40px;padding:34px 38px;border-radius:20px;background:#0B0D0E;color:#E8F7F8;font-size:{sl.get('code_size', 30)}px;line-height:1.5;white-space:pre-wrap;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 60px rgba(0,0,0,.35)">{esc(sl['code'])}</pre></div>'''
         return f
@@ -223,10 +223,10 @@ class Deck:
         def f(fg, acc, dark):
             hs = 'italic' if it else 'normal'
             ns = 120 if len(hn) <= 10 else 96 if len(hn) <= 15 else 80
-            return f'''<div style="position:absolute;top:150px;left:56px;right:56px">{self.head(sl, acc)}
- <div class="mono" style="font-size:22px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-top:14px">Heading</div>
+            return f'''<div style="position:absolute;top:150px;left:56px">{self.head(sl, acc)}</div><div style="position:absolute;bottom:140px;left:56px;right:56px">
+ <div class="mono" style="font-size:22px;letter-spacing:.12em;text-transform:uppercase;opacity:.75">Heading</div>
  <div style="font-family:{css_family(hn)};font-weight:{hw};font-style:{hs};font-size:{ns}px;line-height:1;margin-top:10px">{esc(hn)}</div>
- <div style="font-family:{css_family(hn)};font-weight:{hw};font-style:{hs};font-size:220px;line-height:1;margin-top:6px;color:{acc}">Aa Gg</div>
+ <div style="font-family:{css_family(hn)};font-weight:{hw};font-style:{hs};font-size:260px;line-height:1;margin-top:6px;color:{acc}">Aa Gg</div>
  <div class="mono" style="font-size:22px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-top:30px">Body · {esc(bn)}</div>
  <div style="font-family:{css_family(bn)};font-size:36px;line-height:1.45;margin-top:12px;max-width:920px">{esc(sl.get('sample', 'Clear, friendly body text that stays easy to read on any phone screen.'))}</div>
  <div class="mono" style="font-size:22px;letter-spacing:.06em;margin-top:30px;opacity:.8">Good for: {esc(sl.get('use', ''))}</div></div>'''
@@ -235,8 +235,8 @@ class Deck:
     def versus(self, sl):
         def f(fg, acc, dark):
             (a, at), (b, bt) = sl['a'], sl['b']
-            return f'''<div style="position:absolute;top:150px;left:56px;right:56px">{self.head(sl, acc)}
- <div style="font-weight:800;font-size:96px;line-height:.95;letter-spacing:-.05em;margin-top:10px;text-decoration:line-through;text-decoration-thickness:6px;opacity:.55">{esc(a)}</div>
+            return f'''<div style="position:absolute;top:150px;left:56px">{self.head(sl, acc)}</div><div style="position:absolute;bottom:140px;left:56px;right:56px">
+ <div style="font-weight:800;font-size:96px;line-height:.95;letter-spacing:-.05em;text-decoration:line-through;text-decoration-thickness:6px;opacity:.55">{esc(a)}</div>
  <div class="mono" style="font-size:22px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-top:8px">{esc(at)}</div>
  <div class="ser" style="font-size:64px;color:{acc};margin-top:18px">swap it for</div>
  <div style="font-weight:800;font-size:140px;line-height:.92;letter-spacing:-.055em">{esc(b)}</div>

@@ -1,1 +1,122 @@
-{"kind": "font", "series_num": "08", "accent": "Brutalist", "accent_color": "#9FD3D8", "cover_style": "B", "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/brutalist/photo.jpg", "light": "#E3E8E6", "dark": "#142227", "pairs": [["Manrope", 800, false, "IBM Plex Mono"], ["Instrument Sans", 700, false, "Instrument Serif"], ["Hanken Grotesk", 800, false, "Newsreader"], ["Onest", 800, false, "Inter"], ["Geist", 800, false, "Geist Mono"], ["Public Sans", 800, false, "Lora"], ["Albert Sans", 800, false, "Work Sans"], ["Urbanist", 800, false, "Karla"]]}
+{
+ "topic": "Font Pairings",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/brutalist/raw.jpg",
+ "accent": "#9FD3D8",
+ "slides": [
+  {
+   "type": "cover",
+   "script": "brutalist",
+   "big": "FONTS",
+   "sub": "8 no-nonsense pairs",
+   "script_size": 170,
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/brutalist/raw.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "font",
+   "n": "01",
+   "heading": [
+    "Manrope",
+    800,
+    false
+   ],
+   "body": "IBM Plex Mono",
+   "use": "tech, SaaS"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "Instrument Sans",
+    700,
+    false
+   ],
+   "body": "Instrument Serif",
+   "use": "portfolios"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Hanken Grotesk",
+    800,
+    false
+   ],
+   "body": "Newsreader",
+   "use": "agencies",
+   "note": "warmer one"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Onest",
+    800,
+    false
+   ],
+   "body": "Inter",
+   "use": "product sites"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Geist",
+    800,
+    false
+   ],
+   "body": "Geist Mono",
+   "use": "developer tools"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Public Sans",
+    800,
+    false
+   ],
+   "body": "Lora",
+   "use": "nonprofits"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Albert Sans",
+    800,
+    false
+   ],
+   "body": "Work Sans",
+   "use": "studios"
+  },
+  {
+   "type": "font",
+   "n": "08",
+   "heading": [
+    "Urbanist",
+    800,
+    false
+   ],
+   "body": "Karla",
+   "use": "startups"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "fonts",
+   "sub": "and I'll DM you all 8 pairs",
+   "bg": {
+    "crop": [
+     0.5,
+     0.3,
+     1.3
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

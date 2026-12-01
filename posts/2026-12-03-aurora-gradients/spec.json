@@ -1,1 +1,139 @@
-{"kind": "gradient", "series_num": "01", "accent": "Aurora", "accent_color": "#B3D589", "cover_style": "A", "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/aurora/photo.jpg", "angle": 160, "pairs": [[["Aurora Green", "#B3D589"], ["Polar Night", "#16193F"]], [["Northern Teal", "#47975B"], ["Polar Night", "#16193F"]], [["Magenta Veil", "#8A2A6E"], ["Polar Night", "#16193F"]], [["Lime Glow", "#B3D589"], ["Spruce", "#47975B"]], [["Snow Lilac", "#B49C9E"], ["Midnight Plum", "#440D3D"]], [["Aurora Green", "#8CAF73"], ["Magenta Veil", "#8A2A6E"]], [["Frost Gray", "#8C8582"], ["Polar Night", "#16193F"]], [["Snow Lilac", "#B49C9E"], ["Lime Glow", "#B3D589"]]]}
+{
+ "topic": "Gradients",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/aurora/raw.jpg",
+ "accent": "#B3D589",
+ "slides": [
+  {
+   "type": "cover",
+   "script": "aurora",
+   "big": "GRADIENTS",
+   "sub": "8 pulled from the northern lights",
+   "script_size": 210,
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/aurora/raw.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "gradient",
+   "n": "01",
+   "a": [
+    "Aurora Green",
+    "#B3D589"
+   ],
+   "b": [
+    "Polar Night",
+    "#16193F"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "02",
+   "a": [
+    "Northern Teal",
+    "#47975B"
+   ],
+   "b": [
+    "Polar Night",
+    "#16193F"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "03",
+   "a": [
+    "Magenta Veil",
+    "#8A2A6E"
+   ],
+   "b": [
+    "Polar Night",
+    "#16193F"
+   ],
+   "angle": 160,
+   "note": "hero section \u2193"
+  },
+  {
+   "type": "gradient",
+   "n": "04",
+   "a": [
+    "Lime Glow",
+    "#B3D589"
+   ],
+   "b": [
+    "Spruce",
+    "#47975B"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "05",
+   "a": [
+    "Snow Lilac",
+    "#B49C9E"
+   ],
+   "b": [
+    "Midnight Plum",
+    "#440D3D"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "06",
+   "a": [
+    "Aurora Green",
+    "#8CAF73"
+   ],
+   "b": [
+    "Magenta Veil",
+    "#8A2A6E"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "07",
+   "a": [
+    "Frost Gray",
+    "#8C8582"
+   ],
+   "b": [
+    "Polar Night",
+    "#16193F"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "gradient",
+   "n": "08",
+   "a": [
+    "Snow Lilac",
+    "#B49C9E"
+   ],
+   "b": [
+    "Lime Glow",
+    "#B3D589"
+   ],
+   "angle": 160
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "gradient",
+   "sub": "and I'll DM you all 8 as CSS",
+   "bg": {
+    "crop": [
+     0.5,
+     0.3,
+     1.3
+    ],
+    "dim": 0.45
+   },
+   "word_size": 220
+  }
+ ]
+}

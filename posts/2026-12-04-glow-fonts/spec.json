@@ -1,1 +1,123 @@
-{"kind": "font", "series_num": "07", "accent": "Glow", "accent_color": "#F7D345", "cover_style": "B", "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/glow/photo.jpg", "light": "#FBF0CF", "dark": "#1C0C00", "pairs": [["Cinzel", 700, false, "Raleway"], ["Rufina", 700, false, "Karla"], ["Forum", 400, false, "Mulish"], ["Sorts Mill Goudy", 400, true, "Nunito Sans"], ["Great Vibes", 400, false, "Montserrat"], ["Petrona", 700, true, "Inter"], ["Ibarra Real Nova", 600, false, "Work Sans"], ["Old Standard TT", 700, false, "Source Sans 3"]]}
+{
+ "topic": "Font Pairings",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/glow/raw.jpg",
+ "accent": "#F7D345",
+ "slides": [
+  {
+   "type": "cover",
+   "script": "glow",
+   "big": "FONTS",
+   "sub": "8 pairs for holiday cards & promos",
+   "script_size": 210,
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/glow/raw.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "font",
+   "n": "01",
+   "heading": [
+    "Cinzel",
+    700,
+    false
+   ],
+   "body": "Raleway",
+   "use": "invitations, logos",
+   "note": "the safe bet"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "Rufina",
+    700,
+    false
+   ],
+   "body": "Karla",
+   "use": "menus, labels"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Forum",
+    400,
+    false
+   ],
+   "body": "Mulish",
+   "use": "editorial headers"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Sorts Mill Goudy",
+    400,
+    true
+   ],
+   "body": "Nunito Sans",
+   "use": "book & wine brands"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Great Vibes",
+    400,
+    false
+   ],
+   "body": "Montserrat",
+   "use": "big headlines only"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Petrona",
+    700,
+    true
+   ],
+   "body": "Inter",
+   "use": "blogs, recipes"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Ibarra Real Nova",
+    600,
+    false
+   ],
+   "body": "Work Sans",
+   "use": "luxury retail"
+  },
+  {
+   "type": "font",
+   "n": "08",
+   "heading": [
+    "Old Standard TT",
+    700,
+    false
+   ],
+   "body": "Source Sans 3",
+   "use": "newsletters"
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "before you start your holiday stuff",
+   "hand": "all free \u2197",
+   "bg": {
+    "crop": [
+     0.5,
+     0.3,
+     1.3
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

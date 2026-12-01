@@ -1,6 +1,6 @@
 # Aurora gradients: post at 8:30 AM ET, Thursday, December 3
 
-**Status:** Scheduled automatically in Zernio for 8:30 AM ET (no music).
+**Status:** Scheduled automatically in Zernio for 8:30 AM ET. Rebuilt in the v3 look on 2026-12-01.
 
 **Why this one:** New post type: gradients (first one). Sampled from a northern lights photo.
 
@@ -10,7 +10,7 @@ Trying something different today: gradients instead of flat pairs. All 8 are sam
 
 My pick is Magenta Veil into Polar Night. Put white text on it and it makes a really nice hero section.
 
-Which one would you use?
+Which one would you use? Comment GRADIENT and I'll DM you all 8 as CSS.
 
 Photo by David Becker on Unsplash
 

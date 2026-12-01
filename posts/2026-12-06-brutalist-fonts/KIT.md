@@ -1,6 +1,6 @@
 # Brutalist font pairings: post at 8:30 AM ET, Sunday, December 6
 
-**Status:** Scheduled automatically in Zernio for 8:30 AM ET (no music).
+**Status:** Scheduled automatically in Zernio for 8:30 AM ET. Rebuilt in the v3 look on 2026-12-01.
 
 ## Caption
 ```
@@ -8,7 +8,7 @@ Concrete, sky and not much else. These are 8 no-nonsense font pairs for sites th
 
 Manrope + IBM Plex Mono if you want it to feel a bit technical. Hanken Grotesk + Newsreader if you want it warmer.
 
-All free on Google Fonts. Save it and steal whichever one fits.
+All free on Google Fonts. Comment FONTS and I'll DM you the list.
 
 Photo by Simone Hutsch on Unsplash
 

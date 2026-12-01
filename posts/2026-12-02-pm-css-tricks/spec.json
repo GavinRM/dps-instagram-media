@@ -1,0 +1,13 @@
+{"topic":"CSS Tricks","month":"Dec 2026","photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/css/raw.jpg","photo_crops":false,
+"slides":[
+{"type":"cover","script":"tiny","big":"CSS","sub":"8 one-liners I use on almost every site","script_size":220,"bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/css/raw.jpg","dim":0.35}},
+{"type":"code","n":"01","title":"Balanced headlines","body":"No more one lonely word on the last line of a heading.","code":"h1, h2, h3 {\n  text-wrap: balance;\n}","note":"instant upgrade"},
+{"type":"code","n":"02","title":"Fluid font sizes","body":"Text scales with the screen, but never smaller or bigger than you set.","code":"h1 {\n  font-size: clamp(2rem, 6vw, 4.5rem);\n}"},
+{"type":"code","n":"03","title":"Perfect video boxes","body":"Keeps embeds and image cards the right shape without padding hacks.","code":".video {\n  aspect-ratio: 16 / 9;\n  width: 100%;\n}"},
+{"type":"code","n":"04","title":"Style the parent","body":":has() lets a card change when it contains something, like an image.","code":".card:has(img) {\n  padding-top: 0;\n}"},
+{"type":"code","n":"05","title":"Brand-colored checkboxes","body":"Checkboxes, radios and range sliders pick up your color in one line.","code":"input {\n  accent-color: #49E3F2;\n}"},
+{"type":"code","n":"06","title":"Anchors under a sticky nav","body":"Jump links stop hiding the section title behind your header.","code":"[id] {\n  scroll-margin-top: 90px;\n}","note":"so annoying when this is missing","note_pos":"right:80px;top:250px"},
+{"type":"code","n":"07","title":"Smooth scroll, kindly","body":"Smooth jump links, but only for people who haven't asked for less motion.","code":"@media (prefers-reduced-motion: no-preference) {\n  html { scroll-behavior: smooth; }\n}","code_size":27},
+{"type":"code","n":"08","title":"Images that behave","body":"Fills the box without stretching, cropping from the center.","code":"img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n}"},
+{"type":"cta","verb":"comment","word":"css","sub":"and I'll DM you all 8 as one snippet","bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/css/raw.jpg","dim":0.5}}
+]}
