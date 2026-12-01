@@ -1,4 +1,10 @@
 # dps-instagram-media
 
 Public image hosting + build toolkit for Diamond Pro Studio's scheduled Instagram carousels (@_diamondprostudio).
-The scheduled task follows [PLAYBOOK.md](PLAYBOOK.md); `posts/log.json` records every post. Photos are free Unsplash photos, credited in each caption.
+
+- [PLAYBOOK.md](PLAYBOOK.md): the daily autopilot (two posts a day, 8:30 AM and 2:30 PM ET, v3 look).
+- [COMMENTS.md](COMMENTS.md): the hourly comment-reply task.
+- `tool/v3.py` + `tool/textures.py`: the current carousel generator. `tool/make_post.py` is the older v2 generator.
+- `posts/log.json` records every post, `posts/post_types.json` the 31 post types.
+
+Photos are free Unsplash photos, credited in each caption.

@@ -174,7 +174,8 @@
     "My Moon My Man – FINNEAS"
    ],
    "trend": null,
-   "experiment": null
+   "experiment": null,
+   "slot": "am"
   },
   {
    "date": "2026-11-30",
@@ -196,7 +197,8 @@
     "Coming Up Roses – Harry Styles"
    ],
    "trend": null,
-   "experiment": null
+   "experiment": null,
+   "slot": "am"
   },
   {
    "date": "2026-12-01",
@@ -229,7 +231,25 @@
    ],
    "trend": null,
    "experiment": null,
-   "hook": "A red velvet curtain and 8 font pairings with a bit of drama to them."
+   "hook": "A red velvet curtain and 8 font pairings with a bit of drama to them.",
+   "slot": "am"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "pm",
+   "slug": "2026-12-01-pm-free-tools",
+   "kind": "free-tools",
+   "type": "free-tools",
+   "look": "v3",
+   "photographer": "Clevenider Petit, Linus Mimietz",
+   "unsplash_id": "rtY0WbkRdPk, 01hQvBUC7rI",
+   "zernio_post_id": "6b0effd3326974857487a816",
+   "dm_automation_id": "6b0effdfba53c5fb3d15a1e2",
+   "cta_keyword": "TOOLS",
+   "mode": "auto",
+   "hook": "Eight free tools I keep open when I'm building a site. Nothing sponsored, I just use them.",
+   "trend": null,
+   "experiment": "v3 look + comment-to-DM keyword"
   },
   {
    "date": "2026-12-02",
@@ -242,13 +262,33 @@
    "unsplash_id": "J-b3oYb2kHM",
    "unsplash_url": "https://unsplash.com/photos/a-forest-path-winding-through-tall-green-trees-J-b3oYb2kHM",
    "photographer": "Hanna Lazar",
-   "zernio_post_id": "6b0d7f674479bfcb0d2408ce",
+   "zernio_post_id": "6b0f015fb2f419624fa95dba",
    "trend": "2027 paint colors of the year lean green",
    "occasion": null,
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "note": "Rebuilt in v3 look and rescheduled 2026-12-01",
    "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
-   "hook": "Benjamin Moore, Sherwin-Williams and Behr all picked greens for 2027. So here's a whole forest of them to work with."
+   "hook": "Benjamin Moore, Sherwin-Williams and Behr all picked greens for 2027. So here's a whole forest of them to work with.",
+   "slot": "am",
+   "look": "v3",
+   "type": "color"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "pm",
+   "slug": "2026-12-02-pm-css-tricks",
+   "kind": "css-tricks",
+   "type": "css-tricks",
+   "look": "v3",
+   "photographer": "Kevin Canlas",
+   "unsplash_id": "wycXe2BrKz8",
+   "zernio_post_id": "6b0f013cb59a1fb075210cab",
+   "dm_automation_id": "6b0f01878dad5a78d94e07fd",
+   "cta_keyword": "CSS",
+   "mode": "auto",
+   "hook": "Eight lines of CSS I end up adding to almost every site I build.",
+   "trend": null,
+   "experiment": "v3 look + comment-to-DM keyword"
   },
   {
    "date": "2026-12-03",
@@ -261,13 +301,35 @@
    "unsplash_id": "5_lSZqM4nMM",
    "unsplash_url": "https://unsplash.com/photos/aurora-borealis-over-a-snowy-forest-landscape-with-pine-trees-5_lSZqM4nMM",
    "photographer": "David Becker",
-   "zernio_post_id": "6b0d7f684c571880e3933650",
+   "zernio_post_id": "6b0f013ed3413f845d61bcdd",
    "trend": null,
    "occasion": null,
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "note": "Rebuilt in v3 look and rescheduled 2026-12-01",
    "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA); first gradient post",
-   "hook": "Trying something different today: gradients instead of flat pairs. All 8 are sampled from this northern lights shot, and the CSS is on every slide so you can copy it straight in."
+   "hook": "Trying something different today: gradients instead of flat pairs. All 8 are sampled from this northern lights shot, and the CSS is on every slide so you can copy it straight in.",
+   "slot": "am",
+   "look": "v3",
+   "type": "gradient",
+   "dm_automation_id": "6b0f018800a3e2c87b03afd1",
+   "cta_keyword": "GRADIENT"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "pm",
+   "slug": "2026-12-03-pm-free-alternatives",
+   "kind": "alternatives",
+   "type": "alternatives",
+   "look": "v3",
+   "photographer": "Reyhan Aviseno",
+   "unsplash_id": "5UHtD3OSqnc",
+   "zernio_post_id": "6b0f013fd111a9f5601950bc",
+   "dm_automation_id": "6b0f01888dad5a78d94e07fe",
+   "cta_keyword": "SWAP",
+   "mode": "auto",
+   "hook": "Paid design software adds up fast, especially when you're just starting out. These are the free ones I'd point a friend to.",
+   "trend": null,
+   "experiment": "v3 look + comment-to-DM keyword"
   },
   {
    "date": "2026-12-04",
@@ -280,7 +342,7 @@
    "unsplash_id": "VOoo-QFL7Uo",
    "unsplash_url": "https://unsplash.com/photos/golden-bokeh-lights-festive-VOoo-QFL7Uo",
    "photographer": "Karine Germain",
-   "zernio_post_id": "6b0d7f692f2a6a9538230de5",
+   "zernio_post_id": "6b0f016172c0a305754364c2",
    "trend": null,
    "occasion": "holiday season",
    "headings": [
@@ -294,9 +356,29 @@
     "Old Standard TT"
    ],
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "note": "Rebuilt in v3 look and rescheduled 2026-12-01",
    "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
-   "hook": "Holiday cards, gift guides, a December sale banner. These 8 font pairs are a little dressed up without getting hard to read."
+   "hook": "Holiday cards, gift guides, a December sale banner. These 8 font pairs are a little dressed up without getting hard to read.",
+   "slot": "am",
+   "look": "v3",
+   "type": "font"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "pm",
+   "slug": "2026-12-04-pm-small-business-mistakes",
+   "kind": "smb-mistakes",
+   "type": "smb-mistakes",
+   "look": "v3",
+   "photographer": "Alan Jiang",
+   "unsplash_id": "mraNWMgj5PQ",
+   "zernio_post_id": "6b0f0141d3413f845d61bcf8",
+   "dm_automation_id": null,
+   "cta_keyword": null,
+   "mode": "auto",
+   "hook": "Eight things I fix on almost every small business site I look at. None of them take long.",
+   "trend": null,
+   "experiment": "v3 look"
   },
   {
    "date": "2026-12-05",
@@ -309,13 +391,16 @@
    "unsplash_id": "f9mpWX2a-QU",
    "unsplash_url": "https://unsplash.com/photos/a-table-with-two-vases-and-a-lamp-on-it-f9mpWX2a-QU",
    "photographer": "Mary Skrynnikova",
-   "zernio_post_id": "6b0d7f6a4c571880e3933673",
+   "zernio_post_id": "6b0f0162d3413f845d61bda8",
    "trend": null,
    "occasion": "early winter",
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "note": "Rebuilt in v3 look and rescheduled 2026-12-01",
    "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
-   "hook": "Lamp on, curtains drawn, coffee going. That's the whole mood of this one."
+   "hook": "Lamp on, curtains drawn, coffee going. That's the whole mood of this one.",
+   "slot": "am",
+   "look": "v3",
+   "type": "color"
   },
   {
    "date": "2026-12-06",
@@ -328,7 +413,7 @@
    "unsplash_id": "ItvVUpgac0o",
    "unsplash_url": "https://unsplash.com/photos/gray-concrete-monolith-ItvVUpgac0o",
    "photographer": "Simone Hutsch",
-   "zernio_post_id": "6b0d7f6b4c571880e3933681",
+   "zernio_post_id": "6b0f0142b2f419624fa95d1e",
    "trend": null,
    "occasion": null,
    "headings": [
@@ -342,9 +427,15 @@
     "Urbanist"
    ],
    "mode": "auto",
-   "note": "Scheduled automatically in Zernio 2026-11-30 (silent carousel)",
+   "note": "Rebuilt in v3 look and rescheduled 2026-12-01",
    "experiment": "human-voice captions (specific opener, named favorite pair, plain CTA)",
-   "hook": "Concrete, sky and not much else. These are 8 no-nonsense font pairs for sites that want to look clean and sure of themselves."
+   "hook": "Concrete, sky and not much else. These are 8 no-nonsense font pairs for sites that want to look clean and sure of themselves.",
+   "slot": "am",
+   "look": "v3",
+   "type": "font",
+   "dm_automation_id": "6b0f0189935fa6747f68e443",
+   "cta_keyword": "FONTS"
   }
- ]
+ ],
+ "zernio_profile_id": "6b0a3be626074616421afcdb"
 }

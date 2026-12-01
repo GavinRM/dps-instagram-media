@@ -25,5 +25,8 @@ Followers: 0 → 1 (Nov 28 to Nov 30). Account has 4 posts.
 1. **Human-voice captions** (running Dec 2 to Dec 6): specific opener, one named favorite pair, plain call to action. Compare saves and comments against Nov 29 to Dec 1 once there is data.
 2. **Gradient post type** (first one Dec 3): compare saves per reach against the color posts that week.
 
+## Changes on 2026-12-01
+- New v3 look (per-slide photo/texture backgrounds, editorial type, handwritten notes), 2 posts a day (8:30 AM + 2:30 PM ET), 31 rotating post types, comment-keyword DMs on some posts. Compare v3 vs the 4 older posts, and am vs pm, once there is data.
+
 ## Experiment log
 - 2026-11-30: started both experiments above. Results next run if data exists.

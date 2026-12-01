@@ -1,0 +1,272 @@
+{
+ "note": "31 post types. Pick the least recently used type that fits the slot (am = more visual, pm = tools/dev/business; either slot may use either). Never reuse a type within 10 days, except color and font which must each appear at least once a week. \"slides\" says which v3 slide types it uses.",
+ "types": [
+  {
+   "n": 1,
+   "id": "color",
+   "name": "Color palettes from a photo",
+   "slot": "am",
+   "slides": "color",
+   "used": [
+    "2026-11-30",
+    "2026-12-02",
+    "2026-12-05"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "font",
+   "name": "Font pairings",
+   "slot": "am",
+   "slides": "font",
+   "used": [
+    "2026-11-29",
+    "2026-12-01",
+    "2026-12-04",
+    "2026-12-06"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "gradient",
+   "name": "Gradients from a photo",
+   "slot": "am",
+   "slides": "gradient",
+   "used": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "trend",
+   "name": "Color or design trend of the month",
+   "slot": "am",
+   "slides": "color/tip",
+   "used": []
+  },
+  {
+   "n": 5,
+   "id": "font-spotlight",
+   "name": "One typeface in depth",
+   "slot": "am",
+   "slides": "font/tip",
+   "used": []
+  },
+  {
+   "n": 6,
+   "id": "ui-components",
+   "name": "UI component styles (buttons, cards, navs)",
+   "slot": "am",
+   "slides": "code/tip",
+   "used": []
+  },
+  {
+   "n": 7,
+   "id": "design-rule",
+   "name": "Design rule of the week (contrast, spacing, hierarchy)",
+   "slot": "am",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 8,
+   "id": "before-after",
+   "name": "Before / after redesign of a made-up site",
+   "slot": "am",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 9,
+   "id": "icon-libraries",
+   "name": "Free icon & illustration libraries",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 10,
+   "id": "stock-sites",
+   "name": "Free stock photo, video & asset sites",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 11,
+   "id": "mockups",
+   "name": "Free mockups & textures",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 12,
+   "id": "free-tools",
+   "name": "Free tools for web work",
+   "slot": "pm",
+   "slides": "item",
+   "used": [
+    "2026-12-01"
+   ]
+  },
+  {
+   "n": 13,
+   "id": "alternatives",
+   "name": "Paid tool -> free / open-source alternatives",
+   "slot": "pm",
+   "slides": "versus",
+   "used": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "n": 14,
+   "id": "github-repos",
+   "name": "GitHub repos worth starring",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 15,
+   "id": "vscode",
+   "name": "VS Code extensions",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 16,
+   "id": "css-tricks",
+   "name": "CSS tricks with the code",
+   "slot": "pm",
+   "slides": "code",
+   "used": [
+    "2026-12-02"
+   ]
+  },
+  {
+   "n": 17,
+   "id": "snippets",
+   "name": "HTML / JS snippets",
+   "slot": "pm",
+   "slides": "code",
+   "used": []
+  },
+  {
+   "n": 18,
+   "id": "ai-tools",
+   "name": "AI tools for designers & devs (honest takes)",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 19,
+   "id": "chrome-extensions",
+   "name": "Chrome extensions for web work",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 20,
+   "id": "hosting",
+   "name": "Free hosting & deploy options",
+   "slot": "pm",
+   "slides": "item",
+   "used": []
+  },
+  {
+   "n": 21,
+   "id": "shortcuts",
+   "name": "Keyboard shortcuts (Figma, VS Code)",
+   "slot": "pm",
+   "slides": "code/tip",
+   "used": []
+  },
+  {
+   "n": 22,
+   "id": "cli-tools",
+   "name": "Terminal / CLI tools",
+   "slot": "pm",
+   "slides": "code/item",
+   "used": []
+  },
+  {
+   "n": 23,
+   "id": "speed-seo",
+   "name": "Site speed & SEO checklist",
+   "slot": "pm",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 24,
+   "id": "accessibility",
+   "name": "Accessibility tips",
+   "slot": "pm",
+   "slides": "tip/code",
+   "used": []
+  },
+  {
+   "n": 25,
+   "id": "smb-mistakes",
+   "name": "Small-business website mistakes",
+   "slot": "pm",
+   "slides": "tip",
+   "used": [
+    "2026-12-04"
+   ]
+  },
+  {
+   "n": 26,
+   "id": "launch-checklist",
+   "name": "Website launch checklist",
+   "slot": "pm",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 27,
+   "id": "myths",
+   "name": "Web design myths vs facts",
+   "slot": "am",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 28,
+   "id": "whats-in-a-site",
+   "name": "What goes into a website (only prices shown on diamondprostudio.com)",
+   "slot": "pm",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 29,
+   "id": "process",
+   "name": "Behind the scenes / our process",
+   "slot": "am",
+   "slides": "tip",
+   "used": []
+  },
+  {
+   "n": 30,
+   "id": "this-or-that",
+   "name": "This or that (vote in the comments)",
+   "slot": "am",
+   "slides": "color/font",
+   "used": []
+  },
+  {
+   "n": 31,
+   "id": "industry-inspo",
+   "name": "Site ideas by industry (cafes, salons, contractors)",
+   "slot": "am",
+   "slides": "color/tip",
+   "used": []
+  }
+ ]
+}
