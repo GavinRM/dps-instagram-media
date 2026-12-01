@@ -1,0 +1,122 @@
+{
+ "topic": "Free Tools",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/ft/desk.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "script": "free",
+   "big": "TOOLS",
+   "sub": "8 I actually use on client sites",
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/ft/desk.jpg",
+    "dim": 0.25
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "Squoosh",
+   "tags": [
+    "Free",
+    "Open source",
+    "In the browser"
+   ],
+   "body": "Drop in an image, pick a format, watch the file size drop. Every hero image goes through it before a site launches.",
+   "url": "squoosh.app",
+   "note": "my go-to \u2199",
+   "note_pos": "right:90px;bottom:260px",
+   "polaroid": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/ft/hue.jpg"
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "Excalidraw",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "body": "A whiteboard that looks hand-drawn. Great for sketching a sitemap with a client on a call before anything gets designed.",
+   "url": "excalidraw.com",
+   "note": "sketch first"
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "Coolors",
+   "tags": [
+    "Free plan",
+    "Palettes"
+   ],
+   "body": "Hit the space bar until a palette clicks, then lock the colors you like and keep going.",
+   "url": "coolors.co"
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "Google Fonts",
+   "tags": [
+    "Free",
+    "Open licenses"
+   ],
+   "body": "Free fonts you can use on client sites. Filter by category and test your actual headline before you commit.",
+   "url": "fonts.google.com"
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "PageSpeed Insights",
+   "tags": [
+    "Free",
+    "By Google"
+   ],
+   "body": "Paste a URL and see how fast it loads on mobile, plus what's slowing it down. I run it before and after every launch.",
+   "url": "pagespeed.web.dev",
+   "note": "run it twice"
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "Contrast Checker",
+   "tags": [
+    "Free",
+    "By WebAIM"
+   ],
+   "body": "Two hex codes in, a pass or fail for readable text out. Saves you from light gray text on white.",
+   "url": "webaim.org/resources/contrastchecker"
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "SVGOMG",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "body": "Cleans up SVGs exported from design tools so your icons and logos load lighter.",
+   "url": "jakearchibald.github.io/svgomg"
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "RealFaviconGenerator",
+   "name_size": 84,
+   "tags": [
+    "Free"
+   ],
+   "body": "Upload one image and get every favicon size browsers and phones ask for, with the HTML to paste in.",
+   "url": "realfavicongenerator.net",
+   "note": "don't skip it"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "tools",
+   "sub": "and I'll DM you all 8 links",
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/ft/hue.jpg",
+    "dim": 0.45
+   }
+  }
+ ]
+}
