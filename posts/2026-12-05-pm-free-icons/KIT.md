@@ -6,7 +6,7 @@
 
 ## Caption
 ```
-Icons are one of those things nobody notices until they don't match. These are the 8 free sets I actually pull from.
+Icons are one of those things nobody notices until they don't match.
 
 Comment "ICONS" for all 8 links.
 

@@ -6,11 +6,9 @@
 
 ## Caption
 ```
-Paid design software adds up fast, especially when you're just starting out. These are the free ones I'd point a friend to.
+Paid design software adds up fast, especially when you're just starting out.
 
-Penpot is the one I'm watching most. Open source, runs in the browser, and it keeps getting better.
-
-Comment SWAP and I'll DM you all 8 links.
+Comment "SWAP" for all 8 links.
 
 Photo by Reyhan Aviseno on Unsplash
 

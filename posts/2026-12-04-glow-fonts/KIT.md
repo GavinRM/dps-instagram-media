@@ -6,11 +6,9 @@
 
 ## Caption
 ```
-Holiday cards, gift guides, a December sale banner. These 8 font pairs are a little dressed up without getting hard to read.
+Holiday cards, gift guides, a December sale banner.
 
-Cinzel + Raleway is the safe bet. Great Vibes is the fun one, just keep it to big headlines.
-
-Every font here is free on Google Fonts. Save this before you start on your holiday stuff.
+Save this for later.
 
 Photo by Karine Germain on Unsplash
 

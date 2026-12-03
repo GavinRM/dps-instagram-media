@@ -6,9 +6,7 @@
 
 ## Caption
 ```
-Eight things I fix on almost every small business site I look at. None of them take long.
-
-If you only do one this week, put your holiday hours on your site. December is when people go looking.
+Eight things I fix on almost every small business site I look at.
 
 Send this to a friend who owns a shop.
 

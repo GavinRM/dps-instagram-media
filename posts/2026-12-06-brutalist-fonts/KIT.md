@@ -4,11 +4,9 @@
 
 ## Caption
 ```
-Concrete, sky and not much else. These are 8 no-nonsense font pairs for sites that want to look clean and sure of themselves.
+Concrete, sky and not much else.
 
-Manrope + IBM Plex Mono if you want it to feel a bit technical. Hanken Grotesk + Newsreader if you want it warmer.
-
-All free on Google Fonts. Comment FONTS and I'll DM you the list.
+Comment "FONTS" for the full list.
 
 Photo by Simone Hutsch on Unsplash
 

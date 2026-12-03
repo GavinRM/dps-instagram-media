@@ -69,10 +69,10 @@ Read the docstring at the top of `tool/v3.py` for the spec format and slide type
 
 ## 6. Caption, kit, schedule
 
-1. **Captions must sound like Gavin wrote them, not AI.** Fresh every time, under ~600 characters:
-   - Open with something specific and human: what the list is and why he uses it ("Eight free tools I keep open when I'm building a site"), a trend in plain words, or the mood of the photo in a short scene.
-   - Give one real opinion: name a favorite and say why or where.
-   - A short, plain call to action that matches the last slide ("Comment TOOLS and I'll send you all 8 links", "Save it for later", "Send this to a friend who owns a shop"). Vary it.
+1. **Captions must sound like Gavin wrote them, not AI, and stay short.** Exactly this shape (Gavin, 2026-12-02):
+   - **One opening line**, specific and human: what the list is ("Eight free tools I keep open when I'm building a site"), a trend in plain words, or the mood of the photo in a short scene. One sentence, no follow-up sentence explaining the list.
+   - **No personal-opinion paragraph** (no "my favorite is...", "if you only try one...").
+   - **The call to action, plain and short**, matching the last slide: `Comment "KEYWORD" for <the thing>` (e.g. `Comment "ICONS" for all 8 links.`, `Comment "FONTS" for the full list.`), or `Save this for later.`, or `Send this to a friend who <fits the topic>.`
    - `Photo by <name> on Unsplash` (or `Photos by A and B on Unsplash`), then 8 hashtags that fit the topic.
    - Avoid AI tells: "pulled from", "ready for your next website, brand or UI", "elevate", "unlock", "dive in", "game-changer", "in today's fast-paced world", "whether you're a beginner or a pro", "that's not X, that's Y", rhetorical "Ever wondered...", em dashes, stacked emojis, ✦ or 📷. Zero or one emoji. Read it out loud; cut anything Gavin wouldn't say.
 2. Write `posts/<dir>/KIT.md`: title with day and time, Status line, Type line, the caption in a code block, the slides.

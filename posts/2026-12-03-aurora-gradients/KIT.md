@@ -6,11 +6,9 @@
 
 ## Caption
 ```
-Trying something different today: gradients instead of flat pairs. All 8 are sampled from this northern lights shot, and the CSS is on every slide so you can copy it straight in.
+Trying something different today: gradients instead of flat pairs.
 
-My pick is Magenta Veil into Polar Night. Put white text on it and it makes a really nice hero section.
-
-Which one would you use? Comment GRADIENT and I'll DM you all 8 as CSS.
+Comment "GRADIENT" for all 8 as CSS.
 
 Photo by David Becker on Unsplash
 

@@ -6,11 +6,9 @@
 
 ## Caption
 ```
-Lamp on, curtains drawn, coffee going. That's the whole mood of this one.
+Lamp on, curtains drawn, coffee going.
 
-These browns and creams are great for cafes, bakeries, interior designers, anyone who wants their site to feel like coming in from the cold. Lamp Glow + Walnut is my favorite of the 8.
-
-Save it for your next build.
+Save this for later.
 
 Photo by Mary Skrynnikova on Unsplash
 
