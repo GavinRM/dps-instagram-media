@@ -8,9 +8,7 @@
 ```
 Icons are one of those things nobody notices until they don't match. These are the 8 free sets I actually pull from.
 
-Lucide is my default. It's clean, it covers almost everything, and it looks right next to most fonts. Tabler is where I go when Lucide doesn't have it.
-
-Comment ICONS and I'll DM you all 8 links.
+Comment "ICONS" for all 8 links.
 
 Photos by David Underland and Tim Mossholder on Unsplash
 
