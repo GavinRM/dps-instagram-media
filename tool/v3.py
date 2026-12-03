@@ -43,8 +43,8 @@ CSS = '''
 *{box-sizing:border-box;margin:0}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Inter,sans-serif}
 .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.top{position:absolute;top:46px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:21px;letter-spacing:.01em}
-.foot{position:absolute;bottom:44px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;font-family:'Geist Mono',monospace;font-size:17px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.top{position:absolute;top:46px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:21px;letter-spacing:.01em}
+.foot{position:absolute;bottom:44px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;font-family:'Geist Mono',monospace;font-size:17px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
 .ser{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
 .hand{font-family:Caveat,cursive;font-weight:600}
 .mono{font-family:'Geist Mono',monospace}
@@ -127,8 +127,8 @@ class Deck:
         if sl.get('note'):
             pos = sl.get('note_pos') or ('left:90px;bottom:150px' if sl['type'] in ('color', 'gradient') else 'right:80px;top:250px')
             note = f'<div class="hand" style="position:absolute;{pos};font-size:68px;transform:rotate(-6deg);color:{acc}">{esc(sl["note"])}</div>'
-        top = (f'<div class="top" style="color:{fg}"><span>{esc(self.s.get("month", ""))}</span>'
-               f'<span>@_diamondprostudio</span><span>{esc(self.s["topic"])}</span></div>')
+        # top-right corner stays empty: Instagram's "1/10" counter covers it in the feed
+        top = f'<div class="top" style="color:{fg}"><span>{esc(self.s.get("month", ""))} &nbsp;·&nbsp; {esc(self.s["topic"])}</span></div>'
         foot = (f'<div class="foot" style="color:{fg}"><span style="display:flex;gap:12px;align-items:center">{DIA}Diamond Pro Studio</span>'
                 f'<span>{esc(right)}</span></div>')
         return f'<div class="s" style="color:{fg}">{bgh}{self.grain(dark)}{top}{inner(fg, acc, dark)}{note}{foot}</div>'
@@ -138,8 +138,8 @@ class Deck:
         size = sl.get('big_size') or max(120, min(320, int(960 / (0.7 * max(3, len(sl['big']))))))
         def f(fg, acc, dark):
             return f'''<div style="position:absolute;top:{sl.get('top', 300)}px;left:40px;right:40px;text-align:center">
- <div class="ser" style="font-size:{sl.get('script_size', 210)}px;line-height:.8;color:{acc};text-shadow:0 6px 40px rgba(0,0,0,.5)">{esc(sl['script'])}</div>
- <div style="font-weight:900;font-size:{size}px;line-height:.84;letter-spacing:-.07em;text-shadow:0 10px 60px rgba(0,0,0,.5)">{esc(sl['big'])}</div>
+ <div class="ser"><span class="fit" data-max="860" style="display:inline-block;white-space:nowrap;font-size:{sl.get('script_size', 210)}px;line-height:.8;color:{acc};text-shadow:0 6px 40px rgba(0,0,0,.5)">{esc(sl['script'])}</span></div>
+ <div><span class="fit" data-max="860" style="display:inline-block;white-space:nowrap;font-weight:900;font-size:{size}px;line-height:.84;letter-spacing:-.07em;padding-right:.07em;text-shadow:0 10px 60px rgba(0,0,0,.5)">{esc(sl['big'])}</span></div>
  <div style="margin-top:38px;font-size:38px;font-weight:500;opacity:.95">{esc(sl.get('sub', ''))}</div></div>'''
         return f
 
@@ -288,6 +288,17 @@ async def render(slides, out):
             await pg.goto('file://' + hp)
             await pg.evaluate('document.fonts.ready')
             await pg.wait_for_timeout(250)
+            await pg.evaluate('''() => document.querySelectorAll('.fit').forEach(e=>{const m=+e.dataset.max;let s=parseFloat(getComputedStyle(e).fontSize);while(e.getBoundingClientRect().width>m&&s>40){s-=4;e.style.fontSize=s+'px'}})''')
+            # profile grid shows a centred 3:4 crop (x 34..1046); feed puts the "1/10" counter at top-right
+            safe = await pg.evaluate('''() => {const o=[];const w=document.createTreeWalker(document.querySelector('.s'),NodeFilter.SHOW_TEXT);let n;
+              while(n=w.nextNode()){const s=n.textContent.trim();if(!s)continue;const rg=document.createRange();rg.selectNodeContents(n);
+                for(const r of rg.getClientRects()){if(!r.width)continue;
+                  if(r.left<60||r.right>1020)o.push('grid crop: '+s.slice(0,20));
+                  if(r.right>900&&r.top<110)o.push('under 1/10 badge: '+s.slice(0,20));}}
+              return [...new Set(o)]}''')
+            if i > 0:  # only the cover shows in the profile grid
+                safe = [x for x in safe if not x.startswith('grid crop')]
+            if safe: problems.append(f'slide {i + 1} unsafe: {safe[:3]}')
             over = await pg.evaluate('''() => {const o=[];document.querySelectorAll('.s div, .s span, .s pre').forEach(e=>{if(!e.textContent.trim()||e.children.length>3)return;const r=e.getBoundingClientRect();if(r.width&&(r.right>1062||r.left<18||r.bottom>1330))o.push(e.textContent.trim().slice(0,30))});return o}''')
             if over: problems.append(f'slide {i + 1} overflow: {over[:3]}')
             await pg.screenshot(path=f'{out}/_{i + 1:02d}.png')

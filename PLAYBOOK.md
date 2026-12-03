@@ -63,8 +63,9 @@ Read the docstring at the top of `tool/v3.py` for the spec format and slide type
    - **save** (`verb: "save"`, `word: "this"`);
    - **share** (`verb: "send this to"`, `word: "a friend"`, `word_size: 220`).
    Use a different keyword on posts that run on the same day.
-6. Run `python3 tool/v3.py spec.json posts/<dir>`. It must print `OK`. Fix any overflow (shorter name, `name_size`, `big_size`).
-7. **Look at it:** 5×2 contact sheet, Read it. Check readability, that notes don't collide with text, that every slide looks like the same brand, and that the cover reads at thumbnail size. Fix and rebuild if needed.
+6. Run `python3 tool/v3.py spec.json posts/<dir>`. It must print `OK`. Fix any overflow or `unsafe` line (shorter name or word, `name_size`, `big_size`, `note_pos`).
+   - **Thumbnail safety (Gavin, 2026-12-02):** the profile grid shows a centred 3:4 crop of the 4:5 cover (about 34 px cut off each side), and the feed puts the "1/10" counter over the top-right corner of every slide. The tool auto-shrinks the cover words to fit, keeps all cover text between x 60 and 1020, leaves the top-right corner empty, and reports anything that breaks this as `unsafe`.
+7. **Look at it:** 5×2 contact sheet, Read it. Check readability, that notes don't collide with text, that every slide looks like the same brand, and that the cover reads at thumbnail size. Also make a **grid preview** of the cover (centre 3:4 crop, shrunk to about 360 px wide) and Read it: the big word, script and sub line must be whole and readable there, and the main subject of the photo must not sit behind the text. Fix and rebuild if needed.
 8. Copy `spec.json` into the post folder (its photo paths point at the scratchpad; that's fine).
 
 ## 6. Caption, kit, schedule

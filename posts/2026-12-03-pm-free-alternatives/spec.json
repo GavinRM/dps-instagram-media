@@ -1,6 +1,6 @@
-{"topic":"Free Alternatives","month":"Dec 2026","photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/alt/raw.jpg",
+{"topic":"Free Alternatives","month":"Dec 2026","photo":"/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-03-pm-free-alternatives.jpg",
 "slides":[
-{"type":"cover","script":"paid → free","big":"SWAPS","sub":"8 free tools that replace paid ones","script_size":170,"bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/alt/raw.jpg","dim":0.35}},
+{"type":"cover","script":"paid → free","big":"SWAPS","sub":"8 free tools that replace paid ones","script_size":170,"bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-03-pm-free-alternatives.jpg","dim":0.35}},
 {"type":"versus","n":"01","a":["Photoshop","Paid subscription"],"b":["Photopea","Free in the browser"],"body":"Opens PSD files right in your browser. Great for quick edits when you don't have Photoshop on that machine."},
 {"type":"versus","n":"02","a":["Illustrator","Paid subscription"],"b":["Inkscape","Free + open source"],"body":"Proper vector work: logos, icons, SVGs. Runs on Windows, Mac and Linux."},
 {"type":"versus","n":"03","a":["Figma","Paid plans"],"b":["Penpot","Free + open source"],"body":"Browser-based design and prototyping you can even host yourself. Built on open standards like SVG.","note":"worth a look"},
@@ -9,5 +9,5 @@
 {"type":"versus","n":"06","a":["Cinema 4D","Paid"],"b":["Blender","Free + open source"],"body":"3D modeling, rendering and animation. Those floating 3D objects on landing pages? Blender can do it."},
 {"type":"versus","n":"07","a":["Loom","Paid plans"],"b":["OBS Studio","Free + open source"],"body":"Record your screen and camera for client walkthroughs. More setup, no limits."},
 {"type":"versus","n":"08","a":["Visio","Paid"],"b":["draw.io","Free"],"body":"Sitemaps, user flows and diagrams. Works in the browser or as a desktop app."},
-{"type":"cta","verb":"comment","word":"swap","sub":"and I'll DM you all 8 links","bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/83447fbc-b6e6-5381-a7aa-73e08bd6f136/scratchpad/alt/raw.jpg","dim":0.5}}
+{"type":"cta","verb":"comment","word":"swap","sub":"and I'll DM you all 8 links","bg":{"photo":"/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-03-pm-free-alternatives.jpg","dim":0.5}}
 ]}
