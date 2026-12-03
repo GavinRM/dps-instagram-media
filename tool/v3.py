@@ -128,19 +128,43 @@ class Deck:
             pos = sl.get('note_pos') or ('left:90px;bottom:150px' if sl['type'] in ('color', 'gradient') else 'right:80px;top:250px')
             note = f'<div class="hand" style="position:absolute;{pos};font-size:68px;transform:rotate(-6deg);color:{acc}">{esc(sl["note"])}</div>'
         # top-right corner stays empty: Instagram's "1/10" counter covers it in the feed
-        top = f'<div class="top" style="color:{fg}"><span>{esc(self.s.get("month", ""))} &nbsp;·&nbsp; {esc(self.s["topic"])}</span></div>'
+        top = '' if sl.get('layout') == 'stack' else f'<div class="top" style="color:{fg}"><span>{esc(self.s.get("month", ""))} &nbsp;·&nbsp; {esc(self.s["topic"])}</span></div>'
         foot = (f'<div class="foot" style="color:{fg}"><span style="display:flex;gap:12px;align-items:center">{DIA}Diamond Pro Studio</span>'
                 f'<span>{esc(right)}</span></div>')
         return f'<div class="s" style="color:{fg}">{bgh}{self.grain(dark)}{top}{inner(fg, acc, dark)}{note}{foot}</div>'
 
     # ---------- slide types ----------
     def cover(self, sl):
+        if sl.get('layout') == 'stack':
+            return self.cover_stack(sl)
         size = sl.get('big_size') or max(120, min(320, int(960 / (0.7 * max(3, len(sl['big']))))))
         def f(fg, acc, dark):
             return f'''<div style="position:absolute;top:{sl.get('top', 300)}px;left:40px;right:40px;text-align:center">
  <div class="ser"><span class="fit" data-max="860" style="display:inline-block;white-space:nowrap;font-size:{sl.get('script_size', 210)}px;line-height:.8;color:{acc};text-shadow:0 6px 40px rgba(0,0,0,.5)">{esc(sl['script'])}</span></div>
  <div><span class="fit" data-max="860" style="display:inline-block;white-space:nowrap;font-weight:900;font-size:{size}px;line-height:.84;letter-spacing:-.07em;padding-right:.07em;text-shadow:0 10px 60px rgba(0,0,0,.5)">{esc(sl['big'])}</span></div>
  <div style="margin-top:38px;font-size:38px;font-weight:500;opacity:.95">{esc(sl.get('sub', ''))}</div></div>'''
+        return f
+
+    def cover_stack(self, sl):
+        """Editorial cover: small lines tucked around one huge word, at the top and again at the bottom.
+        "blocks": [{"kicker": "8 free", "big": "icons", "tag": "I use on client sites"},
+                   {"kicker": "the ones I use on", "big": "every site"}]   (1 or 2 blocks; tag/kicker optional)"""
+        def blk(b, pos, kalign, talign, col):
+            k = (f'<div style="font-size:{b.get("kicker_size", 60)}px;font-weight:500;letter-spacing:-.045em;line-height:1;'
+                 f'text-align:{kalign};margin-bottom:-.02em">{esc(b["kicker"])}</div>') if b.get('kicker') else ''
+            tg = (f'<div style="font-size:{b.get("tag_size", 60)}px;font-weight:500;letter-spacing:-.045em;line-height:1;'
+                  f'text-align:{talign};margin-top:.32em">{esc(b["tag"])}</div>') if b.get('tag') else ''
+            return (f'<div style="position:absolute;{pos};left:76px;right:76px;color:{col};text-shadow:0 4px 40px rgba(0,0,0,.35)">'
+                    f'<div style="display:inline-block;max-width:928px">{k}'
+                    f'<div><span class="fit" data-max="928" style="display:inline-block;white-space:nowrap;font-size:{b.get("big_size", 330)}px;'
+                    f'font-weight:700;letter-spacing:-.085em;line-height:.78;padding:0 .06em .04em 0">{esc(b["big"])}</span></div>{tg}</div></div>')
+        def f(fg, acc, dark):
+            col = sl.get('color', fg)
+            bl = sl['blocks']
+            out = blk(bl[0], f'top:{sl.get("top", 130)}px', 'left', 'right', col)
+            if len(bl) > 1:
+                out += blk(bl[1], f'bottom:{sl.get("bottom", 150)}px', 'right', 'left', col)
+            return out
         return f
 
     def head(self, sl, acc, name_size=150):
