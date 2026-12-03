@@ -1,122 +1,129 @@
 {
- "topic": "Font Pairings",
- "month": "Dec 2026",
- "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-06-brutalist-fonts.jpg",
- "accent": "#9FD3D8",
- "slides": [
-  {
-   "type": "cover",
-   "script": "brutalist",
-   "big": "FONTS",
-   "sub": "8 no-nonsense pairs",
-   "script_size": 170,
-   "bg": {
-    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-06-brutalist-fonts.jpg",
-    "dim": 0.3
-   }
-  },
-  {
-   "type": "font",
-   "n": "01",
-   "heading": [
-    "Manrope",
-    800,
-    false
-   ],
-   "body": "IBM Plex Mono",
-   "use": "tech, SaaS"
-  },
-  {
-   "type": "font",
-   "n": "02",
-   "heading": [
-    "Instrument Sans",
-    700,
-    false
-   ],
-   "body": "Instrument Serif",
-   "use": "portfolios"
-  },
-  {
-   "type": "font",
-   "n": "03",
-   "heading": [
-    "Hanken Grotesk",
-    800,
-    false
-   ],
-   "body": "Newsreader",
-   "use": "agencies",
-   "note": "warmer one"
-  },
-  {
-   "type": "font",
-   "n": "04",
-   "heading": [
-    "Onest",
-    800,
-    false
-   ],
-   "body": "Inter",
-   "use": "product sites"
-  },
-  {
-   "type": "font",
-   "n": "05",
-   "heading": [
-    "Geist",
-    800,
-    false
-   ],
-   "body": "Geist Mono",
-   "use": "developer tools"
-  },
-  {
-   "type": "font",
-   "n": "06",
-   "heading": [
-    "Public Sans",
-    800,
-    false
-   ],
-   "body": "Lora",
-   "use": "nonprofits"
-  },
-  {
-   "type": "font",
-   "n": "07",
-   "heading": [
-    "Albert Sans",
-    800,
-    false
-   ],
-   "body": "Work Sans",
-   "use": "studios"
-  },
-  {
-   "type": "font",
-   "n": "08",
-   "heading": [
-    "Urbanist",
-    800,
-    false
-   ],
-   "body": "Karla",
-   "use": "startups"
-  },
-  {
-   "type": "cta",
-   "verb": "comment",
-   "word": "fonts",
-   "sub": "and I'll DM you all 8 pairs",
-   "bg": {
-    "crop": [
-     0.5,
-     0.3,
-     1.3
-    ],
-    "dim": 0.45
-   }
-  }
- ]
+"topic": "Font Pairings",
+"month": "Dec 2026",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-06-brutalist-fonts.jpg",
+"slides": [
+{
+"type": "cover",
+"layout": "stack",
+"blocks": [
+{
+"kicker": "8 no-nonsense",
+"big": "font",
+"tag": "pairings"
+},
+{
+"kicker": "clean, flat,",
+"big": "brutal"
+}
+],
+"bg": {
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-06-brutalist-fonts.jpg",
+"dim": 0.3
+}
+},
+{
+"type": "font",
+"n": "01",
+"heading": [
+"Manrope",
+800,
+false
+],
+"body": "IBM Plex Mono",
+"use": "tech, SaaS"
+},
+{
+"type": "font",
+"n": "02",
+"heading": [
+"Instrument Sans",
+700,
+false
+],
+"body": "Instrument Serif",
+"use": "portfolios"
+},
+{
+"type": "font",
+"n": "03",
+"heading": [
+"Hanken Grotesk",
+800,
+false
+],
+"body": "Newsreader",
+"use": "agencies",
+"note": "warmer one"
+},
+{
+"type": "font",
+"n": "04",
+"heading": [
+"Onest",
+800,
+false
+],
+"body": "Inter",
+"use": "product sites"
+},
+{
+"type": "font",
+"n": "05",
+"heading": [
+"Geist",
+800,
+false
+],
+"body": "Geist Mono",
+"use": "developer tools"
+},
+{
+"type": "font",
+"n": "06",
+"heading": [
+"Public Sans",
+800,
+false
+],
+"body": "Lora",
+"use": "nonprofits"
+},
+{
+"type": "font",
+"n": "07",
+"heading": [
+"Albert Sans",
+800,
+false
+],
+"body": "Work Sans",
+"use": "studios"
+},
+{
+"type": "font",
+"n": "08",
+"heading": [
+"Urbanist",
+800,
+false
+],
+"body": "Karla",
+"use": "startups"
+},
+{
+"type": "cta",
+"verb": "comment",
+"word": "fonts",
+"sub": "and I'll DM you all 8 pairs",
+"bg": {
+"crop": [
+0.5,
+0.3,
+1.3
+],
+"dim": 0.45
+}
+}
+]
 }

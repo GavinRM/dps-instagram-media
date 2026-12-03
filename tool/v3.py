@@ -53,7 +53,12 @@ CSS = '''
 .num{font-size:170px;line-height:1}
 '''
 LIGHT_TEX = {'paper', 'paper-warm', 'kraft'}
-DARK_ROT = ['ink', 'teal', 'plum', 'navy', 'olive', 'rust']
+DARK_ROT = ['ink', 'teal']
+# Brand lock (Gavin, 2026-12-02): everything is cyan, white and black. Photos get a cyan duotone grade,
+# accents are brand cyan, and off-brand textures are mapped to on-brand ones. Spec "brand_lock": false turns it off.
+BRAND_ACC, BRAND_ACC_L = CY, '#0E6F7A'
+BRAND_GRADE = {"dark": "#02141A", "mid": "#0E6F7A", "light": "#9FF4FB", "mix": 0.9}
+TEX_MAP = {'paper-warm': 'paper', 'kraft': 'paper', 'plum': 'ink', 'olive': 'ink', 'rust': 'ink', 'navy': 'teal'}
 
 
 def lum(h):
@@ -74,8 +79,10 @@ def esc(t):
 class Deck:
     def __init__(self, spec, out):
         self.s, self.out = spec, out
-        self.acc = spec.get('accent', CY)
-        self.acc_l = spec.get('accent_light', '#0E6F7A')
+        self.lock = spec.get('brand_lock', True)
+        self.acc = BRAND_ACC if self.lock else spec.get('accent', CY)
+        self.acc_l = BRAND_ACC_L if self.lock else spec.get('accent_light', '#0E6F7A')
+        self.gr = spec.get('grade', BRAND_GRADE if self.lock else None)
         self.photo = spec.get('photo')
         self.fonts = {'Inter', 'Geist Mono', 'Instrument Serif', 'Caveat'}
         os.makedirs(CACHE, exist_ok=True)
@@ -120,15 +127,16 @@ class Deck:
     def bg(self, sl, i, default):
         b = sl.get('bg') or default
         if 'tex' in b:
+            if self.lock:
+                b = dict(b, tex=TEX_MAP.get(b['tex'], b['tex']))
             dark = b['tex'] not in LIGHT_TEX
             return f'<img class="bg" src="file://{self.tex(b["tex"], b.get("seed", i))}">', dark
         src = b.get('photo') or self.photo
         if 'crop' in b:
             cx, cy, z = b['crop']
             src = self.crop(src, cx, cy, z, b.get('blur', 0), i)
-        g = self.s.get('grade')
-        if g:
-            src = self.grade(src, g, i)
+        if self.gr:
+            src = self.grade(src, self.gr, i)
         dim = b.get('dim', 0.5)
         return (f'<img class="bg" src="file://{src}" style="filter:brightness({1 - dim:.2f}) saturate(.92)">'
                 f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 25%,rgba(0,0,0,.55) 90%)"></div>'), True
@@ -178,7 +186,7 @@ class Deck:
                     f'<div><span class="fit" data-max="928" style="display:inline-block;white-space:nowrap;font-size:{b.get("big_size", 330)}px;'
                     f'font-weight:700;letter-spacing:-.085em;line-height:.78;padding:0 .06em .04em 0">{esc(b["big"])}</span></div>{tg}</div></div>')
         def f(fg, acc, dark):
-            col = sl.get('color', fg)
+            col = sl.get('color', acc)
             bl = sl['blocks']
             out = blk(bl[0], f'top:{sl.get("top", 130)}px', 'left', 'right', col)
             if len(bl) > 1:
@@ -200,6 +208,8 @@ class Deck:
             pol = ''
             if sl.get('polaroid') and self.photo:
                 src = sl.get('polaroid') if isinstance(sl.get('polaroid'), str) else self.photo
+                if self.gr:
+                    src = self.grade(src, self.gr, 90 + int(sl.get('n', 0) or 0))
                 pol = (f'<div style="position:absolute;left:70px;bottom:135px;width:470px;height:296px;transform:rotate(-4deg);background:#fff;padding:14px 14px 0;box-shadow:0 20px 50px rgba(0,0,0,.35)">'
                        f'<img src="file://{src}" style="width:100%;height:238px;object-fit:cover;display:block">'
                        f'<div style="position:absolute;top:-18px;left:180px;width:120px;height:36px;background:rgba(240,230,200,.75);transform:rotate(3deg)"></div></div>')
@@ -305,7 +315,7 @@ class Deck:
             if t in ('cover', 'cta'):
                 default = {'photo': self.photo, 'dim': 0.4} if self.photo else {'tex': 'ink'}
             elif i % 2 == 1:
-                default = {'tex': 'paper' if i % 4 == 1 else 'paper-warm'}
+                default = {'tex': 'paper'}
             else:
                 crops = [(.3, .35, 1.8), (.7, .6, 2.2), (.5, .8, 1.6), (.2, .7, 2.4), (.8, .3, 2.0)]
                 if self.photo and self.s.get('photo_crops', True):

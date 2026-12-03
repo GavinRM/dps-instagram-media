@@ -1,123 +1,130 @@
 {
- "topic": "Font Pairings",
- "month": "Dec 2026",
- "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-04-glow-fonts.jpg",
- "accent": "#F7D345",
- "slides": [
-  {
-   "type": "cover",
-   "script": "glow",
-   "big": "FONTS",
-   "sub": "8 pairs for holiday cards & promos",
-   "script_size": 210,
-   "bg": {
-    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-04-glow-fonts.jpg",
-    "dim": 0.3
-   }
-  },
-  {
-   "type": "font",
-   "n": "01",
-   "heading": [
-    "Cinzel",
-    700,
-    false
-   ],
-   "body": "Raleway",
-   "use": "invitations, logos",
-   "note": "the safe bet"
-  },
-  {
-   "type": "font",
-   "n": "02",
-   "heading": [
-    "Rufina",
-    700,
-    false
-   ],
-   "body": "Karla",
-   "use": "menus, labels"
-  },
-  {
-   "type": "font",
-   "n": "03",
-   "heading": [
-    "Forum",
-    400,
-    false
-   ],
-   "body": "Mulish",
-   "use": "editorial headers"
-  },
-  {
-   "type": "font",
-   "n": "04",
-   "heading": [
-    "Sorts Mill Goudy",
-    400,
-    true
-   ],
-   "body": "Nunito Sans",
-   "use": "book & wine brands"
-  },
-  {
-   "type": "font",
-   "n": "05",
-   "heading": [
-    "Great Vibes",
-    400,
-    false
-   ],
-   "body": "Montserrat",
-   "use": "big headlines only"
-  },
-  {
-   "type": "font",
-   "n": "06",
-   "heading": [
-    "Petrona",
-    700,
-    true
-   ],
-   "body": "Inter",
-   "use": "blogs, recipes"
-  },
-  {
-   "type": "font",
-   "n": "07",
-   "heading": [
-    "Ibarra Real Nova",
-    600,
-    false
-   ],
-   "body": "Work Sans",
-   "use": "luxury retail"
-  },
-  {
-   "type": "font",
-   "n": "08",
-   "heading": [
-    "Old Standard TT",
-    700,
-    false
-   ],
-   "body": "Source Sans 3",
-   "use": "newsletters"
-  },
-  {
-   "type": "cta",
-   "verb": "save",
-   "word": "this",
-   "sub": "before you start your holiday stuff",
-   "hand": "all free \u2197",
-   "bg": {
-    "crop": [
-     0.5,
-     0.3,
-     1.3
-    ],
-    "dim": 0.45
-   }
-  }
- ]
+"topic": "Font Pairings",
+"month": "Dec 2026",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-04-glow-fonts.jpg",
+"slides": [
+{
+"type": "cover",
+"layout": "stack",
+"blocks": [
+{
+"kicker": "8 font pairs for",
+"big": "holiday",
+"tag": "cards & promos"
+},
+{
+"kicker": "with a little",
+"big": "glow"
+}
+],
+"bg": {
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-04-glow-fonts.jpg",
+"dim": 0.3
+}
+},
+{
+"type": "font",
+"n": "01",
+"heading": [
+"Cinzel",
+700,
+false
+],
+"body": "Raleway",
+"use": "invitations, logos",
+"note": "the safe bet"
+},
+{
+"type": "font",
+"n": "02",
+"heading": [
+"Rufina",
+700,
+false
+],
+"body": "Karla",
+"use": "menus, labels"
+},
+{
+"type": "font",
+"n": "03",
+"heading": [
+"Forum",
+400,
+false
+],
+"body": "Mulish",
+"use": "editorial headers"
+},
+{
+"type": "font",
+"n": "04",
+"heading": [
+"Sorts Mill Goudy",
+400,
+true
+],
+"body": "Nunito Sans",
+"use": "book & wine brands"
+},
+{
+"type": "font",
+"n": "05",
+"heading": [
+"Great Vibes",
+400,
+false
+],
+"body": "Montserrat",
+"use": "big headlines only"
+},
+{
+"type": "font",
+"n": "06",
+"heading": [
+"Petrona",
+700,
+true
+],
+"body": "Inter",
+"use": "blogs, recipes"
+},
+{
+"type": "font",
+"n": "07",
+"heading": [
+"Ibarra Real Nova",
+600,
+false
+],
+"body": "Work Sans",
+"use": "luxury retail"
+},
+{
+"type": "font",
+"n": "08",
+"heading": [
+"Old Standard TT",
+700,
+false
+],
+"body": "Source Sans 3",
+"use": "newsletters"
+},
+{
+"type": "cta",
+"verb": "save",
+"word": "this",
+"sub": "before you start your holiday stuff",
+"hand": "all free \u2197",
+"bg": {
+"crop": [
+0.5,
+0.3,
+1.3
+],
+"dim": 0.45
+}
+}
+]
 }

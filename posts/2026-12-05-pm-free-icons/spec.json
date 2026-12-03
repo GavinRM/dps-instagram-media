@@ -1,19 +1,26 @@
 {
 "topic": "Free Icons",
 "month": "Dec 2026",
-"accent": "#F5A25D",
-"accent_light": "#B5541B",
 "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/icons/raw.jpg",
 "slides": [
 {
 "type": "cover",
-"script": "free",
-"big": "ICONS",
-"sub": "8 icon sets I use on client sites",
+"layout": "stack",
+"blocks": [
+{
+"kicker": "8 free",
+"big": "icons",
+"tag": "sets"
+},
+{
+"kicker": "the ones I use on",
+"big": "every site"
+}
+],
 "bg": {
 "crop": [
 0.25,
-0.25,
+0.36,
 2
 ],
 "dim": 0.3

@@ -1,130 +1,137 @@
 {
- "topic": "Color Combos",
- "month": "Dec 2026",
- "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-05-cozy-colors.jpg",
- "accent": "#FCDA96",
- "slides": [
-  {
-   "type": "cover",
-   "script": "cozy",
-   "big": "COLORS",
-   "sub": "8 warm combos for caf\u00e9s & bakeries",
-   "script_size": 210,
-   "bg": {
-    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-05-cozy-colors.jpg",
-    "dim": 0.3
-   }
-  },
-  {
-   "type": "color",
-   "n": "01",
-   "a": [
-    "Lamp Glow",
-    "#FCDA96"
-   ],
-   "b": [
-    "Walnut",
-    "#3D260D"
-   ],
-   "note": "my favorite"
-  },
-  {
-   "type": "color",
-   "n": "02",
-   "a": [
-    "Linen",
-    "#D3CEC3"
-   ],
-   "b": [
-    "Espresso",
-    "#181003"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "03",
-   "a": [
-    "Caramel",
-    "#A77B4A"
-   ],
-   "b": [
-    "Espresso",
-    "#181003"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "04",
-   "a": [
-    "Lamp Glow",
-    "#FCDA96"
-   ],
-   "b": [
-    "Rust",
-    "#884917"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "05",
-   "a": [
-    "Oat",
-    "#C0B7A7"
-   ],
-   "b": [
-    "Walnut",
-    "#3D260D"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "06",
-   "a": [
-    "Linen",
-    "#D3CEC3"
-   ],
-   "b": [
-    "Cocoa",
-    "#5D3A18"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "07",
-   "a": [
-    "Taupe",
-    "#B0A08A"
-   ],
-   "b": [
-    "Espresso",
-    "#181003"
-   ]
-  },
-  {
-   "type": "color",
-   "n": "08",
-   "a": [
-    "Lamp Glow",
-    "#FCDA96"
-   ],
-   "b": [
-    "Cocoa",
-    "#5D3A18"
-   ]
-  },
-  {
-   "type": "cta",
-   "verb": "save",
-   "word": "this",
-   "sub": "for your next warm-toned site",
-   "bg": {
-    "crop": [
-     0.5,
-     0.3,
-     1.3
-    ],
-    "dim": 0.45
-   }
-  }
- ]
+"topic": "Color Combos",
+"month": "Dec 2026",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-05-cozy-colors.jpg",
+"slides": [
+{
+"type": "cover",
+"layout": "stack",
+"blocks": [
+{
+"kicker": "8 warm color combos",
+"big": "cozy",
+"tag": "for caf\u00e9s & bakeries"
+},
+{
+"kicker": "like coming in from",
+"big": "the cold"
+}
+],
+"bg": {
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/rebuild/2026-12-05-cozy-colors.jpg",
+"dim": 0.3
+}
+},
+{
+"type": "color",
+"n": "01",
+"a": [
+"Lamp Glow",
+"#FCDA96"
+],
+"b": [
+"Walnut",
+"#3D260D"
+],
+"note": "my favorite"
+},
+{
+"type": "color",
+"n": "02",
+"a": [
+"Linen",
+"#D3CEC3"
+],
+"b": [
+"Espresso",
+"#181003"
+]
+},
+{
+"type": "color",
+"n": "03",
+"a": [
+"Caramel",
+"#A77B4A"
+],
+"b": [
+"Espresso",
+"#181003"
+]
+},
+{
+"type": "color",
+"n": "04",
+"a": [
+"Lamp Glow",
+"#FCDA96"
+],
+"b": [
+"Rust",
+"#884917"
+]
+},
+{
+"type": "color",
+"n": "05",
+"a": [
+"Oat",
+"#C0B7A7"
+],
+"b": [
+"Walnut",
+"#3D260D"
+]
+},
+{
+"type": "color",
+"n": "06",
+"a": [
+"Linen",
+"#D3CEC3"
+],
+"b": [
+"Cocoa",
+"#5D3A18"
+]
+},
+{
+"type": "color",
+"n": "07",
+"a": [
+"Taupe",
+"#B0A08A"
+],
+"b": [
+"Espresso",
+"#181003"
+]
+},
+{
+"type": "color",
+"n": "08",
+"a": [
+"Lamp Glow",
+"#FCDA96"
+],
+"b": [
+"Cocoa",
+"#5D3A18"
+]
+},
+{
+"type": "cta",
+"verb": "save",
+"word": "this",
+"sub": "for your next warm-toned site",
+"bg": {
+"crop": [
+0.5,
+0.3,
+1.3
+],
+"dim": 0.45
+}
+}
+]
 }
