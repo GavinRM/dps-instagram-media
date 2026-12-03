@@ -101,6 +101,22 @@ class Deck:
         im.save(p, quality=90)
         return p
 
+    def grade(self, src, g, i):
+        """Brand colour grade: duotone the photo from a dark ink to a light cyan, mixed back over the original.
+        spec "grade": {"dark": "#03161B", "light": "#8BF1F9", "mix": 0.8}"""
+        from PIL import Image, ImageOps
+        key = hashlib.md5(f'{src}{json.dumps(g, sort_keys=True)}'.encode()).hexdigest()[:10]
+        p = f'{self.out}/_bg{i:02d}_g{key}.jpg'
+        if os.path.exists(p):
+            return p
+        im = Image.open(src).convert('RGB')
+        if max(im.size) > 2200:
+            im.thumbnail((2200, 2200))
+        gray = ImageOps.autocontrast(ImageOps.grayscale(im), cutoff=1)
+        duo = ImageOps.colorize(gray, black=g.get('dark', '#03161B'), white=g.get('light', '#8BF1F9'), mid=g.get('mid'))
+        Image.blend(im, duo, g.get('mix', 0.8)).save(p, quality=92)
+        return p
+
     def bg(self, sl, i, default):
         b = sl.get('bg') or default
         if 'tex' in b:
@@ -110,6 +126,9 @@ class Deck:
         if 'crop' in b:
             cx, cy, z = b['crop']
             src = self.crop(src, cx, cy, z, b.get('blur', 0), i)
+        g = self.s.get('grade')
+        if g:
+            src = self.grade(src, g, i)
         dim = b.get('dim', 0.5)
         return (f'<img class="bg" src="file://{src}" style="filter:brightness({1 - dim:.2f}) saturate(.92)">'
                 f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 25%,rgba(0,0,0,.55) 90%)"></div>'), True
