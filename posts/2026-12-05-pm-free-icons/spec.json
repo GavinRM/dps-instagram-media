@@ -1,0 +1,136 @@
+{
+"topic": "Free Icons",
+"month": "Dec 2026",
+"accent": "#F5A25D",
+"accent_light": "#B5541B",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/icons/raw.jpg",
+"slides": [
+{
+"type": "cover",
+"script": "free",
+"big": "ICONS",
+"sub": "8 icon sets I use on client sites",
+"bg": {
+"crop": [
+0.25,
+0.25,
+2
+],
+"dim": 0.3
+}
+},
+{
+"type": "item",
+"n": "01",
+"name": "Lucide",
+"tags": [
+"Free",
+"Open source"
+],
+"body": "Clean, simple line icons. It started as a fork of Feather and kept growing. My default on most client sites.",
+"url": "lucide.dev",
+"note": "my go-to"
+},
+{
+"type": "item",
+"n": "02",
+"name": "Phosphor",
+"tags": [
+"Free",
+"Open source"
+],
+"body": "Six weights in one family, from thin to duotone. Handy when your icons need to match a heavier or lighter font.",
+"url": "phosphoricons.com",
+"bg": {
+"crop": [
+0.7,
+0.7,
+1.5
+],
+"dim": 0.55
+}
+},
+{
+"type": "item",
+"n": "03",
+"name": "Heroicons",
+"tags": [
+"Free",
+"MIT"
+],
+"body": "Made by the Tailwind CSS team. Outline and solid styles that drop right into a Tailwind build.",
+"url": "heroicons.com"
+},
+{
+"type": "item",
+"n": "04",
+"name": "Tabler Icons",
+"tags": [
+"Free",
+"MIT"
+],
+"body": "6,000+ stroke icons. If you can't find an icon anywhere else, it's probably in here.",
+"url": "tabler.io/icons"
+},
+{
+"type": "item",
+"n": "05",
+"name": "Material Symbols",
+"tags": [
+"Free",
+"Open source"
+],
+"body": "Google's icon set, shipped as a variable font. You can change the weight and fill right in your CSS.",
+"url": "fonts.google.com/icons"
+},
+{
+"type": "item",
+"n": "06",
+"name": "Iconoir",
+"tags": [
+"Free",
+"Open source"
+],
+"body": "Thin, modern outline icons. Nice on minimal sites where the chunkier sets start to feel loud.",
+"url": "iconoir.com"
+},
+{
+"type": "item",
+"n": "07",
+"name": "Iconify",
+"tags": [
+"Free"
+],
+"body": "One search across a ton of open source icon sets. Copy the SVG or the code and get back to work.",
+"url": "icon-sets.iconify.design",
+"note": "huge time saver"
+},
+{
+"type": "item",
+"n": "08",
+"name": "unDraw",
+"tags": [
+"Free",
+"No credit needed"
+],
+"body": "Illustrations, not icons. Pick your brand color before you download and the whole drawing matches.",
+"url": "undraw.co",
+"polaroid": "/tmp/claude-0/-home-claude-dps-instagram-media/34d167f6-4313-5d1f-9bcf-497d47722f4a/scratchpad/icons/raw2.jpg"
+},
+{
+"type": "cta",
+"verb": "comment",
+"word": "icons",
+"sub": "and I'll DM you all 8 links",
+"hand": "pick 1 set. stick to it.",
+"bg": {
+"crop": [
+0.6,
+0.9,
+2
+],
+"dim": 0.45
+}
+}
+]
+}
