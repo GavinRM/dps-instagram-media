@@ -1,0 +1,22 @@
+{
+"topic": "Accessibility",
+"month": "Dec 2026",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/a11y.jpg",
+"slides": [
+{"type": "cover", "layout": "stack",
+ "blocks": [
+  {"kicker": "8 accessibility", "big": "fixes", "tag": "most sites skip"},
+  {"kicker": "you can ship them", "big": "today"}
+ ],
+ "bg": {"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/a11y.jpg", "dim": 0.3}},
+{"type": "tip", "n": "01", "title": "Write alt text that says something", "body": "Describe what the image shows, like you're telling a friend. Purely decorative image? Use an empty alt so screen readers skip it."},
+{"type": "tip", "n": "02", "title": "Check your contrast", "body": "Body text needs at least 4.5:1 against its background to pass WCAG AA. Light grey on white usually fails.", "note": "test it, don't guess"},
+{"type": "code", "n": "03", "title": "Don't kill the focus ring", "body": "Keyboard users need to see where they are. Style it instead of removing it.", "code": ":focus-visible { outline: 3px solid; }"},
+{"type": "code", "n": "04", "title": "Buttons should be buttons", "body": "A clickable div can't be reached with Tab or pressed with Enter. A real button gets all that for free.", "code": "<button type=\"button\">Menu</button>"},
+{"type": "code", "n": "05", "title": "Label every input", "body": "Placeholder text disappears when you type and isn't a real label. Tie a label to each field.", "code": "<label for=\"email\">Email</label>"},
+{"type": "tip", "n": "06", "title": "Ban \"click here\"", "body": "Screen reader users often jump from link to link. \"See our menu\" makes sense on its own. \"Click here\" doesn't.", "note": "easy win"},
+{"type": "code", "n": "07", "title": "Set the page language", "body": "One attribute, and screen readers pronounce your content in the right language.", "code": "<html lang=\"en\">"},
+{"type": "code", "n": "08", "title": "Respect reduced motion", "body": "Some people get dizzy from big animations. Tone them down when their device asks you to.", "code": "@media (prefers-reduced-motion: reduce)"},
+{"type": "cta", "verb": "save", "word": "this", "sub": "for your next site check", "bg": {"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/a11y.jpg", "dim": 0.45}}
+]
+}
