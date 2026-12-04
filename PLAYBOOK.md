@@ -1,10 +1,10 @@
 # Diamond Pro Studio: Instagram autopilot
 
-The scheduled task runs **every evening**. Each run follows this file from top to bottom. It learns from how recent posts did, builds new carousels and schedules them. The goal is **two finished carousels a day** for Instagram **@_diamondprostudio**, at **8:30 AM** (the `am` slot) and **2:30 PM** (the `pm` slot) America/New_York, scheduled in Zernio and always kept **3 days ahead**. Since 2026-12-01 every post uses the **v3 look** (`tool/v3.py`). Comments get answered by a separate hourly task (see `COMMENTS.md`).
+The scheduled task runs **every evening**. Each run follows this file from top to bottom. It learns from how recent posts did, builds new carousels and schedules them. The goal is **two finished carousels a day** for Instagram **@_diamondprostudio**, at **8:30 AM** (the `am` slot) and **2:30 PM** (the `pm` slot) America/New_York, plus a third at **11:30 AM** (the `mid` slot) on **Tuesdays, Thursdays and Saturdays** (Gavin, 2026-12-03), scheduled in Zernio and always kept **3 days ahead**. Since 2026-12-01 every post uses the **v3 look** (`tool/v3.py`). Comments get answered by a separate hourly task (see `COMMENTS.md`).
 
 Zernio: Instagram account id `6b0a3c2e3bbd737cc7183d49`, profile id `6b0a3be626074616421afcdb`. Only ever create, edit or delete Zernio posts and comment automations this autopilot created (their ids are in `posts/log.json`). Never use `publish_now`.
 
-Images and kits live in this repo (public): `posts/<date>[-pm]-<slug>/`. Raw image URLs for Zernio: `https://raw.githubusercontent.com/GavinRM/dps-instagram-media/main/posts/<dir>/NN.jpg`.
+Images and kits live in this repo (public): `posts/<date>[-mid|-pm]-<slug>/`. Raw image URLs for Zernio: `https://raw.githubusercontent.com/GavinRM/dps-instagram-media/main/posts/<dir>/NN.jpg`.
 
 Only text Gavin (Inkbox iMessage, number in the task prompt) when something is broken and needs him, in one short line. Never write that number into this repo.
 
@@ -17,7 +17,7 @@ Only text Gavin (Inkbox iMessage, number in the task prompt) when something is b
 ## 1. Which slots need a post
 
 1. Get the current time in America/New_York.
-2. Target slots: every `am` (8:30 AM) and `pm` (2:30 PM) slot in the next 3 days whose time is **more than 90 minutes away**.
+2. Target slots: every `am` (8:30 AM) and `pm` (2:30 PM) slot, and every `mid` (11:30 AM) slot on a Tuesday, Thursday or Saturday, in the next 3 days whose time is **more than 90 minutes away**.
 3. A slot is **built** if `posts/log.json` has an entry for that date + slot and its `KIT.md` exists. It is **scheduled** if its `zernio_post_id` still shows in Zernio `posts_list` (status `scheduled`).
 4. **Schedule check first, every run:** schedule any built but unscheduled slot whose time is more than 15 minutes away (step 6). Check `posts_list` status `failed`: retry one of ours once (`posts_retry`); if it fails again, text Gavin one short line. Never touch posts that aren't ours; just mention them.
 5. If nothing is missing, stop and say "Queue full".
@@ -35,7 +35,7 @@ A few WebSearch calls on what's trending now: colors of the year, design and dev
 
 ## 3. Pick the post type for each slot
 
-- Use `posts/post_types.json`. Pick the **least recently used type** that fits the slot (`am` leans visual, `pm` leans tools/dev/business; either can use either), the season and `posts/insights.md`.
+- Use `posts/post_types.json`. Pick the **least recently used type** that fits the slot (`am` leans visual, `pm` leans tools/dev/business, `mid` is whichever the other two slots that day aren't, usually tips, myths, design rules or process; any slot can use any type), the season and `posts/insights.md`.
 - Never reuse a type within 10 days. Exception: color and font each appear **at least once a week**.
 - Never post the same type twice in one day.
 - Append the date to that type's `used` list when you log the post.
@@ -63,7 +63,7 @@ Read the docstring at the top of `tool/v3.py` for the spec format and slide type
    - a **comment keyword** (`verb: "comment"`, `word: "tools"`): only when there's something useful to DM (links, code, a list). Then create a Zernio comment automation for that post (step 6.4);
    - **save** (`verb: "save"`, `word: "this"`);
    - **share** (`verb: "send this to"`, `word: "a friend"`, `word_size: 220`).
-   Use a different keyword on posts that run on the same day.
+   Use a different keyword on posts that run on the same day, and on 3-post days use a different CTA style on each post.
 6. Run `python3 tool/v3.py spec.json posts/<dir>`. It must print `OK`. Fix any overflow or `unsafe` line (shorter name or word, `name_size`, `big_size`, `note_pos`).
    - **Thumbnail safety (Gavin, 2026-12-02):** the profile grid shows a centred 3:4 crop of the 4:5 cover (about 34 px cut off each side), and the feed puts the "1/10" counter over the top-right corner of every slide. The tool auto-shrinks the cover words to fit, keeps all cover text between x 60 and 1020, leaves the top-right corner empty, and reports anything that breaks this as `unsafe`.
 7. **Look at it:** 5×2 contact sheet, Read it. Check readability, that notes don't collide with text, that every slide looks like the same brand, and that the cover reads at thumbnail size. Also make a **grid preview** of the cover (centre 3:4 crop, shrunk to about 360 px wide) and Read it: the big word, script and sub line must be whole and readable there, and the main subject of the photo must not sit behind the text. Fix and rebuild if needed.
@@ -82,7 +82,7 @@ Read the docstring at the top of `tool/v3.py` for the spec format and slide type
 4. **Schedule in Zernio:**
    1. `validate_post` (platform instagram, accountId above, caption, 10 raw image URLs as image media items). Fix anything it reports.
    2. `posts_create` (platform instagram, `account_id`, `content`, `media_urls` comma-separated in order, `schedule_minutes` = minutes until the slot, never 0).
-   3. Then **`posts_update` with `scheduled_for` set to the exact slot in UTC** (8:30 AM ET is 13:30Z and 2:30 PM ET is 19:30Z in winter; 12:30Z and 18:30Z during daylight time). `schedule_minutes` drifts by a few minutes.
+   3. Then **`posts_update` with `scheduled_for` set to the exact slot in UTC** (8:30 AM ET is 13:30Z, 11:30 AM ET is 16:30Z and 2:30 PM ET is 19:30Z in winter; 12:30Z, 15:30Z and 18:30Z during daylight time). `schedule_minutes` drifts by a few minutes.
    4. `posts_get` to confirm it's scheduled at the right time. If `posts_create` says duplicate content, an old post with the same caption is still queued; only delete it if it's ours.
    5. For a comment-keyword CTA, create the automation with Zernio `call_tool` `comment_automations_create_comment_automation`: `profile_id`, `account_id`, `trigger: "comment"`, `post_id` (the Zernio post id, so it arms when the post goes live), `keywords` (the word plus its plural), `match_mode: "word"`, `typo_tolerance: true`, a `dm_message` in Gavin's voice with the actual links/code/list (plain URLs, numbered), `comment_reply` plus 4 `comment_reply_variations` (short and casual: "Check your DMs!", "Sent 👍"), `public_reply_policy: "after_dm"`, `repeat_policy: {"mode": "once"}`, `link_tracking: false`. Save its id in the log.
 5. Append to `posts/log.json`: date, slot, slug, kind/type, look `v3`, photographer(s), unsplash id(s), `zernio_post_id`, `dm_automation_id`, `cta_keyword`, `hook` (first caption line), trend, experiment, mode `auto`. Update `posts/post_types.json`. Commit and push.
