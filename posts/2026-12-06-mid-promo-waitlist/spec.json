@@ -1,0 +1,62 @@
+{
+ "topic": "Diamond Pro Studio",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/promo.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "custom websites for small",
+     "big": "business",
+     "tag": "built from scratch"
+    },
+    {
+     "kicker": "bookings reopen",
+     "big": "soon"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/promo.jpg",
+    "dim": 0.5
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Built around your business",
+   "body": "Designed from scratch around what you actually do, not a template with your logo dropped in."
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Made for phones first",
+   "body": "Your customers are finding you on their phones, so that's where I start the design.",
+   "note": "always"
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "Booking or quote forms",
+   "body": "Let people book, ask for a quote or get in touch without having to call you."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "title": "Anywhere, all by message",
+   "body": "I work with businesses anywhere, and everything happens over messages. No calls to schedule."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "site",
+   "sub": "to get on the waitlist",
+   "bg": {
+    "tex": "ink"
+   },
+   "hand": "I'll DM you \u2197"
+  }
+ ],
+ "photo_crops": false
+}

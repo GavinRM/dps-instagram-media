@@ -1,0 +1,22 @@
+{
+"topic": "Design Rules",
+"month": "Dec 2026",
+"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/rules.jpg",
+"slides": [
+{"type": "cover", "layout": "stack",
+ "blocks": [
+  {"kicker": "8 layout", "big": "rules", "tag": "I never skip"},
+  {"kicker": "for a site that looks", "big": "pricier"}
+ ],
+ "bg": {"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/rules.jpg", "dim": 0.3}},
+{"type": "tip", "n": "01", "title": "Give it more room", "body": "Add more space around sections than feels comfortable. Crowded pages look cheap, roomy ones look confident.", "note": "then add more"},
+{"type": "tip", "n": "02", "title": "One accent color", "body": "Pick one bright color and save it for buttons and links. When everything pops, nothing does."},
+{"type": "tip", "n": "03", "title": "Keep lines short", "body": "Long lines of text are tiring to read. Aim for roughly 45 to 75 characters per line on desktop."},
+{"type": "tip", "n": "04", "title": "Use a spacing scale", "body": "Pick a set like 8, 16, 24, 32, 48, 64 and only use those. Everything starts to line up on its own."},
+{"type": "tip", "n": "05", "title": "Line things up", "body": "Give text, images and buttons a shared left edge. Things that almost line up look like mistakes."},
+{"type": "tip", "n": "06", "title": "One focal point per section", "body": "Each section gets one thing people should look at first. If two things are fighting, shrink one.", "note": "pick a winner"},
+{"type": "tip", "n": "07", "title": "Same corners everywhere", "body": "Buttons, cards and images should share one corner radius. Mixing sharp and round looks unplanned."},
+{"type": "tip", "n": "08", "title": "Make headings clearly bigger", "body": "If a heading is only a little bigger than the text under it, the page looks flat. Go big or don't bother."},
+{"type": "cta", "verb": "send this to", "word": "a friend", "sub": "who's building their own site", "word_size": 220, "hand": "they'll thank you ↗", "bg": {"photo": "/tmp/claude-0/-home-claude-dps-instagram-media/09ff2a2a-aff8-59e1-ba31-45d45a7bae12/scratchpad/rules.jpg", "dim": 0.45}}
+]
+}
