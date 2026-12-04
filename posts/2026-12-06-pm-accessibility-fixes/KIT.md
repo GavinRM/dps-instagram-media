@@ -2,7 +2,7 @@
 
 **Status:** Scheduled automatically in Zernio for 2:30 PM ET.
 
-**Type:** 24 Accessibility (v3 look)
+**Type:** 24 Accessibility tips (v3 look)
 
 ## Caption
 ```

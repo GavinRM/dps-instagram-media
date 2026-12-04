@@ -210,7 +210,9 @@
    "name": "Accessibility tips",
    "slot": "pm",
    "slides": "tip/code",
-   "used": []
+   "used": [
+    "2026-12-06"
+   ]
   },
   {
    "n": 25,
