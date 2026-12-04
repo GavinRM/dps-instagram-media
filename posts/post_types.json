@@ -1,5 +1,5 @@
 {
- "note": "31 post types. Pick the least recently used type that fits the slot (am = more visual, pm = tools/dev/business; either slot may use either). Never reuse a type within 10 days, except color and font which must each appear at least once a week. \"slides\" says which v3 slide types it uses.",
+ "note": "32 post types. Pick the least recently used type that fits the slot (am = more visual, pm = tools/dev/business; either slot may use either). Never reuse a type within 10 days, except color and font which must each appear at least once a week. \"slides\" says which v3 slide types it uses.",
  "types": [
   {
    "n": 1,
@@ -66,7 +66,9 @@
    "name": "Design rule of the week (contrast, spacing, hierarchy)",
    "slot": "am",
    "slides": "tip",
-   "used": []
+   "used": [
+    "2026-12-05"
+   ]
   },
   {
    "n": 8,
@@ -271,6 +273,16 @@
    "slot": "am",
    "slides": "color/tip",
    "used": []
+  },
+  {
+   "n": 32,
+   "id": "promo",
+   "name": "Sunday promo (Diamond Pro Studio waitlist)",
+   "slot": "mid (Sunday only)",
+   "slides": "tip",
+   "used": [
+    "2026-12-06"
+   ]
   }
  ]
 }

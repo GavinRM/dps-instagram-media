@@ -1,6 +1,6 @@
 # Diamond Pro Studio: Instagram autopilot
 
-The scheduled task runs **every evening**. Each run follows this file from top to bottom. It learns from how recent posts did, builds new carousels and schedules them. The goal is **two finished carousels a day** for Instagram **@_diamondprostudio**, at **8:30 AM** (the `am` slot) and **2:30 PM** (the `pm` slot) America/New_York, plus a third at **11:30 AM** (the `mid` slot) on **Tuesdays, Thursdays and Saturdays** (Gavin, 2026-12-03), scheduled in Zernio and always kept **3 days ahead**. Since 2026-12-01 every post uses the **v3 look** (`tool/v3.py`). Comments get answered by a separate hourly task (see `COMMENTS.md`).
+The scheduled task runs **every evening**. Each run follows this file from top to bottom. It learns from how recent posts did, builds new carousels and schedules them. The goal is **two finished carousels a day** for Instagram **@_diamondprostudio**, at **8:30 AM** (the `am` slot) and **2:30 PM** (the `pm` slot) America/New_York, plus a third at **11:30 AM** (the `mid` slot) on **Tuesdays, Thursdays and Saturdays**, and a **promo** post at 11:30 AM (`mid`) every **Sunday** (Gavin, 2026-12-03), scheduled in Zernio and always kept **3 days ahead**. Since 2026-12-01 every post uses the **v3 look** (`tool/v3.py`). Comments get answered by a separate hourly task (see `COMMENTS.md`).
 
 Zernio: Instagram account id `6b0a3c2e3bbd737cc7183d49`, profile id `6b0a3be626074616421afcdb`. Only ever create, edit or delete Zernio posts and comment automations this autopilot created (their ids are in `posts/log.json`). Never use `publish_now`.
 
@@ -17,7 +17,7 @@ Only text Gavin (Inkbox iMessage, number in the task prompt) when something is b
 ## 1. Which slots need a post
 
 1. Get the current time in America/New_York.
-2. Target slots: every `am` (8:30 AM) and `pm` (2:30 PM) slot, and every `mid` (11:30 AM) slot on a Tuesday, Thursday or Saturday, in the next 3 days whose time is **more than 90 minutes away**.
+2. Target slots: every `am` (8:30 AM) and `pm` (2:30 PM) slot, and every `mid` (11:30 AM) slot on a Tuesday, Thursday, Saturday or Sunday (Sunday's is always the promo, see 3b), in the next 3 days whose time is **more than 90 minutes away**.
 3. A slot is **built** if `posts/log.json` has an entry for that date + slot and its `KIT.md` exists. It is **scheduled** if its `zernio_post_id` still shows in Zernio `posts_list` (status `scheduled`).
 4. **Schedule check first, every run:** schedule any built but unscheduled slot whose time is more than 15 minutes away (step 6). Check `posts_list` status `failed`: retry one of ours once (`posts_retry`); if it fails again, text Gavin one short line. Never touch posts that aren't ours; just mention them.
 5. If nothing is missing, stop and say "Queue full".
@@ -39,7 +39,16 @@ A few WebSearch calls on what's trending now: colors of the year, design and dev
 - Never reuse a type within 10 days. Exception: color and font each appear **at least once a week**.
 - Never post the same type twice in one day.
 - Append the date to that type's `used` list when you log the post.
+- **Remake queue (Gavin, 2026-12-03):** the three pre-v3 carousels must be remade in the v3 look so their content isn't lost: `2026-11-29-frost-fonts` (Frost fonts), `2026-11-30-citrus-colors` (Citrus colors), `2026-12-01-velvet-fonts` (Velvet fonts). Use the next free color or font slot for each, oldest first, before inventing a new color/font theme. Keep the same theme and the same pairings/palette (read the old folder's `spec.json`/`KIT.md` and the log entry), but a new v3 spec, stack cover, cyan brand grade, a fresh human caption and a new photo or the same Unsplash photo (the 8-week repeat rule doesn't apply to remakes). Log it with `"remake_of": "<old slug>"` and remove it from this list when it's scheduled. The 3 manual single images from Nov 28 aren't in the repo; ignore them.
 - Add a new slide type to `tool/v3.py` only when a post type truly needs one, at most one per run, reusing the same frame (meta row, footer, backgrounds, fonts).
+
+## 3b. Sunday promo (Gavin, 2026-12-03)
+
+Every Sunday's 11:30 AM `mid` slot is a promo for Diamond Pro Studio (type `promo` in `post_types.json`; exempt from the 10-day rule).
+- **Goal for now: the waitlist.** diamondprostudio.com says it isn't taking new builds and bookings reopen soon, so promos say exactly that and never "book now". Check the site with a web fetch each time; if it changes (open for builds, prices published), tell Gavin in the run summary and keep the waitlist message until he updates this section.
+- 6 slides: stack cover + 4 `tip` slides on what he offers + `cta` with `verb: "comment"`, `word: "site"`, `sub: "to get on the waitlist"`, `hand: "I'll DM you ↗"`, ink texture background. Only true claims: custom websites for small businesses built from scratch, mobile-first, booking/quote/contact forms, works with businesses anywhere, everything over messages (Gavin doesn't do calls). No prices, timelines, stats, reviews or guarantees. Rotate the angle and photo each week (a shop window, a local storefront, a laptop on a counter) so promos don't repeat.
+- Caption: one honest line about bookings reopening and the waitlist, then `Comment "SITE" to get on it.`, credit, 8 small-business hashtags.
+- Create the comment automation (step 6.4) with keywords `site`, `sites`, DM: thanks, they're on the waitlist, Gavin will message them first when bookings reopen, and ask what their business does, where they're based and whether they have a site now. Never promise a date or price.
 
 **Facts.** Every tool, repo, site, CSS property or claim must be real and correct today. Check anything you aren't sure of with WebSearch. No made-up statistics, star counts, prices or user numbers; only include a number when a current source says it, and keep it rounded ("40k+ stars"). Prices only if they're on diamondprostudio.com. This cloud sandbox can't open most websites or the GitHub API, so research through WebSearch (and a web-fetch agent for a specific page).
 
