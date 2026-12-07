@@ -555,6 +555,26 @@
    "trend": "winter / frost; remake queue",
    "experiment": "save CTA on am font post",
    "mode": "auto"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "mid",
+   "slug": "2026-12-08-mid-web-design-myths",
+   "kind": "myths",
+   "type": "myths",
+   "look": "v3",
+   "cover_style": "stack",
+   "photographer": "Staffan Kjellvestad",
+   "unsplash_id": "y1qOT82fd8k",
+   "unsplash_url": "https://unsplash.com/photos/forest-covered-with-fogs-y1qOT82fd8k",
+   "zernio_post_id": "6b16a760dd6ee2dbc7144a9f",
+   "dm_automation_id": null,
+   "cta": "share",
+   "cta_keyword": null,
+   "hook": "Eight things people tell me about websites that just aren't true.",
+   "trend": "evergreen; small businesses planning new-year sites",
+   "experiment": "share CTA on a myths post",
+   "mode": "auto"
   }
  ],
  "zernio_profile_id": "6b0a3be626074616421afcdb"

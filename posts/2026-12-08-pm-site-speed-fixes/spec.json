@@ -1,0 +1,103 @@
+{
+ "topic": "Site Speed",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/092dd9fd-6159-5d31-85db-88f6f4663711/scratchpad/ph/speed.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 fixes for a",
+     "big": "slow",
+     "tag": "website"
+    },
+    {
+     "kicker": "and how to make it",
+     "big": "faster"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/092dd9fd-6159-5d31-85db-88f6f4663711/scratchpad/ph/speed.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Resize photos before uploading",
+   "body": "A 4000px phone photo squeezed into a 600px box is the most common slowdown I see. Export at the size it shows.",
+   "note": "#1 culprit"
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Use WebP or AVIF",
+   "body": "Same photo, much smaller file than a JPG or PNG. Every modern browser supports both.",
+   "bg": {
+    "crop": [
+     0.45,
+     0.78,
+     1.3
+    ],
+    "dim": 0.55,
+    "blur": 2
+   }
+  },
+  {
+   "type": "code",
+   "n": "03",
+   "title": "Lazy-load images lower down",
+   "body": "Images further down the page wait until someone scrolls near them. Skip it on your hero image.",
+   "code": "<img src=\"menu.webp\" loading=\"lazy\" alt=\"Our menu\">"
+  },
+  {
+   "type": "code",
+   "n": "04",
+   "title": "Give images a width and height",
+   "body": "The browser saves the space before the image loads, so the page doesn't jump around.",
+   "code": "<img src=\"shop.webp\" width=\"800\" height=\"600\" alt=\"Storefront\">"
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Cut plugins and widgets you don't use",
+   "body": "Every chat bubble, popup and tracker adds more to load. If nobody uses it, delete it."
+  },
+  {
+   "type": "code",
+   "n": "06",
+   "title": "Load fewer font weights",
+   "body": "Only load the 2 or 3 weights you actually use, and show text right away while the font loads.",
+   "code": "@font-face {\n  font-display: swap;\n}"
+  },
+  {
+   "type": "tip",
+   "n": "07",
+   "title": "Put a CDN in front of it",
+   "body": "A CDN serves your site from a server close to each visitor. Cloudflare has a free plan."
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "Test on the mobile tab",
+   "body": "Run PageSpeed Insights and look at the mobile score, not desktop. That's the version people on their phones get.",
+   "note": "do it today"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "speed",
+   "sub": "and I'll DM you the free test tools",
+   "hand": "fast beats fancy",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}
