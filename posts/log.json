@@ -575,6 +575,26 @@
    "trend": "evergreen; small businesses planning new-year sites",
    "experiment": "share CTA on a myths post",
    "mode": "auto"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "pm",
+   "slug": "2026-12-08-pm-site-speed-fixes",
+   "kind": "speed-seo",
+   "type": "speed-seo",
+   "look": "v3",
+   "cover_style": "stack",
+   "photographer": "Tim Rüßmann",
+   "unsplash_id": "EeU0vkOPJfI",
+   "unsplash_url": "https://unsplash.com/photos/time-lapse-photography-of-cars-on-road-during-night-time-EeU0vkOPJfI",
+   "zernio_post_id": "6b16a7aa95e948599f3ae9dc",
+   "dm_automation_id": "6b16a7b113633a1d208fcc4e",
+   "cta": "comment",
+   "cta_keyword": "SPEED",
+   "hook": "Most slow small business sites I look at have the same few problems.",
+   "trend": "evergreen; holiday traffic on small business sites",
+   "experiment": "comment keyword on a fixes post (vs save on Dec 6 accessibility)",
+   "mode": "auto"
   }
  ],
  "zernio_profile_id": "6b0a3be626074616421afcdb"

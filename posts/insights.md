@@ -1,44 +1,52 @@
 # Instagram insights (@_diamondprostudio)
 
-Updated 2026-12-03 evening (data 2026-11-03 to 2026-12-03, from Zernio analytics, synced 2026-12-04 00:36Z).
+Updated 2026-12-07 morning (data 2026-11-07 to 2026-12-07, Zernio analytics synced 2026-12-07 12:23Z).
 
 ## Numbers so far
-| Post | Date | Slot | Type | CTA | Reach | Likes | Saves | Profile views |
+| Post | Date | Slot | Type | CTA | Reach | Views | Saves | Profile views |
 |---|---|---|---|---|---|---|---|---|
 | 3 single images (manual) | Nov 28 | | | | 0 | 0 | 0 | 0 |
-| Frost fonts | Nov 29 | am | font | save | 0 | 1 | 0 | 0 |
-| Citrus colors | Nov 30 | am | color | save | 0 | 0 | 0 | 0 |
-| Velvet fonts | Dec 1 | am | font | save | 0 | 0 | 0 | 0 |
-| Free tools (v3) | Dec 1 | pm | free-tools | comment TOOLS | 0 | 0 | 0 | 3 |
-| Evergreen colors (v3) | Dec 2 | am | color | save | 0 | 0 | 0 | 0 |
-| CSS tricks (v3) | Dec 2 | pm | css-tricks | comment CSS | 0 | 0 | 0 | 0 |
-| Aurora gradients (v3) | Dec 3 | am | gradient | comment GRADIENT | 0 | 0 | 0 | 0 |
-| Free alternatives (v3) | Dec 3 | pm | alternatives | comment SWAP | 0 | 0 | 0 | 0 |
+| Frost / Citrus / Velvet (pre-v3) | Nov 29 to Dec 1 | am | font/color | save | 0 | 0 | 0 | 0 |
+| Free tools | Dec 1 | pm | free-tools | comment TOOLS | 0 | 0 | 0 | 3 |
+| Evergreen colors | Dec 2 | am | color | save | 0 | 0 | 0 | 0 |
+| CSS tricks | Dec 2 | pm | css-tricks | comment CSS | 0 | 0 | 0 | 0 |
+| Aurora gradients | Dec 3 | am | gradient | comment GRADIENT | 0 | 0 | 0 | 0 |
+| Free alternatives | Dec 3 | pm | alternatives | comment SWAP | 1 | 1 | 0 | 0 |
+| Glow fonts | Dec 4 | am | font | save | 1 | 1 | 0 | 0 |
+| Small business mistakes | Dec 4 | pm | smb-mistakes | share | 1 | 1 | 0 | 0 |
+| Cozy colors | Dec 5 | am | color | save | 0 | 0 | 0 | 0 |
+| Design rules | Dec 5 | mid | design-rule | share | 0 | 0 | 0 | 0 |
+| Free icons | Dec 5 | pm | icon-libraries | comment ICONS | 0 | 0 | 0 | 0 |
+| Brutalist fonts | Dec 6 | am | font | comment FONTS | 0 | 0 | 0 | 0 |
+| Promo: waitlist | Dec 6 | mid | promo | comment SITE | 0 | 0 | 0 | 1 |
+| Accessibility fixes | Dec 6 | pm | accessibility | save | 0 | 0 | 0 | 0 |
 
-Followers: 1 (flat since Nov 30). Account follows 20.
-Comment automations (TOOLS, CSS, GRADIENT, SWAP, plus queued FONTS, ICONS): 0 triggers, 0 DMs sent.
+Followers: 1 (flat since Nov 30). Account now follows 58 (was 20). 29 posts on the grid.
+Comment automations: 0 triggers, 0 DMs sent so far.
 
 ## What it means
-- Still no usable sample: Instagram reports 0 reach on all 11 posts, including two posted today (insights can lag a day). With 1 follower, the account is getting almost no distribution yet.
-- The only non-zero signals are 1 like (Nov 29) and 3 profile views (Dec 1 free tools). Not a trend.
-- The comment-keyword CTA can't be judged until people actually see the posts.
+- Still no usable sample. Total reach across 16 posts is 3 accounts. Nothing can be ranked by type, slot or CTA yet.
+- The only signals: profile views on the Dec 1 free tools post (3) and the Dec 6 promo (1). Both had a comment-keyword CTA, but n=2.
+- Distribution, not content, is the bottleneck at 1 follower. Hashtags alone aren't getting the posts seen.
 
 ## Do more of
-- Keep the 2-a-day rhythm, the v3 look and the cyan-only brand. Nothing has been proven or disproven yet.
-- Tools/resources posts with a comment keyword (weak signal: the only post with profile views).
-- Shareable, practical pm posts (checklists, fixes) that people send to friends: discovery through shares matters most at 1 follower.
+- Keep the rhythm, the v3 look and the cyan-only brand.
+- Practical, shareable posts (fixes, myths, checklists) with a share CTA: shares are the main way a tiny account gets found.
+- Tools posts with a comment keyword (weak signal: profile views).
 
 ## Do less of
-- Template-sounding captions (Gavin, 2026-11-30). Keep each caption fresh and one line.
+- Template-sounding captions (Gavin, 2026-11-30). Keep each caption to one fresh line.
 
 ## Experiments
-1. **Human-voice captions** (since Dec 2) vs the Nov 29 to Dec 1 template captions: compare saves and comments once reach is non-zero.
-2. **CTA on pm posts:** comment keyword (TOOLS, CSS, SWAP, ICONS) vs share (Dec 4) vs save (Dec 6 accessibility). Compare profile views, comments and saves.
+1. **CTA on pm posts:** comment keyword (CODE Dec 7, SPEED Dec 8) vs save (Dec 6) vs share (Dec 4). Compare profile views, comments, saves once reach is non-zero.
+2. **3-post Tuesday:** am save / mid share / pm comment, all different, to see which style moves first.
 
 ## Ideas queued
-- Pantone named Aqua Splash (PANTONE 14-4812) Color of the Year 2027 on Dec 1. It sits right next to the brand cyan: good for the next `trend` or color post. Pantone's own hex wasn't confirmed by search; only cite a hex if an official Pantone source gives it.
+- Pantone named Aqua Splash its Color of the Year 2027 (announced Dec 1, widely covered). Sits right next to the brand cyan: use for the next `trend` post. Only cite a hex from an official Pantone source.
+- Remake queue still has Citrus colors and Velvet fonts.
 
 ## Experiment log
 - 2026-11-30: started human-voice captions and gradient post type.
-- 2026-12-02: still no reach data. Added CTA experiment (comment keyword vs save/share). Built Dec 5 pm free icon libraries (comment ICONS).
-- 2026-12-03: still 0 reach on every post. Built Dec 6 pm accessibility fixes (save CTA). Noted Aqua Splash for a future color/trend post.
+- 2026-12-02: added CTA experiment (comment keyword vs save/share). Built Dec 5 pm free icons.
+- 2026-12-03: still 0 reach. Built Dec 6 pm accessibility (save). Noted Aqua Splash.
+- 2026-12-07: first reach (1 each on 3 posts). Queue was empty this morning; Dec 7 am slot missed. Built Dec 7 pm VS Code (CODE), Dec 8 am Frost fonts remake (save), Dec 8 mid myths (share), Dec 8 pm site speed (SPEED).
