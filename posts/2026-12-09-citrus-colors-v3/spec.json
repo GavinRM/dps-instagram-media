@@ -1,0 +1,138 @@
+{
+ "topic": "Color Combos",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/citrus.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 color combos",
+     "big": "citrus"
+    },
+    {
+     "kicker": "sharp, sweet and",
+     "big": "zesty"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/citrus.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "color",
+   "n": "01",
+   "a": [
+    "Lemon Zest",
+    "#F6C342"
+   ],
+   "b": [
+    "Peel Shadow",
+    "#312118"
+   ],
+   "note": "my go-to"
+  },
+  {
+   "type": "color",
+   "n": "02",
+   "a": [
+    "Pith Cream",
+    "#EEDDCC"
+   ],
+   "b": [
+    "Blood Orange",
+    "#950C23"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "03",
+   "a": [
+    "Navel",
+    "#F5B20B"
+   ],
+   "b": [
+    "Cutting Board",
+    "#5C4B36"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Grapefruit",
+    "#EE697A"
+   ],
+   "b": [
+    "Peel Shadow",
+    "#312118"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "05",
+   "a": [
+    "Lime Rind",
+    "#C4B561"
+   ],
+   "b": [
+    "Blood Orange",
+    "#950C23"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "06",
+   "a": [
+    "Pith Cream",
+    "#EEDDCC"
+   ],
+   "b": [
+    "Ruby Flesh",
+    "#D13348"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Pale Pulp",
+    "#E6C694"
+   ],
+   "b": [
+    "Cutting Board",
+    "#5C4B36"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "08",
+   "a": [
+    "Lemon Zest",
+    "#F6C342"
+   ],
+   "b": [
+    "Blood Orange",
+    "#950C23"
+   ],
+   "note": "loud. use it."
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next bright, fresh brand",
+   "hand": "juice bars, caf\u00e9s, florists",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.5
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

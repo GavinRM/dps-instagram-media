@@ -1,0 +1,130 @@
+{
+ "topic": "Font Pairings",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/velvet.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 font pairings",
+     "big": "velvet"
+    },
+    {
+     "kicker": "with a bit of",
+     "big": "drama"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/velvet.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "font",
+   "n": "01",
+   "heading": [
+    "Abril Fatface",
+    400,
+    false
+   ],
+   "body": "Lato",
+   "use": "fashion boutiques",
+   "note": "pure drama"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "Prata",
+    400,
+    false
+   ],
+   "body": "Montserrat",
+   "use": "salons, spas"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Rozha One",
+    400,
+    false
+   ],
+   "body": "Hind",
+   "use": "restaurants, menus"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Yeseva One",
+    400,
+    false
+   ],
+   "body": "Josefin Sans",
+   "use": "bakeries, gift shops"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Libre Caslon Display",
+    400,
+    false
+   ],
+   "body": "Figtree",
+   "use": "bookstores, blogs"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Gloock",
+    400,
+    false
+   ],
+   "body": "DM Sans",
+   "use": "portfolios",
+   "note": "underrated"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Bellefair",
+    400,
+    false
+   ],
+   "body": "Raleway",
+   "use": "wedding sites"
+  },
+  {
+   "type": "font",
+   "n": "08",
+   "heading": [
+    "Noto Serif Display",
+    600,
+    true
+   ],
+   "body": "Inter",
+   "use": "theaters, events"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "fonts",
+   "sub": "and I'll DM you all 16 links",
+   "hand": "all free on Google Fonts",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.5
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

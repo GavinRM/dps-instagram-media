@@ -1,0 +1,147 @@
+{
+ "topic": "This or That",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/doors.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 website choices:",
+     "big": "this"
+    },
+    {
+     "kicker": "not",
+     "big": "that"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/doors.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "versus",
+   "n": "01",
+   "a": [
+    "Auto slider",
+    "5 photos on a timer"
+   ],
+   "b": [
+    "One big photo",
+    "+ a clear headline"
+   ],
+   "body": "Sliders hide your best stuff behind a timer. Pick your best photo and say what you do right under it."
+  },
+  {
+   "type": "versus",
+   "n": "02",
+   "a": [
+    "Contact page",
+    "a form three clicks deep"
+   ],
+   "b": [
+    "A button",
+    "in the header and footer"
+   ],
+   "body": "Make reaching you the easiest thing on the site. One button at the top and one at the bottom of every page."
+  },
+  {
+   "type": "versus",
+   "n": "03",
+   "a": [
+    "Stock photos",
+    "the same handshake everyone uses"
+   ],
+   "b": [
+    "Your photos",
+    "your shop, your work"
+   ],
+   "body": "People want to see the real place. Good light and a steady phone beat a perfect stock photo."
+  },
+  {
+   "type": "versus",
+   "n": "04",
+   "a": [
+    "Five fonts",
+    "a new one every section"
+   ],
+   "b": [
+    "Two fonts",
+    "headings + body text"
+   ],
+   "body": "Two is plenty. More than that and the site starts to look like a ransom note.",
+   "note": "two. max."
+  },
+  {
+   "type": "versus",
+   "n": "05",
+   "a": [
+    "Welcome!",
+    "as your main headline"
+   ],
+   "b": [
+    "What + where",
+    "in plain words"
+   ],
+   "body": "\"Dog grooming in East Austin, open Saturdays\" tells people in two seconds they're in the right place.",
+   "note": "do this today"
+  },
+  {
+   "type": "versus",
+   "n": "06",
+   "a": [
+    "PDF menu",
+    "pinch, zoom, give up"
+   ],
+   "b": [
+    "Text menu",
+    "right on the page"
+   ],
+   "body": "PDFs are a pain to read on a phone and a pain to update. Put the menu on the page itself."
+  },
+  {
+   "type": "versus",
+   "n": "07",
+   "a": [
+    "Wall of text",
+    "one giant paragraph"
+   ],
+   "b": [
+    "Short bits",
+    "one idea per section"
+   ],
+   "body": "Nobody reads a website top to bottom, they scan it. Short chunks with clear headings actually get read."
+  },
+  {
+   "type": "versus",
+   "n": "08",
+   "a": [
+    "Instant pop-up",
+    "before they've seen anything"
+   ],
+   "b": [
+    "Ask later",
+    "once they're interested"
+   ],
+   "body": "Asking for an email in the first second feels pushy. Let people look around first, then ask."
+  },
+  {
+   "type": "cta",
+   "verb": "send this to",
+   "word": "a friend",
+   "word_size": 220,
+   "sub": "who's redoing their site",
+   "hand": "small swaps, big difference",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.5
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

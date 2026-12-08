@@ -1,0 +1,113 @@
+{
+ "topic": "Chrome Extensions",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/chrome.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "7 free Chrome",
+     "big": "add-ons"
+    },
+    {
+     "kicker": "I use on every",
+     "big": "build"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/3838dd20-2183-5096-a863-c8d1ed2dab3c/scratchpad/ph/chrome.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "WhatFont",
+   "tags": [
+    "Free",
+    "Fonts"
+   ],
+   "body": "Hover over any text on a site and it tells you the font, size and color. Ends the what-font-is-that hunt.",
+   "note": "my most used"
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "ColorZilla",
+   "tags": [
+    "Free",
+    "Color"
+   ],
+   "body": "Eyedropper for the whole browser. Click any color on any page and copy the hex straight away."
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "VisBug",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "body": "Made by Google Chrome Labs. Nudge spacing, edit text and inspect styles right on a live page."
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "Wappalyzer",
+   "tags": [
+    "Free plan",
+    "Tech lookup"
+   ],
+   "body": "Shows what a site is built with: CMS, framework, analytics, hosting. Great for seeing how a site you like was made."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "axe DevTools",
+   "tags": [
+    "Free plan",
+    "Accessibility"
+   ],
+   "body": "Scans a page for accessibility problems like missing labels and low contrast, and tells you how to fix them.",
+   "note": "run it before launch"
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "Web Developer",
+   "tags": [
+    "Free",
+    "Classic"
+   ],
+   "body": "A whole toolbar of checks. Turn off CSS, outline every element, show image alt text. Been around forever for a reason."
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "React DevTools",
+   "tags": [
+    "Free",
+    "Official"
+   ],
+   "body": "From the React team. Inspect components, props and state right in DevTools when a React site acts weird."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "chrome",
+   "sub": "and I'll DM you all 7 links",
+   "hand": "all free to install",
+   "word_size": 260,
+   "bg": {
+    "crop": [
+     0.5,
+     0.55,
+     1.6
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}
