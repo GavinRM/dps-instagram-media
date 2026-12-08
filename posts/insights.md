@@ -1,6 +1,6 @@
 # Instagram insights (@_diamondprostudio)
 
-Updated 2026-12-07 morning (data 2026-11-07 to 2026-12-07, Zernio analytics synced 2026-12-07 12:23Z).
+Updated 2026-12-07 evening (data 2026-11-07 to 2026-12-07, Zernio analytics synced 2026-12-08 00:32Z).
 
 ## Numbers so far
 | Post | Date | Slot | Type | CTA | Reach | Views | Saves | Profile views |
@@ -20,12 +20,13 @@ Updated 2026-12-07 morning (data 2026-11-07 to 2026-12-07, Zernio analytics sync
 | Brutalist fonts | Dec 6 | am | font | comment FONTS | 0 | 0 | 0 | 0 |
 | Promo: waitlist | Dec 6 | mid | promo | comment SITE | 0 | 0 | 0 | 1 |
 | Accessibility fixes | Dec 6 | pm | accessibility | save | 0 | 0 | 0 | 0 |
+| VS Code extensions | Dec 7 | pm | vscode | comment CODE | 0 | 0 | 0 | 0 |
 
 Followers: 1 (flat since Nov 30). Account now follows 58 (was 20). 29 posts on the grid.
 Comment automations: 0 triggers, 0 DMs sent so far.
 
 ## What it means
-- Still no usable sample. Total reach across 16 posts is 3 accounts. Nothing can be ranked by type, slot or CTA yet.
+- Still no usable sample (unchanged this evening). Total reach across 17 posts is 3 accounts; Dec 7 VS Code post at 0 after 5 hours. Nothing can be ranked by type, slot or CTA yet.
 - The only signals: profile views on the Dec 1 free tools post (3) and the Dec 6 promo (1). Both had a comment-keyword CTA, but n=2.
 - Distribution, not content, is the bottleneck at 1 follower. Hashtags alone aren't getting the posts seen.
 
@@ -43,10 +44,11 @@ Comment automations: 0 triggers, 0 DMs sent so far.
 
 ## Ideas queued
 - Pantone named Aqua Splash its Color of the Year 2027 (announced Dec 1, widely covered). Sits right next to the brand cyan: use for the next `trend` post. Only cite a hex from an official Pantone source.
-- Remake queue still has Citrus colors and Velvet fonts.
+- Remake queue cleared: Citrus (Dec 9 am) and Velvet (Dec 10 am) scheduled.
 
 ## Experiment log
 - 2026-11-30: started human-voice captions and gradient post type.
 - 2026-12-02: added CTA experiment (comment keyword vs save/share). Built Dec 5 pm free icons.
 - 2026-12-03: still 0 reach. Built Dec 6 pm accessibility (save). Noted Aqua Splash.
 - 2026-12-07: first reach (1 each on 3 posts). Queue was empty this morning; Dec 7 am slot missed. Built Dec 7 pm VS Code (CODE), Dec 8 am Frost fonts remake (save), Dec 8 mid myths (share), Dec 8 pm site speed (SPEED).
+- 2026-12-07 evening: no change in numbers. Built Dec 9 am Citrus remake (save), Dec 9 pm Chrome extensions (CHROME), Dec 10 am Velvet remake (FONTS), Dec 10 mid this-or-that swaps (share). Dec 10 pm left for next run (save CTA).
