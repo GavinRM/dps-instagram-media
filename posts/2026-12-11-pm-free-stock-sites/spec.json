@@ -1,0 +1,130 @@
+{
+ "topic": "Free Stock Sites",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/camera.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 free",
+     "big": "stock",
+     "tag": "photo + video sites"
+    },
+    {
+     "kicker": "so you never pay for",
+     "big": "photos"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/camera.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "Unsplash",
+   "tags": [
+    "Photos",
+    "Free"
+   ],
+   "url": "unsplash.com",
+   "body": "Great free photos for most things. Just skip the ones marked Unsplash+, those are paid.",
+   "note": "this photo's from here"
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "Pexels",
+   "tags": [
+    "Photos",
+    "Video"
+   ],
+   "url": "pexels.com",
+   "body": "Free photos and videos, with a good mix of everyday business shots."
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "Pixabay",
+   "tags": [
+    "Photos",
+    "Video",
+    "Music"
+   ],
+   "url": "pixabay.com",
+   "body": "Photos, illustrations, vectors, video and music, all in one place."
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "Burst",
+   "tags": [
+    "Photos",
+    "By Shopify"
+   ],
+   "url": "shopify.com/stock-photos",
+   "body": "Shopify's free photo library, shot with online shops and product pages in mind."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "rawpixel",
+   "tags": [
+    "Public domain"
+   ],
+   "url": "rawpixel.com",
+   "body": "Big public domain section with old art and prints. The rest is a mix of free and paid, so check the label."
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "Mixkit",
+   "tags": [
+    "Video",
+    "Music",
+    "SFX"
+   ],
+   "url": "mixkit.co",
+   "body": "Free clips, music and sound effects from Envato. No credit needed on the free license."
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "Coverr",
+   "tags": [
+    "Video"
+   ],
+   "url": "coverr.co",
+   "body": "Free stock video. Handy for a short looping clip behind a homepage headline.",
+   "note": "hero videos"
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "Openverse",
+   "tags": [
+    "Search"
+   ],
+   "url": "openverse.org",
+   "body": "Searches openly licensed images and audio from lots of sources at once. Check each license before you use it."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "photos",
+   "sub": "and I'll DM you all 8 links",
+   "hand": "free, and actually good",
+   "bg": {
+    "crop": [
+     0.5,
+     0.55,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

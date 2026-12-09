@@ -1,0 +1,91 @@
+{
+ "topic": "Launch Checklist",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/launch.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 things to check",
+     "big": "before",
+     "tag": "you hit publish"
+    },
+    {
+     "kicker": "your new site goes",
+     "big": "live"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/launch.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Send yourself a test message",
+   "body": "Fill out every contact, booking and quote form. Make sure the email actually lands, and not in spam.",
+   "note": "most missed"
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Open it on a real phone",
+   "body": "Not just a narrow browser window. Tap every button with your thumb and scroll every page."
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "Click every link",
+   "body": "Menu, footer, buttons, social icons. One broken link on the homepage makes the whole site feel unfinished."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "title": "Write page titles and descriptions",
+   "body": "Each page gets its own title and short description. That's the text people see in Google results."
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Add a favicon",
+   "body": "The little icon in the browser tab. Without one, your tab shows a blank default icon next to everyone else's logo."
+  },
+  {
+   "type": "tip",
+   "n": "06",
+   "title": "Check for the padlock",
+   "body": "The site should load on https with no warnings. Most hosts include a free SSL certificate now."
+  },
+  {
+   "type": "tip",
+   "n": "07",
+   "title": "Add it to Google Search Console",
+   "body": "It's free. Add your site, submit your sitemap, and you'll see when Google starts finding your pages.",
+   "note": "do it day one"
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "Match your details everywhere",
+   "body": "Same business name, phone and address on your site, your Google Business Profile and your socials."
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your launch day",
+   "hand": "check twice, launch once",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.3
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "topic": "Color Trend",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/aqua.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "2027's color is",
+     "big": "aqua"
+    },
+    {
+     "kicker": "7 ways to pair it on a",
+     "big": "website"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/51154460-ef56-5fa4-bd1e-e1d2f23b4732/scratchpad/ph/aqua.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "",
+   "title": "Pantone picked Aqua Splash",
+   "body": "Pantone's Color of the Year 2027 is a fresh blue-green. The hexes here are my own aqua picks, not Pantone's official swatch."
+  },
+  {
+   "type": "color",
+   "n": "01",
+   "a": [
+    "Aqua",
+    "#4FC4C4"
+   ],
+   "b": [
+    "Deep Sea",
+    "#0B2C36"
+   ],
+   "note": "my go-to"
+  },
+  {
+   "type": "color",
+   "n": "02",
+   "a": [
+    "Sea Glass",
+    "#A6DFD6"
+   ],
+   "b": [
+    "Harbor Navy",
+    "#14233F"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "03",
+   "a": [
+    "Pool Tile",
+    "#36AFC0"
+   ],
+   "b": [
+    "Sand",
+    "#F2E7D3"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Lagoon",
+    "#2CA3A4"
+   ],
+   "b": [
+    "Coral",
+    "#FF7B67"
+   ],
+   "note": "loud, but it works"
+  },
+  {
+   "type": "color",
+   "n": "05",
+   "a": [
+    "Aqua Mist",
+    "#D3F1EF"
+   ],
+   "b": [
+    "Ink",
+    "#121417"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "06",
+   "a": [
+    "Tide",
+    "#4DB8B2"
+   ],
+   "b": [
+    "Lemon",
+    "#F3D45C"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Spray",
+    "#82D7D3"
+   ],
+   "b": [
+    "Plum",
+    "#4A2140"
+   ]
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next color palette",
+   "hand": "aqua everything \u2197",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}
