@@ -55,7 +55,9 @@
    "name": "One typeface in depth",
    "slot": "am",
    "slides": "font/tip",
-   "used": []
+   "used": [
+    "2026-12-12"
+   ]
   },
   {
    "n": 6,
@@ -137,7 +139,9 @@
    "name": "GitHub repos worth starring",
    "slot": "pm",
    "slides": "item",
-   "used": []
+   "used": [
+    "2026-12-12"
+   ]
   },
   {
    "n": 15,
@@ -291,7 +295,9 @@
    "name": "Site ideas by industry (cafes, salons, contractors)",
    "slot": "am",
    "slides": "color/tip",
-   "used": []
+   "used": [
+    "2026-12-12"
+   ]
   },
   {
    "n": 32,
