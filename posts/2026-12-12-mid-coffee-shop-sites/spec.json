@@ -1,0 +1,104 @@
+{
+ "topic": "Coffee Shop Sites",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/cafe.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "website ideas for a",
+     "big": "coffee",
+     "tag": "shop near you"
+    },
+    {
+     "kicker": "all set before the next",
+     "big": "rush"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/cafe.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Today's hours, up top",
+   "body": "It's the first thing people look for. Put them on the homepage, not buried on a contact page.",
+   "note": "most missed"
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "A menu you can actually read",
+   "body": "Real text, not a PDF or a photo of the chalkboard. Easier on a phone, and easier for you to update."
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "One tap to directions",
+   "body": "Link your address to Google or Apple Maps so people can head straight over."
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Oat Milk",
+    "#E4D1C8"
+   ],
+   "b": [
+    "Espresso",
+    "#231715"
+   ]
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Your real drinks",
+   "body": "Photos of your actual cups, counter and specials beat any stock photo of latte art."
+  },
+  {
+   "type": "tip",
+   "n": "06",
+   "title": "Order-ahead button",
+   "body": "If you take online orders, put that button at the top of every page, not three clicks in.",
+   "note": "money button"
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Kraft Cup",
+    "#D3B59D"
+   ],
+   "b": [
+    "Dark Roast",
+    "#66371B"
+   ]
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "Tap to call",
+   "body": "Make the phone number a real link. Someone placing a big group order will thank you."
+  },
+  {
+   "type": "cta",
+   "verb": "send this to",
+   "word": "a caf\u00e9",
+   "word_size": 220,
+   "sub": "owner you know",
+   "hand": "they'll thank you",
+   "bg": {
+    "crop": [
+     0.5,
+     0.35,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

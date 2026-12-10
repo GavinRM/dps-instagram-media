@@ -1,0 +1,131 @@
+{
+ "topic": "GitHub Repos",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/code.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 GitHub repos",
+     "big": "worth",
+     "tag": "a star"
+    },
+    {
+     "kicker": "if you build",
+     "big": "websites"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/code.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "Astro",
+   "tags": [
+    "Framework",
+    "Free"
+   ],
+   "url": "github.com/withastro/astro",
+   "body": "A framework for fast content sites. Pages ship with zero JavaScript unless you add it."
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "Eleventy",
+   "tags": [
+    "Static sites",
+    "Free"
+   ],
+   "url": "github.com/11ty/eleventy",
+   "body": "A simpler static site generator. Feed it templates and Markdown, get plain HTML out."
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "Lighthouse",
+   "tags": [
+    "Audits",
+    "Free"
+   ],
+   "url": "github.com/GoogleChrome/lighthouse",
+   "body": "The tool behind Chrome's Lighthouse tab. Checks speed, accessibility, SEO and best practices.",
+   "note": "run it monthly"
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "Excalidraw",
+   "tags": [
+    "Sketching",
+    "Free"
+   ],
+   "url": "github.com/excalidraw/excalidraw",
+   "body": "A whiteboard with a hand-drawn look. Good for sketching a page layout before you design it."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "Design Resources",
+   "tags": [
+    "List",
+    "Free"
+   ],
+   "url": "github.com/bradtraversy/design-resources-for-developers",
+   "body": "One big list of free design stuff: fonts, colors, icons, illustrations, stock photos and more.",
+   "note": "bookmark this"
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "Developer Roadmap",
+   "tags": [
+    "Learning",
+    "Free"
+   ],
+   "url": "github.com/kamranahmedse/developer-roadmap",
+   "body": "Step-by-step learning paths for frontend, backend, UX design and more. Also lives at roadmap.sh."
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "Animate.css",
+   "tags": [
+    "CSS",
+    "Free"
+   ],
+   "url": "github.com/animate-css/animate.css",
+   "body": "Ready-made CSS animations. Add a class and things fade or bounce in. Use it sparingly."
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "Awesome",
+   "tags": [
+    "Lists",
+    "Free"
+   ],
+   "url": "github.com/sindresorhus/awesome",
+   "body": "The list of awesome lists. Whatever you're learning, someone has made a list for it."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "repos",
+   "sub": "and I'll DM you all 8 links",
+   "hand": "all free, all open",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "topic": "Font Spotlight",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/type.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "one free font,",
+     "big": "inter"
+    },
+    {
+     "kicker": "six ways to",
+     "big": "pair it"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/7430bc56-007a-5ce9-b577-ea837d2596e7/scratchpad/ph/type.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Made for screens",
+   "body": "Inter is a free, open-source font by Rasmus Andersson, drawn for text on screens. It's on Google Fonts.",
+   "note": "my default body font",
+   "note_pos": "right:70px;top:270px"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "Newsreader",
+    600,
+    false
+   ],
+   "body": "Inter",
+   "use": "blogs, newsletters, law firms"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Literata",
+    700,
+    false
+   ],
+   "body": "Inter",
+   "use": "bookshops, long reads, editorial"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Zilla Slab",
+    700,
+    false
+   ],
+   "body": "Inter",
+   "use": "contractors, workshops, menus"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Merriweather",
+    900,
+    false
+   ],
+   "body": "Inter",
+   "use": "community groups, schools, nonprofits"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Bitter",
+    800,
+    false
+   ],
+   "body": "Inter",
+   "use": "trades, garages, bold headlines"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Inter Tight",
+    800,
+    false
+   ],
+   "body": "Inter",
+   "use": "portfolios, startups, an all-sans look"
+  },
+  {
+   "type": "code",
+   "n": "08",
+   "title": "Line up your numbers",
+   "body": "Inter has tabular figures built in. Handy for prices, menus and opening hours.",
+   "code": ".prices {\n  font-variant-numeric: tabular-nums;\n}",
+   "note": "tiny fix, big difference",
+   "note_pos": "right:70px;top:250px"
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next site",
+   "hand": "free on Google Fonts",
+   "bg": {
+    "crop": [
+     0.5,
+     0.6,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}
