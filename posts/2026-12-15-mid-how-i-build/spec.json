@@ -1,0 +1,92 @@
+{
+ "topic": "How I Build",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/notebook.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "how I build a",
+     "big": "small",
+     "tag": "business site"
+    },
+    {
+     "kicker": "step by step,",
+     "big": "start to end"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/notebook.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "It starts with messages",
+   "body": "No calls. We go back and forth over messages about what you do, who you serve and what's not working now."
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "One main action",
+   "body": "Call, book, get a quote or visit? I pick the one thing a visitor should do and build every page around it.",
+   "note": "the big one"
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "Pages on paper first",
+   "body": "I sketch each page before any code, so the layout makes sense before it looks pretty."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "title": "Phone first",
+   "body": "I design the phone version first, then stretch it out for desktop. Not the other way around."
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Built from scratch",
+   "body": "No template with your logo dropped in. The code is written for your business and nothing else."
+  },
+  {
+   "type": "tip",
+   "n": "06",
+   "title": "Forms that work",
+   "body": "Booking, quote or contact forms, set up so every message actually lands where you'll see it."
+  },
+  {
+   "type": "tip",
+   "n": "07",
+   "title": "Test on real phones",
+   "body": "Every page and every form gets tried on real devices before anyone else sees it.",
+   "note": "every. form."
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "Launch, then tweak",
+   "body": "It goes live, real people use it, and I fix whatever feels off once there's real feedback."
+  },
+  {
+   "type": "cta",
+   "verb": "send this to",
+   "word": "a friend",
+   "word_size": 220,
+   "sub": "who keeps saying they need a website",
+   "hand": "you know who",
+   "bg": {
+    "crop": [
+     0.5,
+     0.55,
+     1.3
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

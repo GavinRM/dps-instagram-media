@@ -1,0 +1,128 @@
+{
+ "topic": "Free Hosting",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/servers.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 places to host",
+     "big": "your",
+     "tag": "for free"
+    },
+    {
+     "kicker": "next static",
+     "big": "site"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/servers.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "GitHub Pages",
+   "tags": [
+    "Free",
+    "Git"
+   ],
+   "url": "pages.github.com",
+   "body": "Free for public repos. Push your HTML to GitHub and it's live, with custom domains and HTTPS."
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "Cloudflare Pages",
+   "tags": [
+    "Free plan",
+    "Git"
+   ],
+   "url": "pages.cloudflare.com",
+   "body": "Connect a repo and every push deploys. Runs on Cloudflare's network, custom domains and SSL included.",
+   "note": "my go-to"
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "Netlify",
+   "tags": [
+    "Free plan",
+    "Drag & drop"
+   ],
+   "url": "netlify.com",
+   "body": "Has a free plan, and with Netlify Drop you can drag a folder into the browser and it's online."
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "Vercel",
+   "tags": [
+    "Free Hobby plan"
+   ],
+   "url": "vercel.com",
+   "body": "Made by the Next.js team. Every push gets its own preview link. Check the plan terms for client work."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "Render",
+   "tags": [
+    "Free static sites"
+   ],
+   "url": "render.com",
+   "body": "Static sites are free here, with custom domains and automatic SSL. Deploys from Git."
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "Firebase Hosting",
+   "tags": [
+    "Free Spark plan"
+   ],
+   "url": "firebase.google.com",
+   "body": "Google's hosting with a global CDN and free SSL. Deploy from the Firebase CLI."
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "Surge",
+   "tags": [
+    "Free",
+    "CLI"
+   ],
+   "url": "surge.sh",
+   "body": "Publish a folder straight from your terminal with one command. Great for quick demos.",
+   "note": "so fast"
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "Neocities",
+   "tags": [
+    "Free",
+    "Old-web vibes"
+   ],
+   "url": "neocities.org",
+   "body": "Simple and a little nostalgic. You can edit your HTML right in the browser."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "host",
+   "sub": "and I'll DM you all 8 links",
+   "hand": "all have free tiers",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

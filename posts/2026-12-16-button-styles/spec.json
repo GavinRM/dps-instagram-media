@@ -1,0 +1,100 @@
+{
+ "topic": "UI Components",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/buttons.jpg",
+ "photo_crops": true,
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 button styles",
+     "big": "press",
+     "tag": "with the CSS"
+    },
+    {
+     "kicker": "that make people",
+     "big": "click"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/buttons.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "code",
+   "n": "01",
+   "title": "The solid pill",
+   "body": "Your main button. One per screen, the thing you want people to do.",
+   "code": ".btn {\n  padding: .8em 1.6em;\n  border-radius: 999px;\n  background: #0E6F7A;\n  color: #fff;\n  border: 0;\n}"
+  },
+  {
+   "type": "code",
+   "n": "02",
+   "title": "The outline",
+   "body": "For the second choice next to your main button. Clearly a button, just quieter.",
+   "code": ".btn-outline {\n  background: transparent;\n  border: 2px solid currentColor;\n}"
+  },
+  {
+   "type": "code",
+   "n": "03",
+   "title": "Lift on hover",
+   "body": "A tiny rise and shadow so it feels pressable on desktop.",
+   "code": ".btn {\n  transition: transform .2s, box-shadow .2s;\n}\n.btn:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 6px 16px rgb(0 0 0 / .15);\n}",
+   "note": "subtle wins"
+  },
+  {
+   "type": "code",
+   "n": "04",
+   "title": "A real focus ring",
+   "body": "Keyboard users need to see where they are. Never just remove the outline.",
+   "code": ".btn:focus-visible {\n  outline: 3px solid #49E3F2;\n  outline-offset: 3px;\n}"
+  },
+  {
+   "type": "code",
+   "n": "05",
+   "title": "Arrow nudge",
+   "body": "The arrow slides a little on hover. Small, but it says go.",
+   "code": ".btn::after {\n  content: \"\u2192\";\n  margin-left: .4em;\n  transition: margin .2s;\n}\n.btn:hover::after { margin-left: .7em; }"
+  },
+  {
+   "type": "code",
+   "n": "06",
+   "title": "Soft gradient",
+   "body": "Two close shades of the same color. Keep it subtle.",
+   "code": ".btn-grad {\n  background: linear-gradient(\n    135deg, #0E6F7A, #49E3F2);\n}"
+  },
+  {
+   "type": "code",
+   "n": "07",
+   "title": "Pressed state",
+   "body": "Shrink it a touch while it's being clicked so it feels real.",
+   "code": ".btn:active {\n  transform: scale(.97);\n}"
+  },
+  {
+   "type": "code",
+   "n": "08",
+   "title": "Big enough to tap",
+   "body": "Apple suggests at least 44 by 44 points for anything you tap.",
+   "code": ".btn {\n  min-height: 44px;\n  min-width: 44px;\n}",
+   "note": "thumbs are big"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "buttons",
+   "sub": "and I'll DM you all 8 as one snippet",
+   "hand": "copy, paste, done",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

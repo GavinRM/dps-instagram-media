@@ -1,0 +1,139 @@
+{
+ "topic": "Color Combos",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/alpine.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 color combos",
+     "big": "alpine",
+     "tag": "from one photo"
+    },
+    {
+     "kicker": "snow, slate and",
+     "big": "dusk"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/ee3f3b06-44e3-545a-8a56-bb99c152bb54/scratchpad/ph/alpine.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "color",
+   "n": "01",
+   "a": [
+    "Alpenglow",
+    "#E4CAAA"
+   ],
+   "b": [
+    "Night Ridge",
+    "#1D2236"
+   ],
+   "note": "my go-to"
+  },
+  {
+   "type": "color",
+   "n": "02",
+   "a": [
+    "Ember Sky",
+    "#C56843"
+   ],
+   "b": [
+    "Deep Valley",
+    "#071425"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "03",
+   "a": [
+    "Snow Shadow",
+    "#C9CDE2"
+   ],
+   "b": [
+    "Slate Dusk",
+    "#34445E"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Last Light",
+    "#F0A36B"
+   ],
+   "b": [
+    "Storm Violet",
+    "#332F40"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "05",
+   "a": [
+    "Frost Lilac",
+    "#A9ABC9"
+   ],
+   "b": [
+    "Midnight Pine",
+    "#141A30"
+   ],
+   "note": "so calm"
+  },
+  {
+   "type": "color",
+   "n": "06",
+   "a": [
+    "Peach Cloud",
+    "#E9B9A0"
+   ],
+   "b": [
+    "Glacier Blue",
+    "#39476C"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Fresh Snow",
+    "#EEF0F7"
+   ],
+   "b": [
+    "Ember Rose",
+    "#6B4A4F"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "08",
+   "a": [
+    "Cold Morning",
+    "#D9DCEB"
+   ],
+   "b": [
+    "Twilight",
+    "#515F89"
+   ]
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next calm, wintry brand",
+   "hand": "cabins, spas, ski shops",
+   "bg": {
+    "crop": [
+     0.5,
+     0.6,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}
