@@ -5,7 +5,15 @@
 **Type:** Keyboard shortcuts (VS Code + Chrome) (v3 look)
 
 ## Caption
+```
+The keyboard shortcuts I'd teach anyone the day they open VS Code.
 
+Save this for later.
+
+Photo by shri on Unsplash
+
+#vscode #webdevelopment #codingtips #webdeveloper #frontend #devtools #programming #productivity
+```
 
 ## Slides
 ![01](01.jpg)

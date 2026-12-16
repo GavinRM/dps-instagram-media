@@ -5,7 +5,15 @@
 **Type:** Design rules: typography (v3 look)
 
 ## Caption
+```
+Eight type rules I follow on every site I build, no matter the client.
 
+Send this to a friend who's building their own site.
+
+Photo by Laura Olsen on Unsplash
+
+#typography #webdesign #webdesigntips #ux #accessibility #design #smallbusinesswebsite #fonts
+```
 
 ## Slides
 ![01](01.jpg)

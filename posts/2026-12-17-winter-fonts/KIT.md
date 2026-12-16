@@ -2,10 +2,18 @@
 
 **Status:** Scheduled automatically in Zernio.
 
-**Type:** Font pairings (v3 look) (v3 look)
+**Type:** Font pairings (v3 look)
 
 ## Caption
+```
+Fire's going, it's dark by five, and these fonts fit the mood.
 
+Comment "FONTS" for all 16 links.
+
+Photo by Clay Banks on Unsplash
+
+#fontpairing #googlefonts #typography #webdesign #branding #fonts #graphicdesign #smallbusiness
+```
 
 ## Slides
 ![01](01.jpg)

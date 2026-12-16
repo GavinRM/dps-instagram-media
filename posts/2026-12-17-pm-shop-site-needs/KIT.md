@@ -5,7 +5,15 @@
 **Type:** What's in a site (small business, holiday tie-in) (v3 look)
 
 ## Caption
+```
+A quick check for your shop's website before the holiday rush really hits.
 
+Save this for later.
+
+Photo by Donald Wu on Unsplash
+
+#smallbusiness #smallbusinesswebsite #shoplocal #websitetips #webdesign #localbusiness #holidayhours #smallbusinessowner
+```
 
 ## Slides
 ![01](01.jpg)
