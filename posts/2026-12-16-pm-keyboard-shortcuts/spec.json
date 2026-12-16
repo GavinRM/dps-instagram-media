@@ -1,0 +1,123 @@
+{
+ "topic": "Shortcuts",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/keys.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 keyboard",
+     "big": "shortcuts",
+     "tag": "I use daily"
+    },
+    {
+     "kicker": "that save me",
+     "big": "hours"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/keys.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "⌘ P",
+   "tags": [
+    "VS Code",
+    "Ctrl+P on Windows"
+   ],
+   "body": "Quick Open. Type part of a file name and jump straight to it. I barely touch the file tree anymore.",
+   "note": "use it daily"
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "⌘ ⇧ P",
+   "tags": [
+    "VS Code",
+    "Ctrl+Shift+P"
+   ],
+   "body": "The Command Palette. Every command in the editor, searchable. If you forget a shortcut, start here."
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "⌘ D",
+   "tags": [
+    "VS Code",
+    "Ctrl+D"
+   ],
+   "body": "Selects the next match of whatever you've highlighted, so you can edit them all at once."
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "⌥ ↑ / ↓",
+   "tags": [
+    "VS Code",
+    "Alt+Up / Down"
+   ],
+   "body": "Moves the current line up or down. No more cut, scroll, paste."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "⇧ ⌥ ↓",
+   "tags": [
+    "VS Code",
+    "Shift+Alt+Down"
+   ],
+   "body": "Duplicates the current line below. Great for repeating a block of CSS and tweaking it."
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "⌘ /",
+   "tags": [
+    "VS Code",
+    "Ctrl+/"
+   ],
+   "body": "Comments or uncomments the line. Works in HTML, CSS and JS without thinking about the syntax."
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "⌘ ⇧ C",
+   "tags": [
+    "Chrome DevTools",
+    "Ctrl+Shift+C"
+   ],
+   "body": "Opens DevTools with the element picker on. Click anything on the page to see its HTML and CSS.",
+   "note": "so handy"
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "⌘ ⇧ R",
+   "tags": [
+    "Chrome",
+    "Ctrl+Shift+R"
+   ],
+   "body": "Hard reload. Skips the cache so you see your latest CSS, not yesterday's."
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next coding session",
+   "hand": "Mac + Windows ↗",
+   "bg": {
+    "crop": [
+     0.5,
+     0.6,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

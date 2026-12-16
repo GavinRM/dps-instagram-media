@@ -1,0 +1,91 @@
+{
+ "topic": "Type Rules",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/type.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 rules for",
+     "big": "type"
+    },
+    {
+     "kicker": "that's easy to",
+     "big": "read"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/type.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "Two fonts. Max.",
+   "body": "One for headings, one for everything else. A third almost always makes the page look messy.",
+   "note": "two. max."
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Body text at 16px or bigger",
+   "body": "Anything smaller is a squint on a phone. Most of your visitors are on a phone."
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "Keep lines short",
+   "body": "Around 45 to 75 characters per line. Long lines make people lose their place."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "title": "Give lines room to breathe",
+   "body": "A line height around 1.5 for body text. Tight paragraphs feel like a wall."
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Left-align long text",
+   "body": "Centered is fine for a headline. Three centered paragraphs are hard to read."
+  },
+  {
+   "type": "tip",
+   "n": "06",
+   "title": "Skip all caps for sentences",
+   "body": "Caps work for a tiny label or a button. A whole paragraph in caps reads like shouting."
+  },
+  {
+   "type": "tip",
+   "n": "07",
+   "title": "Contrast of 4.5:1 or more",
+   "body": "That's the WCAG minimum for normal body text. Light grey on white usually fails it.",
+   "note": "check it"
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "Use weight, not more fonts",
+   "body": "Need more hierarchy? Go bolder or bigger with the fonts you already have."
+  },
+  {
+   "type": "cta",
+   "verb": "send this to",
+   "word": "a friend",
+   "word_size": 220,
+   "sub": "who's building their own site",
+   "hand": "they'll thank you ↗",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

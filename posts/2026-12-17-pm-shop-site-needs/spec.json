@@ -1,0 +1,89 @@
+{
+ "topic": "Small Business Sites",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/shop.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 things every",
+     "big": "shop"
+    },
+    {
+     "kicker": "website needs",
+     "big": "now"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/shop.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "tip",
+   "n": "01",
+   "title": "What you do and where",
+   "body": "Right at the top. Someone should know what you sell and what town you're in within a few seconds."
+  },
+  {
+   "type": "tip",
+   "n": "02",
+   "title": "Your holiday hours",
+   "body": "Put them on the homepage and update your Google Business Profile too. Closed days are what people check.",
+   "note": "do it today"
+  },
+  {
+   "type": "tip",
+   "n": "03",
+   "title": "A phone number you can tap",
+   "body": "Make it a real tel: link so one tap on a phone starts the call."
+  },
+  {
+   "type": "tip",
+   "n": "04",
+   "title": "Your address and a map",
+   "body": "Write out the address and add a map so people can get directions in one tap."
+  },
+  {
+   "type": "tip",
+   "n": "05",
+   "title": "Real photos of your place",
+   "body": "Your shop, your work, your team. Stock photos make every business look the same."
+  },
+  {
+   "type": "tip",
+   "n": "06",
+   "title": "Prices, or at least a range",
+   "body": "A menu, a price list or a starting price. People skip places that make them guess."
+  },
+  {
+   "type": "tip",
+   "n": "07",
+   "title": "One clear button",
+   "body": "Book, order, call or get a quote. Pick the one thing you want people to do and make it obvious."
+  },
+  {
+   "type": "tip",
+   "n": "08",
+   "title": "A link to your reviews",
+   "body": "Point people to your Google reviews. It's often the last thing they check before coming in."
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "and check your site this week",
+   "hand": "8 quick wins ↗",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.5
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

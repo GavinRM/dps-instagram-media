@@ -1,0 +1,131 @@
+{
+ "topic": "Font Pairings",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/fire.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 font pairings",
+     "big": "warm",
+     "tag": "all free"
+    },
+    {
+     "kicker": "enough for",
+     "big": "winter"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/c23bcad1-705c-5046-bb93-1743e1999aca/scratchpad/ph/fire.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "font",
+   "n": "01",
+   "heading": [
+    "Vollkorn",
+    600,
+    false
+   ],
+   "body": "Source Sans 3",
+   "use": "bakeries, cafes",
+   "note": "my go-to"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "Gelasio",
+    700,
+    false
+   ],
+   "body": "Nunito Sans",
+   "use": "gift shops, boutiques"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Pinyon Script",
+    400,
+    false
+   ],
+   "body": "Karla",
+   "use": "holiday cards, invites"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Castoro",
+    400,
+    true
+   ],
+   "body": "IBM Plex Sans",
+   "use": "bookshops, journals"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Domine",
+    700,
+    false
+   ],
+   "body": "Open Sans",
+   "use": "local services, trades"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Brygada 1918",
+    600,
+    false
+   ],
+   "body": "Rubik",
+   "use": "florists, studios"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Berkshire Swash",
+    400,
+    false
+   ],
+   "body": "Mulish",
+   "use": "candle shops, cozy brands",
+   "note": "so cozy"
+  },
+  {
+   "type": "font",
+   "n": "08",
+   "heading": [
+    "Crimson Pro",
+    600,
+    false
+   ],
+   "body": "Barlow",
+   "use": "restaurants, wine bars"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "fonts",
+   "sub": "and I'll DM you all 16 links",
+   "hand": "all free on Google Fonts",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.5
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}
