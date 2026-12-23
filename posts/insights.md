@@ -1,60 +1,51 @@
 # Instagram insights (@_diamondprostudio)
 
-Updated 2026-12-15 evening (data 2026-11-15 to 2026-12-15, Zernio analytics synced 2026-12-16 00:32Z).
+Updated 2026-12-22 evening (data 2026-11-22 to 2026-12-22, Zernio analytics synced 2026-12-23 00:34Z).
 
-## Numbers so far (posts with any reach)
-| Post | Date | Slot | Type | CTA | Reach | Views |
-|---|---|---|---|---|---|---|
-| Free alternatives | Dec 3 | pm | alternatives | comment SWAP | 1 | 1 |
-| Glow fonts | Dec 4 | am | font | save | 1 | 1 |
-| Small business mistakes | Dec 4 | pm | smb-mistakes | share | 1 | 1 |
-| Brutalist fonts | Dec 6 | am | font | comment FONTS | 1 | 3 |
-| Promo: waitlist | Dec 6 | mid | promo | comment SITE | 1 | 2 (1 profile view) |
-| Accessibility fixes | Dec 6 | pm | accessibility | save | 1 | 1 |
-| Site speed fixes | Dec 8 | pm | speed-seo | comment SPEED | 1 | 3 |
-| Citrus colors | Dec 9 | am | color | save | 1 | 3 |
-| Chrome extensions | Dec 9 | pm | chrome-extensions | comment CHROME | 1 | 4 |
-| Velvet fonts | Dec 10 | am | font | comment FONTS | 1 | 3 |
-| This or that | Dec 10 | mid | this-or-that | share | 1 | 1 |
-| Launch checklist | Dec 10 | pm | launch-checklist | save | 1 | 1 |
-| Free stock sites | Dec 11 | pm | stock-sites | comment PHOTOS | 0 | 1 |
-| Inter spotlight | Dec 12 | am | font-spotlight | save | 1 | 1 |
-| Coffee shop sites | Dec 12 | mid | industry-inspo | share | 1 | 2 |
-| GitHub repos | Dec 12 | pm | github-repos | comment REPOS | 1 | 2 |
-Dec 15 am/mid/pm (alpine colors, how I build, free hosting): 0 reach so far, published the same day, not synced yet.
-All other posts (Aqua Splash trend, myths, VS Code, icons, design rules, cozy colors, gradients, Frost remake): 0 reach.
+## Numbers so far (posts with any reach or likes)
+| Post | Date | Slot | Type | CTA | Reach | Views | Likes |
+|---|---|---|---|---|---|---|---|
+| Button styles | Dec 16 | am | ui-components | comment BUTTONS | 1 | 3 | **2** |
+| Free hosting | Dec 15 | pm | hosting | comment HOST | 1 | 4 | **1** |
+| Chrome extensions | Dec 9 | pm | chrome-extensions | comment CHROME | 1 | 4 | 0 |
+| Site speed fixes | Dec 8 | pm | speed-seo | comment SPEED | 1 | 3 | 0 |
+| Citrus colors | Dec 9 | am | color | save | 1 | 3 | 0 |
+| Velvet / Brutalist fonts | Dec 10 / 6 | am | font | comment FONTS | 1 | 3 | 0 |
+| GitHub repos, Coffee shop sites, Promo, Alternatives | Dec 3-12 | mixed | mixed | mixed | 1 | 2 | 0 |
+| Type rules, Shop site needs | Dec 17 | mid/pm | design-rule / whats-in-a-site | share / save | 1 | 1 | 0 |
+| How I build | Dec 15 | mid | process | share | 0 | 2 | 0 |
+Winter fonts (Dec 17), Shortcuts (Dec 16), Alpine colors (Dec 15): 0 reach. Everything else: 0 or 1 reach.
 
-Followers: 3 (+1 on Dec 15, the first day back after the 2-day gap; was 2 since Dec 9). Account follows 108. 57 media on the grid.
-Likes, comments, shares, saves: 0 on every post. Comment automations: 0 triggers.
+Followers: 3 (flat since Dec 15). Account follows 112. Comment automations: 0 triggers on all 16. Comments, shares, saves: 0 everywhere.
 
 ## What it means
-- Sample still too small to rank anything. Every post reaches 0 or 1 account; views 1 to 4.
-- Faint pattern only: the posts with 3 to 4 views (Chrome, Speed, Citrus, Velvet, Brutalist) were swiped through by that one viewer. Resource lists and palettes, n=1 each, don't read into it.
-- The Aqua Splash trend post with topical tags got 0 reach, so trending hashtags alone didn't help.
-- Distribution is the bottleneck, not the slides. Hashtags aren't reaching anyone at 2 followers.
-- A new follower came on Dec 15 right as posting resumed. n=1, but consistent daily posting is the only lever that's moved anything.
-- Dec 13 and Dec 14 had no posts (the autopilot didn't run Dec 10 to 13), including the Sunday promo.
+- First likes on autopilot carousels: Buttons (2) and Hosting (1), both practical dev posts with code/links in DMs. n=2, but it's the first signal that isn't 0.
+- Views of 3-4 (someone swiped through) keep landing on resource lists: Chrome, Speed, Hosting, Buttons. Palettes and fonts get swiped too but no likes.
+- Saves/shares CTAs vs comment keywords: still no difference, everything is 0.
+- **No posts from Dec 18 to Dec 22**: the autopilot didn't run, so the queue ran dry for 5 days. Follower count stayed flat over the gap.
+- Distribution is still the bottleneck, not the slides.
 
 ## Do more of
+- Hands-on dev resource posts (components, hosting, tools) with a comment keyword.
 - Keep the rhythm, the v3 look and the cyan-only brand.
-- Practical posts for small-business owners with share CTAs; resource lists with comment keywords.
 
 ## Do less of
 - Relying on hashtags for reach. Template-sounding captions.
 
 ## Experiments
-1. CTA mix on 3-post days (Dec 15: am save / mid share / pm comment HOST). Compare once reach isn't 0/1.
-2. First process post (Dec 15 mid) and first ui-components post with code in DMs (Dec 16 am, BUTTONS).
-3. Seasonal hooks: winter fonts (Dec 17 am, FONTS) and a holiday-hours shop checklist (Dec 17 pm). First shortcuts post (Dec 16 pm).
+1. First cli-tools post (Dec 23 pm, CLI) to test the "practical dev list" signal from Buttons/Hosting.
+2. First before-after post (Dec 24 mid, copy rewrites, share CTA) for small-business owners.
+3. Holiday hooks: gingerbread colors (Dec 23), storybook fonts on Christmas Eve (Dec 24, FONTS).
 4. Worth Gavin's call: something outside the autopilot (engaging with local business accounts, a Reel, a collab) to break the 1-reach ceiling.
 
 ## Ideas queued
-- Unused types still: before-after, mockups, snippets, ai-tools, cli-tools.
-- Dec 18 am/pm still to build (next run). Color is due by Dec 22, font by Dec 24.
+- Unused types still: mockups, snippets, ai-tools.
+- Dec 24 pm, Dec 25 am/pm still to build (next run). Sunday Dec 27 mid is the promo.
 
 ## Experiment log
 - 2026-11-30: human-voice captions, gradient type.
 - 2026-12-02: CTA experiment (comment keyword vs save/share).
 - 2026-12-09 evening: 2nd follower. Built Dec 12 posts.
-- 2026-12-14 evening: no runs Dec 10 to 13, so Dec 13 and 14 slots were empty. Built Dec 15 am alpine colors (solstice), mid how I build, pm free hosting (HOST), Dec 16 am button styles (BUTTONS).
-- 2026-12-15 evening: 3rd follower. Built Dec 16 pm shortcuts, Dec 17 am winter fonts (FONTS), mid type rules (share), pm shop site needs (save, holiday hours).
+- 2026-12-14 evening: no runs Dec 10 to 13. Built Dec 15 am/mid/pm, Dec 16 am.
+- 2026-12-15 evening: 3rd follower. Built Dec 16 pm, Dec 17 am/mid/pm.
+- 2026-12-22 evening: no runs Dec 16 to 21, Dec 18-22 slots empty. First likes (Buttons 2, Hosting 1). Built Dec 23 am gingerbread colors, pm CLI tools (CLI), Dec 24 am storybook fonts (FONTS), mid copy before/after (share).
