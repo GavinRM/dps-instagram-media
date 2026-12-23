@@ -1,0 +1,148 @@
+{
+ "topic": "Before / After",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/note.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 website words,",
+     "big": "before",
+     "tag": "small copy fixes"
+    },
+    {
+     "kicker": "and",
+     "big": "after"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/note.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "versus",
+   "n": "01",
+   "a": [
+    "Submit",
+    "button text"
+   ],
+   "b": [
+    "Get my quote",
+    "says what happens next"
+   ],
+   "body": "Tell people what tapping it does. Submit sounds like paperwork.",
+   "note": "do it today"
+  },
+  {
+   "type": "versus",
+   "n": "02",
+   "a": [
+    "Click here",
+    "link text"
+   ],
+   "b": [
+    "See the menu",
+    "says where it goes"
+   ],
+   "body": "Links should make sense on their own. People skim, and screen readers read links out of context."
+  },
+  {
+   "type": "versus",
+   "n": "03",
+   "a": [
+    "Contact us",
+    "main button"
+   ],
+   "b": [
+    "Book a table",
+    "the thing they came for"
+   ],
+   "body": "Name the one thing most people visit your site to do."
+  },
+  {
+   "type": "versus",
+   "n": "04",
+   "a": [
+    "Quality you can trust",
+    "headline"
+   ],
+   "b": [
+    "Same-day repairs",
+    "what you actually do"
+   ],
+   "body": "Every business says quality. Say the specific thing you do, in plain words.",
+   "note": "please."
+  },
+  {
+   "type": "versus",
+   "n": "05",
+   "a": [
+    "Hours vary",
+    "hours"
+   ],
+   "b": [
+    "Open till 8",
+    "Monday to Saturday"
+   ],
+   "body": "Vague hours mean a phone call or a lost visit. Put the real times where people can see them."
+  },
+  {
+   "type": "versus",
+   "n": "06",
+   "a": [
+    "Call for pricing",
+    "prices"
+   ],
+   "b": [
+    "See prices",
+    "or at least a starting price"
+   ],
+   "body": "Most people would rather not call just to ask. Even a starting price helps them decide."
+  },
+  {
+   "type": "versus",
+   "n": "07",
+   "a": [
+    "Learn more",
+    "link text"
+   ],
+   "b": [
+    "See past work",
+    "what's behind the link"
+   ],
+   "body": "Learn more could mean anything. Tell people what they'll find when they tap."
+  },
+  {
+   "type": "versus",
+   "n": "08",
+   "a": [
+    "Subscribe",
+    "email signup"
+   ],
+   "b": [
+    "Get Friday deals",
+    "what they get"
+   ],
+   "body": "Tell people what lands in their inbox, not what they have to do."
+  },
+  {
+   "type": "cta",
+   "verb": "send this to",
+   "word": "a friend",
+   "word_size": 220,
+   "sub": "who's writing their own site",
+   "hand": "five-minute fixes",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}

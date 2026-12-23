@@ -1,0 +1,130 @@
+{
+ "topic": "Font Pairings",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/book.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 font pairings",
+     "big": "once"
+    },
+    {
+     "kicker": "upon a",
+     "big": "time"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/book.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "font",
+   "n": "01",
+   "heading": [
+    "Alegreya",
+    700,
+    false
+   ],
+   "body": "Alegreya Sans",
+   "use": "bookshops, libraries",
+   "note": "my go-to"
+  },
+  {
+   "type": "font",
+   "n": "02",
+   "heading": [
+    "IM Fell English",
+    400,
+    false
+   ],
+   "body": "Work Sans",
+   "use": "antique shops, history tours"
+  },
+  {
+   "type": "font",
+   "n": "03",
+   "heading": [
+    "Goudy Bookletter 1911",
+    400,
+    false
+   ],
+   "body": "Nunito",
+   "use": "tea rooms, kids' authors"
+  },
+  {
+   "type": "font",
+   "n": "04",
+   "heading": [
+    "Mountains of Christmas",
+    700,
+    false
+   ],
+   "body": "Quattrocento Sans",
+   "use": "holiday markets, toy drives"
+  },
+  {
+   "type": "font",
+   "n": "05",
+   "heading": [
+    "Almendra",
+    700,
+    false
+   ],
+   "body": "Lato",
+   "use": "fantasy authors, game shops"
+  },
+  {
+   "type": "font",
+   "n": "06",
+   "heading": [
+    "Fondamento",
+    400,
+    false
+   ],
+   "body": "PT Sans",
+   "use": "candle makers, apothecaries"
+  },
+  {
+   "type": "font",
+   "n": "07",
+   "heading": [
+    "Cardo",
+    700,
+    false
+   ],
+   "body": "Figtree",
+   "use": "museums, music teachers"
+  },
+  {
+   "type": "font",
+   "n": "08",
+   "heading": [
+    "Henny Penny",
+    400,
+    false
+   ],
+   "body": "Poppins",
+   "use": "toy shops, kids' parties",
+   "note": "so fun"
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "fonts",
+   "sub": "and I'll DM you all 16 links",
+   "hand": "all free on Google Fonts",
+   "bg": {
+    "crop": [
+     0.5,
+     0.45,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

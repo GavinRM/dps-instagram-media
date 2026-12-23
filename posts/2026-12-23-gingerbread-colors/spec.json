@@ -1,0 +1,139 @@
+{
+ "topic": "Color Combos",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/ginger.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 color combos",
+     "big": "ginger",
+     "tag": "from one tray"
+    },
+    {
+     "kicker": "warm as fresh",
+     "big": "bread"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/ginger.jpg",
+    "dim": 0.3
+   }
+  },
+  {
+   "type": "color",
+   "n": "01",
+   "a": [
+    "Royal Icing",
+    "#F4EEE4"
+   ],
+   "b": [
+    "Molasses",
+    "#381F11"
+   ],
+   "note": "my go-to"
+  },
+  {
+   "type": "color",
+   "n": "02",
+   "a": [
+    "Ginger Snap",
+    "#C17637"
+   ],
+   "b": [
+    "Dark Treacle",
+    "#24140B"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "03",
+   "a": [
+    "Brown Sugar",
+    "#D2AA7E"
+   ],
+   "b": [
+    "Cinnamon Stick",
+    "#6E3A1C"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "04",
+   "a": [
+    "Cream Frosting",
+    "#EFE3CF"
+   ],
+   "b": [
+    "Burnt Caramel",
+    "#83431D"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "05",
+   "a": [
+    "Honey Dough",
+    "#D9BC96"
+   ],
+   "b": [
+    "Clove",
+    "#4A2C1C"
+   ],
+   "note": "so warm"
+  },
+  {
+   "type": "color",
+   "n": "06",
+   "a": [
+    "Toasted Crumb",
+    "#C5986F"
+   ],
+   "b": [
+    "Espresso",
+    "#2B1A12"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "07",
+   "a": [
+    "Vanilla Bean",
+    "#F6EEDF"
+   ],
+   "b": [
+    "Nutmeg",
+    "#8D5C3E"
+   ]
+  },
+  {
+   "type": "color",
+   "n": "08",
+   "a": [
+    "Shortbread",
+    "#F2E2C4"
+   ],
+   "b": [
+    "Spiced Orange",
+    "#AB5A21"
+   ]
+  },
+  {
+   "type": "cta",
+   "verb": "save",
+   "word": "this",
+   "sub": "for your next cozy, warm brand",
+   "hand": "bakeries, cafes, candle shops",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.4
+    ],
+    "dim": 0.45
+   }
+  }
+ ]
+}

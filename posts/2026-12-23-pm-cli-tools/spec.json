@@ -1,0 +1,131 @@
+{
+ "topic": "Terminal Tools",
+ "month": "Dec 2026",
+ "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/cli.jpg",
+ "slides": [
+  {
+   "type": "cover",
+   "layout": "stack",
+   "blocks": [
+    {
+     "kicker": "8 free",
+     "big": "terminal",
+     "tag": "all open source"
+    },
+    {
+     "kicker": "tools I'd install",
+     "big": "first"
+    }
+   ],
+   "bg": {
+    "photo": "/tmp/claude-0/-home-claude-dps-instagram-media/9484f06b-9415-5b85-a0b2-4897146dbf19/scratchpad/ph/cli.jpg",
+    "dim": 0.35
+   }
+  },
+  {
+   "type": "item",
+   "n": "01",
+   "name": "fzf",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/junegunn/fzf",
+   "body": "A fuzzy finder for anything: files, command history, git branches. Type a few letters and it finds it.",
+   "note": "my go-to"
+  },
+  {
+   "type": "item",
+   "n": "02",
+   "name": "ripgrep",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/BurntSushi/ripgrep",
+   "body": "Searches a whole project for text, fast, and skips what's in your .gitignore by default. The command is rg."
+  },
+  {
+   "type": "item",
+   "n": "03",
+   "name": "fd",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/sharkdp/fd",
+   "body": "A simpler find. Type fd logo and it lists every file with logo in the name. No flags to remember."
+  },
+  {
+   "type": "item",
+   "n": "04",
+   "name": "bat",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/sharkdp/bat",
+   "body": "Like cat, but with syntax highlighting, line numbers and git changes marked in the margin."
+  },
+  {
+   "type": "item",
+   "n": "05",
+   "name": "eza",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/eza-community/eza",
+   "body": "A modern ls with colors, icons, git status and a tree view built in."
+  },
+  {
+   "type": "item",
+   "n": "06",
+   "name": "zoxide",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/ajeetdsouza/zoxide",
+   "body": "A smarter cd. It remembers the folders you use, so z blog jumps straight to your project.",
+   "note": "can't go back"
+  },
+  {
+   "type": "item",
+   "n": "07",
+   "name": "tldr",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "tldr.sh",
+   "body": "Short help pages built around examples. tldr tar shows the commands you actually need, not the whole manual."
+  },
+  {
+   "type": "item",
+   "n": "08",
+   "name": "lazygit",
+   "tags": [
+    "Free",
+    "Open source"
+   ],
+   "url": "github.com/jesseduffield/lazygit",
+   "body": "A terminal UI for git. Stage lines, commit, rebase and fix conflicts with a few keys."
+  },
+  {
+   "type": "cta",
+   "verb": "comment",
+   "word": "cli",
+   "sub": "and I'll DM you all 8 links",
+   "hand": "all free + open source",
+   "bg": {
+    "crop": [
+     0.5,
+     0.5,
+     1.3
+    ],
+    "dim": 0.5
+   }
+  }
+ ]
+}
