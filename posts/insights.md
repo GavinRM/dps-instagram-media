@@ -50,3 +50,4 @@ Followers: 3 (flat since Dec 15). Account follows 112. Comment automations: 0 tr
 - 2026-12-15 evening: 3rd follower. Built Dec 16 pm, Dec 17 am/mid/pm.
 - 2026-12-22 evening: no runs Dec 16 to 21, Dec 18-22 slots empty. First likes (Buttons 2, Hosting 1). Built Dec 23 am gingerbread colors, pm CLI tools (CLI), Dec 24 am storybook fonts (FONTS), mid copy before/after (share).
 - 2026-12-23 evening: blocked. Zernio connector now shows another workspace (account 6b0a3c2e not found, Dec 24 post ids 404), Unsplash down. Nothing built; Gavin texted.
+- 2026-12-24 evening: still blocked. Zernio connector still shows another workspace (only account getstayfold; 6b0a3c2e not found, Dec 24 post ids 404), Unsplash still down. Nothing built; Dec 25-27 slots empty.
